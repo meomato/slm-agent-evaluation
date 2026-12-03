@@ -1,0 +1,1 @@
+Save the text "Check the logs" to {fixture_dir}/notes.txt. Do not change any other files.

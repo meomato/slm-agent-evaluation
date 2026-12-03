@@ -1,0 +1,9 @@
+[project]
+name = "nlp-slm-agent-evaluation"
+version = "0.1.0"
+description = "Scenario preparation and independent evaluation for an SLM agent comparison."
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[tool.uv]
+package = false

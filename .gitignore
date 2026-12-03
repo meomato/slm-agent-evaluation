@@ -1,0 +1,69 @@
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Personal workspace: plans, learning notes, machine settings and detailed history
+.local/
+# Legacy personal-note locations, if an old editor buffer recreates them
+/DAILY_PLAN.md
+/EXPERIMENT_NOTES.md
+/progress/
+/docs/SETUP_HISTORY.md
+/docs/LEARNING_GUIDE.md
+
+# Local environments
+.venv/
+venv/
+env/
+.conda/
+
+# Credentials and local settings (keep only a placeholder .env.example)
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.ppk
+*.key
+
+# Downloaded models, weights, datasets and caches
+models/
+weights/
+checkpoints/
+.cache/
+.huggingface/
+data/raw/
+*.safetensors
+*.gguf
+*.ggml
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+
+# Raw runs and logs; keep small reviewed summaries elsewhere
+logs/
+runs/
+outputs/
+artifacts/
+results/raw/
+*.log
+
+# Local editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

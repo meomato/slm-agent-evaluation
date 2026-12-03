@@ -1,0 +1,14 @@
+# Copy this file to .local/settings.toml and adapt it for your machine.
+# Relative paths are resolved from the repository root.
+base_url = "http://localhost:1235/v1"
+hermes_home = ".cache/hermes-home"
+hermes_source = ".cache/hermes-agent"
+# Empty means <hermes_home>/bin/hermes(.exe), selected for the current OS.
+hermes_executable = ""
+runs_dir = ".cache/runs"
+# Optional local notes; the server manages downloaded weights.
+models_dir = ""
+server_app_reported = ""
+gpu_reported = ""
+# Add this only when it matches your server's requested configuration:
+# gpu_offload_layers_requested = 36
