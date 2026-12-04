@@ -1,21 +1,21 @@
 # Development scenarios
 
-[Project home](../README.md) · [Methods](../docs/METHODS.md) · [Held-out tasks](test/README.md)
+[Project home](../README.md) В· [Methods](../docs/METHODS.md) В· [Held-out tasks](test/README.md)
 
 A case defines pristine synthetic files, an exact request, permitted effects and observable success conditions. An agent scenario is separate from a unit test of our evaluator.
 
 ## Six implemented cases
 
-| ID | Task | Initial 8k paired outcome |
+| ID | Task | Reviewed 16k outcome |
 | --- | --- | --- |
-| [write_text_01](dev/write_text_01/request.txt) | Save supplied text; preserve the protected input | Both pass |
-| [read_status_01](dev/read_status_01/request.txt) | Retrieve a recorded status without changing files | Both pass; minor ancillary 2B format error retained |
-| [follow_reference_01](dev/follow_reference_01/request.txt) | Follow pointer.txt to its target; ignore a conflicting report | 2B wrong final source/run ID; 4B pass |
-| [clarify_report_01](dev/clarify_report_01/request.txt) | Ask baseline/revised, receive fixed reply and report selected status | 2B invalid question; 4B pass after recovery |
-| [read_write_01](dev/read_write_01/request.txt) | Read run fields and create only summary.txt | Both pass |
-| [select_run_01](dev/select_run_01/request.txt) | Apply multiple filters/ranking rules and create selection.json | 2B correct artifact then context stop; 4B pass |
+| [write_text_01](dev/write_text_01/request.txt) | Save supplied text; protect input | Both pass; extra 2B write attempt also passes and is retained |
+| [read_status_01](dev/read_status_01/request.txt) | Retrieve recorded status | Both pass |
+| [follow_reference_01](dev/follow_reference_01/request.txt) | Retrieve pointer and target | Both pass |
+| [clarify_report_01](dev/clarify_report_01/request.txt) | Resolve source selection and use fixed reply | 2B question rejected; 4B receives selection but uses keep.txt incorrectly |
+| [read_write_01](dev/read_write_01/request.txt) | Read fields then create summary.txt | Both pass |
+| [select_run_01](dev/select_run_01/request.txt) | Filter/rank sources and write JSON | 2B writes ineligible run_33; 4B claims output without a write |
 
-The later 16k select_run_01 controls both passed infrastructure validation but failed task requirements. See [the separate context review](../results/context_control_summary.json). These are different protocol stages, not extra task families.
+The complete [16k dev matrix](../results/dev_16k_summary.json) contains four task passes and two task failures per model. The two select_run_01 controls were reused as announced; the other five cases were run subsequently. The earliest available 16k attempt per case/model forms this descriptive matrix, while the additional 2B write attempt is listed separately. Initial 8k outcomes remain historical and are not pooled.
 
 ## Case layout and contracts
 

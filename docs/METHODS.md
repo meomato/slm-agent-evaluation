@@ -1,6 +1,6 @@
 # Experiment methods
 
-[Project home](../README.md) · [Setup](../SETUP.md) · [Dev cases](../scenarios/README.md) · [Held-out suite](../scenarios/test/README.md)
+[Project home](../README.md) В· [Setup](../SETUP.md) В· [Dev cases](../scenarios/README.md) В· [Held-out suite](../scenarios/test/README.md)
 
 ## Question and scope
 
@@ -90,3 +90,13 @@ Evaluator defects found on dev were corrected and regression-tested before freez
 ## Remaining deliverables
 
 Run/review the 24 held-out attempts, derive component/error/time/memory tables and descriptive plots, write the 3-5 page report with limitations and AI/contribution disclosure, and prepare/rehearse the 5-7 minute defense. Confirm the exact submission closing time before December 11.
+
+## Complete 16k development matrix
+
+The remaining five dev cases were completed for both models, reusing the two prior 16k select_run_01 controls as announced. Independent review now covers 13 total 16k attempts: twelve case/model cells and one additional 2B write_text_01 attempt. For the descriptive matrix, the earliest available 16k attempt per cell is used; the extra attempt is retained separately, not selected for better performance. It passes too. This accounting is explicit rather than presenting repeated attempts as independent task families.
+
+Both models pass write_text_01, read_status_01, follow_reference_01 and read_write_01, and fail clarify_report_01 and select_run_01. Thus each has four of six descriptive dev passes, with different failure trajectories. The 2B clarification question about a missing file/location was rejected by the operator; no fixed reply was delivered, so no counterfactual recovery claim is made. The 4B generic Which file should I read? question was accepted without requiring enumeration of baseline/revised. The exact fixed baseline reply was delivered in the same session, but the model wrongly treated keep.txt as the report and did not retrieve the actual baseline source. Both source files existed unchanged. Question semantics involve operator judgment and are not fully automated.
+
+The other ten dev attempts were checked against actual state and linked executed calls/results, not only raw checker statuses. Full prepared requests agree with model IDs and returned tool-result history; each model/case pair has identical tool schemas/requested generation and normalized system prompts. Native before/after inventories show the selected model only at 16384/parallel 1, with complete error-free sampled-memory evidence. No new runtime/context failure or trace gap was observed in this 16k group.
+
+See [the sanitized complete matrix](../results/dev_16k_summary.json) and private per-attempt reviews. Original raw reports and the two earlier control reviews referenced by freeze readiness remain unchanged. The 70-file frozen protocol still validates and held-out evaluation has not started. Equal dev success counts do not establish equal capability/reliability, a causal context effect or held-out accuracy.

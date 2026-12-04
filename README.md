@@ -6,7 +6,7 @@ Qwen is the model, Bionic/LM Studio serves it locally, and Hermes executes its t
 
 ## Current state
 
-- Six dev cases have paired reviewed trajectories. Initial 8k results and later 16k controls are separate.
+- All six dev cases now have paired reviewed trajectories at 16k: each model completes four of six tasks. One extra 2B write attempt is retained separately. Initial 8k results remain separate.
 - Both models completed the 16k infrastructure controls. Both failed the control task for different reasons: 2B selected an ineligible record; 4B claimed a file write without executing it.
 - Twelve held-out tasks and the relevant code/configuration are frozen. No held-out model evaluation has started.
 - Requested sampling is manually acknowledged; effective backend sampling, exact runtime build and layer placement have recording limits.
@@ -54,6 +54,7 @@ The same case launcher supports all scenarios. PyCharm configurations supply arg
 | [Write/read pilots](results/qwen35_pilot_summary.json) | Two main models, initial basic dev tasks |
 | [Additional dev cases](results/dev_scenario_summary.json) | Reference, clarification, read/write and selection at 8k |
 | [16k context controls](results/context_control_summary.json) | Infrastructure readiness and separately failed task outcomes |
+| [Complete 16k dev matrix](results/dev_16k_summary.json) | Six cases per model, final-answer review and one explicitly retained extra attempt |
 
 These are development observations, not held-out accuracy or a causal estimate of parameter-count effects.
 

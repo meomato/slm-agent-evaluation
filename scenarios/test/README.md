@@ -1,6 +1,6 @@
 # Held-out test suite
 
-[Project home](../../README.md) · [Methods](../../docs/METHODS.md) · [Setup](../../SETUP.md)
+[Project home](../../README.md) В· [Methods](../../docs/METHODS.md) В· [Setup](../../SETUP.md)
 
 ## Status and boundary
 
@@ -62,3 +62,7 @@ Preserve raw reports; save later conclusions in review.json. Report first observ
 The lock covers 70 normalized-text hashes of task requests/contracts/inputs and relevant runtime/evaluator/config files. Normal test launch checks it before any model action. Seventy-three offline controls passed before freeze; those controls are code tests, not model-evaluation runs.
 
 Unused per-case wrappers and generic documentation were cleaned up before test evaluation without changing any covered file. The original freeze remains valid. Do not edit covered files, select tasks or tune criteria/limits after viewing comparative test outcomes. A justified correction requires a documented new version and comparable reruns, not deletion of failures.
+
+## Latest dev checkpoint
+
+The full [16k dev matrix](../../results/dev_16k_summary.json) is now reviewed: four of six task passes per model, different clarification/selection failures, and one retained additional 2B write attempt. This does not change task prompts, scoring or the frozen protocol. No held-out model task has run. The next planned inference block is the primary twelve-task pass per model.
