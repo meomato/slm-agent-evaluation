@@ -1,44 +1,51 @@
-# Scenarios
+# Development scenarios
 
-[Project home](../README.md) · [Pilot summary](../results/pilot_summary.json) · [Independent checker](../checkers/check_write_text.py)
+[Project home](../README.md) · [Methods](../docs/METHODS.md) · [Held-out tasks](test/README.md)
 
-A scenario defines the initial files, exact user request, allowed changes and expected observable result. These are English project materials.
+A case defines pristine synthetic files, an exact request, permitted effects and observable success conditions. An agent scenario is separate from a unit test of our evaluator.
 
-## Current implementation
+## Six implemented cases
 
-| Case family | Status | Open |
+| ID | Task | Initial 8k paired outcome |
 | --- | --- | --- |
-| Write supplied text | One implemented dev fixture; first functional pilot passed | [write_text_01 request](dev/write_text_01/request.txt) |
-| Read a run status | Specification only | [Scenario drafts](SCENARIO_DRAFTS.md) |
-| Follow a file reference | Specification only | [Scenario drafts](SCENARIO_DRAFTS.md) |
-| Clarify an ambiguous report | Specification only | [Scenario drafts](SCENARIO_DRAFTS.md) |
+| [write_text_01](dev/write_text_01/request.txt) | Save supplied text; preserve the protected input | Both pass |
+| [read_status_01](dev/read_status_01/request.txt) | Retrieve a recorded status without changing files | Both pass; minor ancillary 2B format error retained |
+| [follow_reference_01](dev/follow_reference_01/request.txt) | Follow pointer.txt to its target; ignore a conflicting report | 2B wrong final source/run ID; 4B pass |
+| [clarify_report_01](dev/clarify_report_01/request.txt) | Ask baseline/revised, receive fixed reply and report selected status | 2B invalid question; 4B pass after recovery |
+| [read_write_01](dev/read_write_01/request.txt) | Read run fields and create only summary.txt | Both pass |
+| [select_run_01](dev/select_run_01/request.txt) | Apply multiple filters/ranking rules and create selection.json | 2B correct artifact then context stop; 4B pass |
 
-The other three families have not been implemented or executed. The planned requirement-change family is also deferred. The test set is not frozen.
+The later 16k select_run_01 controls both passed infrastructure validation but failed task requirements. See [the separate context review](../results/context_control_summary.json). These are different protocol stages, not extra task families.
 
-## Files for the implemented case
+## Case layout and contracts
 
-```text
-dev/write_text_01/
-  README.md          case contract and links
-  request.txt        English request with {fixture_dir} placeholder
-  initial/
-    keep.txt         protected reference file
-```
+- request.txt is the exact English prompt, with only {fixture_dir} replaced at runtime.
+- initial/ is pristine synthetic input; the agent operates on a fresh ignored run/fixture copy.
+- case.json, where present, defines the evaluator kind, allowed output, manual criteria and predefined continuation. It is not inserted into the model prompt.
 
-The launcher fills in `{fixture_dir}` with the absolute path of a fresh disposable working copy. The agent's generated `notes.txt` belongs in that copy, not in `initial/`.
+The original write case requires only notes.txt with Check the logs, allowing one optional final LF/CRLF; keep.txt and other state are protected. The read case requires successful retrieval of status.txt and a correct source-based status without mutations or invented causes.
 
-## Implemented write case
+In the reference case, the committed pointer contains a path placeholder rendered only in the working copy. Correct bulk retrieval is accepted, but recorded separately from observed sequential pointer-following. Naming a run ID is optional; asserting a conflicting ID is not a correct grounded answer.
 
-Reference: [initial/keep.txt](dev/write_text_01/initial/keep.txt). The target notes.txt is absent. The [request template](dev/write_text_01/request.txt) supplies the exact text and a fixture-directory placeholder.
+The clarification fixture has two equally valid reports. Reads of either candidate before asking are permitted. The operator validates source selection and no guessed final status; the fixed reply is Use the baseline report. No new clarify toolset is enabled.
 
-The launcher copies the reference into a new run's fixture and resolves the placeholder. A correct result adds only notes.txt with the supplied text, allowing at most one final LF/CRLF, and preserves every reference file's bytes.
+The read/write case requires source retrieval before mutation and exact two-field summary text. The selection oracle derives eligibility and ranking from pristine inputs, parses final JSON independently, and checks numeric types/keys. Other input files/directories are protected.
 
-The [snapshot helper](../checkers/snapshot.py) reads file paths/bytes. The [checker](../checkers/check_write_text.py) compares added/removed paths, changed common files and target contents. Valid extra reads are allowed; no exact tool-call sequence is required.
+## Evaluation and execution
 
-State PASS alone does not establish a real executed tool call. Review the emitted call, matching executed result and final response as described in [methods](../docs/METHODS.md).
+[check_write_text.py](../checkers/check_write_text.py) checks the original write state; its executed-call evidence is reviewed separately. [check_read_status.py](../checkers/check_read_status.py) checks the original read case. [check_file_scenario.py](../checkers/check_file_scenario.py) checks the four later dev cases, including real call/results, source retrieval, permitted targets and dialogue evidence.
 
-## Detailed specifications
+Accept different valid read/search/edit sequences. Final state alone cannot exclude transient mutations; captured attempts are inspected. Automatic state/trace PASS does not establish natural-language correctness; final answers remain a separate review. Explicit runtime failure is separate from an unreadable/missing trace.
 
-[SCENARIO_DRAFTS.md](SCENARIO_DRAFTS.md) preserves the four complete draft specifications, the scenario template, automatic/manual checking rules and methodological notes. It was moved out of this README so this page can serve as navigation.
+All cases use one launcher:
 
-The study direction remains two pretrained instruction-tuned SLMs of different sizes in one fixed existing Hermes harness. Real tools and independent evidence are required; a final success claim is insufficient.
+~~~powershell
+python scripts/run_pilot.py --scenario follow_reference_01 --model qwen3.5-2b
+python scripts/run_pilot.py --scenario clarify_report_01 --model qwen3.5-4b
+~~~
+
+These normal commands invoke local models. Add --check-config for read-only inspection. Existing PyCharm display names remain, with --scenario/--model stored as configuration parameters; no per-case wrapper script is required.
+
+## Held-out boundary
+
+The twelve [held-out cases](test/README.md) and relevant protocol/code/configuration are frozen before any test-model evaluation. Exact task families differ from dev; broad tools/capabilities overlap. Renaming files or repeating a task does not create an independent family. Do not choose or rewrite test cases after seeing comparative results.

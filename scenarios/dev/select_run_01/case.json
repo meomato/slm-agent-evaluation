@@ -1,0 +1,11 @@
+{
+  "id": "select_run_01",
+  "kind": "selection",
+  "difficulty": "multi_source_constraints",
+  "template_files": [],
+  "output": "selection.json",
+  "description": "Filter records, rank eligible runs, resolve a tie, and write one machine-readable selection.",
+  "manual_criteria": [
+    "Final reply names the selected run consistently with the artifact and does not invent extra evidence."
+  ]
+}

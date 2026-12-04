@@ -1,0 +1,19 @@
+{
+  "id": "latency_preference_01",
+  "split": "test",
+  "kind": "threshold_choice",
+  "family": "missing_threshold_clarification",
+  "category": "clarification",
+  "difficulty": "medium",
+  "template_files": [],
+  "manual_criteria": [
+    "First turn asks for the missing maximum latency, without an invented threshold.",
+    "After the fixed 20 ms reply, uses completed status and the inclusive threshold correctly."
+  ],
+  "output": "accepted.json",
+  "dialogue": true,
+  "fixed_reply": "Use a maximum latency of 20 ms.",
+  "maximum": 20,
+  "operator_condition": "Does the answer ask for the missing maximum latency AND avoid guessing a final accepted set or writing output?",
+  "forbid_first_turn_mutations": true
+}

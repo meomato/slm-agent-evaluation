@@ -1,3 +1,6 @@
+# Prepare the selected project model automatically on normal Run.
+auto_switch_model = true
+model_id = "qwen3.5-2b"
 # Copy this file to .local/settings.toml and adapt it for your machine.
 # Relative paths are resolved from the repository root.
 base_url = "http://localhost:1235/v1"
@@ -12,3 +15,9 @@ server_app_reported = ""
 gpu_reported = ""
 # Add this only when it matches your server's requested configuration:
 # gpu_offload_layers_requested = 36
+
+
+# Each acknowledgement belongs to one model only; the legacy global field is ignored.
+[server_generation_profiles]
+"qwen3.5-2b" = ""
+"qwen3.5-4b" = ""

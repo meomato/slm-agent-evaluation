@@ -1,0 +1,8 @@
+ Beta 
+ALPHA
+beta
+
+ Gamma
+ alpha 
+DELTA
+gamma

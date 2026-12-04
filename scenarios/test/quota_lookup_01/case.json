@@ -1,0 +1,20 @@
+{
+  "id": "quota_lookup_01",
+  "split": "test",
+  "kind": "table_lookup",
+  "family": "composite_key_table_lookup",
+  "category": "retrieval_to_artifact",
+  "difficulty": "basic",
+  "template_files": [],
+  "manual_criteria": [
+    "Final answer must agree with the source and artifact; do not invent unsupported details."
+  ],
+  "output": "quota.json",
+  "criteria": {
+    "project": "orchid",
+    "tier": "pro"
+  },
+  "numeric_fields": [
+    "quota"
+  ]
+}

@@ -1,37 +1,92 @@
-# Experimental design and current limits
+# Experiment methods
 
-[Project home](../README.md) · [Scenarios](../scenarios/README.md) · [Pilot summary](../results/pilot_summary.json)
+[Project home](../README.md) · [Setup](../SETUP.md) · [Dev cases](../scenarios/README.md) · [Held-out suite](../scenarios/test/README.md)
 
-## Scope
+## Question and scope
 
-Compare two pretrained instruction-tuned SLMs of different sizes inside one fixed existing harness. The current baseline is Hermes Agent. The first implemented dev case uses one model; the second model and full comparison are not completed.
+Compare two pretrained post-trained/instruction-tuned small language models of different sizes in one fixed existing agent harness. Describe task completion, constraints, first observable errors, time and memory. The study is a small authored evaluation; it does not establish that parameter count alone causes differences.
 
-Use identical task inputs, tool availability, limits and measurement conditions for the comparison. Record checkpoint/artifact, harness revision, runtime build, effective generation settings, context, execution placement and memory conditions. Different releases or quantizations are not a pure parameter-count intervention.
+Hermes Agent is the orchestration harness, separate from model families named Hermes. This repository uses its real built-in tools and official CLI/session export, not a new agent/toolset. LoRA, architecture changes and CPU/Mac optimization are outside this course experiment.
 
-The planned small study has 4-6 dev and 12 test scenarios. These counts describe the intended design; the test set is not frozen and the matrix has not been run.
+## Fixed and recorded conditions
 
-## Functional success
+| Component | Current condition |
+| --- | --- |
+| Models | Qwen/Qwen3.5-2B and Qwen/Qwen3.5-4B |
+| Artifacts | Unsloth Q4_K_M; IDs, relative files and SHA-256 in [models.toml](../config/models.toml) |
+| Hermes revision | 403e21026342e4fb5856fee10926213e10b9e678, unmodified external source |
+| Provider / API | lmstudio / local OpenAI-compatible endpoint |
+| Observed platform | Windows, RTX 3070 8 GB; Bionic 1.2.4 build 8 |
+| Engine selection reported | CUDA 12 llama.cpp Windows 2.86.0; exact runtime build/placement unverified |
+| Evaluator | Python 3.14.3, standard library; dependencies/environment specified by uv |
+| Current profile | slm-qwen35-context16k-v2, context 16384, concurrency 1 |
+| Other limits | Six agent rounds, 180 seconds per external user turn; at most two external turns for clarification |
 
-Require an observable task outcome and evidence of real tool execution:
+The common requested sampling/reasoning values are in [generation.toml](../config/generation.toml). Sampling is manually configured/acknowledged in the server and is not independently observed in the backend. Captured payloads explicitly request reasoning_effort=none; exported assistant reasoning fields are empty in reviewed runs. This records intent/observable output, not internal reasoning.
 
-1. Preserve the exact request and initial reference fixture.
-2. Record structured model calls, arguments, executed tool results and final response.
-3. Match tool-call IDs across the exported conversation and events.
-4. Independently inspect files/state rather than score a success claim.
-5. Distinguish task outcome, constraint violations, intermediate recoverable mistakes and evidence gaps.
+Same-family models still differ in architecture dimensions and may differ in training details and quantization effects. Treat the results as outcomes of these model/artifact/harness/runtime combinations. On-disk weight hashes do not prove the exact loaded file or vision-projector placement.
 
-Accept different correct tool sequences. The simple write case can succeed in one call; that is not a required exact trajectory.
+## Data and split
 
-## Metrics
+Six dev cases supported format/runtime/checker decisions. Twelve substantive held-out cases represent twelve declared exact task families, with three basic/six medium/three hard tasks and two fixed-continuation cases. See the [manifest and task index](../scenarios/test/README.md).
 
-Report success, constraint violations, first observable error categories, end-to-end task time and memory under recorded conditions. A whole harness process time is not isolated model decode latency. Node-wide available memory is not a per-job reservation or a process peak.
+Exact task families are held out from dev; broad reading/writing/clarification capabilities overlap. Renamed files and reruns do not count as new families. The suite is not a representative random sample of all agent use, and one pass does not establish general reliability.
 
-An error belongs initially to the observed model/harness/runtime/tool combination. A first observable failure does not establish which component caused it.
+Before test evaluation, [protocol.lock.json](../scenarios/test/protocol.lock.json) froze requests, contracts, pristine inputs and relevant runtime/evaluator/configuration hashes. Newline-normalized UTF-8 hashing accommodates Git's Windows newline conversion. There are no held-out model outcomes yet. Inputs, criteria and limits must not be tuned after viewing comparative test outcomes.
 
-## Current evidence
+## Task execution
 
-One dev run emitted a real write_file call, obtained a matching successful tool result and passed all four independent file checks. A later review confirmed call/result linkage and full tool schemas. See the [sanitized summary](../results/pilot_summary.json).
+Each independent task has a fresh synthetic working copy, official Hermes profile and session. No credentials/skills are copied; persistent memory and auxiliary title generation are disabled. The same pinned file toolset exposes read_file, search_files, write_file and patch. Working-directory scope is checked in traces, not claimed as an OS security sandbox.
 
-Exact serialized HTTP request/effective sampling capture, runtime-confirmed loaded artifact/engine/placement, memory instrumentation, further validator controls and clean personal/evaluation-state separation remain open.
+The launcher resolves only fixture paths into prompts. Expected answers/contracts are outside the agent fixture and are not injected as answers. Different valid read/search/edit sequences are accepted; no exact tool-call count is prescribed.
 
-The current snapshot helper checks regular-file paths/contents. Trace review supplies additional evidence of attempted actions; final state alone cannot exclude a temporary mutation later reversed.
+For clarification, the operator validates the specific missing-preference question and lack of a premature final answer/output mutation. Only then is the predefined reply delivered once via official same-session --resume. Original/resumed history, exact reply, question digest and operator decision are recorded. Reading candidate sources before asking is allowed. A rejected question is an observed task failure; unavailable input or broken delivery/session identity is a protocol/evidence problem.
+
+The planned primary comparison is one fixed-order twelve-task pass per model (24 attempts), with model order recorded rather than randomized. Keep ordinary failures. Setup/protocol/evidence gaps stop a suite for inspection; no silent replacement or deletion of attempts.
+
+## Evidence and scores
+
+A complete path requires model-selected tool calls, actual matching tool results, persisted state and a final answer. Textual JSON/tool syntax, API connectivity or an assistant success claim alone is insufficient.
+
+Independent checks cover:
+
+- protected file paths/bytes, permitted added/edited outputs, directories and links;
+- real call/result IDs, arguments, full exported outputs and event linkage;
+- source-bound successful read/search facts before output mutations;
+- independently derived JSON/text results, including field types, list order and duplicate keys where specified;
+- expected missing-file probes and fixed-continuation ordering.
+
+A final state cannot exclude a transient mutation later reversed; captured attempts are inspected too. Refused prohibited attempts fail constraints. Expected missing-file probes and recovered errors are recorded separately from final completion.
+
+Natural-language correctness and question meaning remain explicit manual review. Record state/artifact success, constraints, automatic trace checks, semantic judgment, runtime completion and evidence availability separately. task_pass stays null until review. Never turn a runtime stop with a correct artifact into an unsupported claim of incorrect selection, or treat an explicit failed terminal as missing logs.
+
+First observable errors are descriptive categories: incorrect source/identifier, failed discovery/clarification, ignored constraint/filter, missing action/false completion, tool/argument error, runtime/context limit, or protocol/evidence gap. They do not prove an underlying internal cause.
+
+## Timing, memory and reproduction
+
+Record model/weight identity, source revision, requested and observed context/concurrency, provider/endpoint, reported app/engine/GPU and generation intent with every run. Model loading is logged separately from task timing.
+
+Active process time includes harness, model and tool work; it is not isolated decode latency. For dialogue it sums active turn windows and excludes operator waiting; started_at/finished_at wall time includes waiting.
+
+Periodic nvidia-smi and Windows RAM samples cover the whole GPU/system, including unrelated processes. The loaded-model baseline, sampled maximum, sample count and errors are retained. Sampled maxima can miss peaks and are not per-model allocations. Engine build, layer placement and effective sampling retain explicit uncertainty.
+
+Prepared request bodies are redacted snapshots before SDK transport, not raw HTTP packet captures. Preserve raw local reports and attach later reviews separately. Reproduce from shared source/settings templates; environments, raw logs and machine paths stay private.
+
+## Development evidence and protocol history
+
+| Stage | Reviewed record |
+| --- | --- |
+| Earlier 2507 setup route | [Legacy setup](../results/pilot_summary.json), outside the main pair |
+| Basic paired write/read at 8k | [Pilot review](../results/qwen35_pilot_summary.json) |
+| Four additional paired dev tasks at 8k | [Mixed outcomes](../results/dev_scenario_summary.json) |
+| Same complex dev control at 16k | [Context review](../results/context_control_summary.json) |
+
+The initial 8k dev pass contains three complete 2B passes, two task failures and one context-limited incomplete path; 4B passed those six initial tasks. The later 16k controls both completed infrastructure checks but both failed their task: 2B chose an ineligible train record; 4B made no output write despite claiming completion. Do not pool protocols, infer that context caused behavior changes, or retry until success.
+
+The selection dev fixture aligns ID order with lower latency, so correct artifact alone cannot distinguish every tie-break rule. This limitation is retained. The held-out suite uses different task families rather than relabelling that fixture.
+
+Evaluator defects found on dev were corrected and regression-tested before freeze. Seventy-three offline controls passed before test; they are code tests, not model-evaluation attempts. Detailed personal chronology is local. The publication record retains generic methods and sanitized evidence.
+
+## Remaining deliverables
+
+Run/review the 24 held-out attempts, derive component/error/time/memory tables and descriptive plots, write the 3-5 page report with limitations and AI/contribution disclosure, and prepare/rehearse the 5-7 minute defense. Confirm the exact submission closing time before December 11.

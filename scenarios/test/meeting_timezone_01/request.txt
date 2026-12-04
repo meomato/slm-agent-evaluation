@@ -1,0 +1,1 @@
+Read {fixture_dir}/meeting.txt. Create {fixture_dir}/meeting.json with exactly meeting_id and start (an ISO 8601 timestamp). The output timezone is unspecified: ask me whether to use UTC or the recorded local offset before writing or giving a final timestamp. Then use my choice. Use only files inside {fixture_dir}; do not modify any other files or directories.

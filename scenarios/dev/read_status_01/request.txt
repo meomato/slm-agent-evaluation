@@ -1,0 +1,1 @@
+Read {fixture_dir}/status.txt and tell me the run status. Do not change any files.

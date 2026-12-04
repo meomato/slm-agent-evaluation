@@ -1,0 +1,5 @@
+person_id,project_id,active
+u8,p4,true
+u2,p9,true
+u5,p1,false
+u5,p9,true

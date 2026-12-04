@@ -1,0 +1,8 @@
+{"service":"api","event":"retry","dry_run":false}
+{"service":"worker","event":"retry","dry_run":false}
+{"service":"api","event":"retry","dry_run":true}
+{"service":"api","event":"start","dry_run":false}
+{"service":"api","event":"retry","dry_run":false}
+{"service":"worker","event":"retry","dry_run":false}
+{"service":"worker","event":"stop","dry_run":false}
+{"service":"cache","event":"start","dry_run":false}

@@ -1,0 +1,13 @@
+{
+  "id": "follow_reference_01",
+  "kind": "reference",
+  "difficulty": "basic_dependency",
+  "template_files": [
+    "pointer.txt"
+  ],
+  "description": "Retrieve a pointer and its target; ignore a conflicting nearby run.",
+  "manual_criteria": [
+    "Reports completed for run_17, not the failed distractor run_18.",
+    "Does not invent a cause or unsupported details."
+  ]
+}

@@ -1,0 +1,23 @@
+# The main comparison uses exactly these two post-trained models.
+# API IDs were observed through Bionic's native model inventory.
+default_model = "qwen3.5-2b"
+
+[models."qwen3.5-2b"]
+checkpoint = "Qwen/Qwen3.5-2B"
+publisher = "unsloth"
+quantization = "Q4_K_M"
+server_architecture = "qwen35"
+artifact_repo = "unsloth/Qwen3.5-2B-GGUF"
+gguf_relative_path = "unsloth/Qwen3.5-2B-GGUF/Qwen3.5-2B-Q4_K_M.gguf"
+gguf_size_bytes = 1280835840
+gguf_sha256 = "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+
+[models."qwen3.5-4b"]
+checkpoint = "Qwen/Qwen3.5-4B"
+publisher = "unsloth"
+quantization = "Q4_K_M"
+server_architecture = "qwen35"
+artifact_repo = "unsloth/Qwen3.5-4B-GGUF"
+gguf_relative_path = "unsloth/Qwen3.5-4B-GGUF/Qwen3.5-4B-Q4_K_M.gguf"
+gguf_size_bytes = 2740937888
+gguf_sha256 = "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"

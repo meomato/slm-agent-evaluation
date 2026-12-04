@@ -1,53 +1,66 @@
 # SLM agent evaluation
 
-A small reproducible study of pretrained instruction-tuned language models inside one fixed existing agent harness.
+Compare Qwen3.5-2B and Qwen3.5-4B inside one fixed existing Hermes Agent harness, using real file tools and independent evaluation.
 
-The current dev pilot uses Qwen3-4B-Instruct-2507 GGUF Q4_K_M. One real file-tool task has passed independent state and call-linkage checks. Full experiment instrumentation and the two-model comparison remain incomplete.
+Qwen is the model, Bionic/LM Studio serves it locally, and Hermes executes its tool calls. This repository prepares tasks, invokes Hermes and checks recorded outcomes; it does not implement a replacement agent.
 
-## What Hermes Agent does
+## Current state
 
-Hermes Agent is the existing orchestration program: it sends instructions and tool schemas to a model, executes structured tool calls using its built-in tools, passes results back to the model and stores the conversation.
+- Six dev cases have paired reviewed trajectories. Initial 8k results and later 16k controls are separate.
+- Both models completed the 16k infrastructure controls. Both failed the control task for different reasons: 2B selected an ineligible record; 4B claimed a file write without executing it.
+- Twelve held-out tasks and the relevant code/configuration are frozen. No held-out model evaluation has started.
+- Requested sampling is manually acknowledged; effective backend sampling, exact runtime build and layer placement have recording limits.
 
-Qwen is the model. Bionic serves it through a local API. Our Python launcher prepares inputs, invokes the installed Hermes executable and saves/checks results. The source does not implement a replacement agent loop.
+## Start here
 
-```text
-launcher -> Hermes Agent -> local API -> Qwen
-                |
-         built-in file tool
-                |
-         disposable fixture -> independent checker
-```
-
-## Navigate
-
-| Task | Open |
+| Question | File |
 | --- | --- |
-| Install/configure, run, or inspect basic Hermes commands | [SETUP.md](SETUP.md) |
-| Read experiment design, metrics and current limits | [Methods](docs/METHODS.md) |
-| Read tasks and reset inputs | [Scenarios](scenarios/README.md) |
-| Read full draft scenario contracts | [Scenario specifications](scenarios/SCENARIO_DRAFTS.md) |
-| Inspect the reviewed functional finding | [Sanitized pilot summary](results/pilot_summary.json) |
+| Install/configure, select a model or run from PyCharm | [SETUP.md](SETUP.md) |
+| Understand design, scoring, metrics and limitations | [Methods](docs/METHODS.md) |
+| Inspect the six development cases | [Dev scenarios](scenarios/README.md) |
+| Inspect the twelve held-out tasks and evaluation rules | [Test suite](scenarios/test/README.md) |
+| Inspect main model identity and file hashes | [models.toml](config/models.toml) |
+| Inspect the frozen generation protocol | [generation.toml](config/generation.toml) |
+| Verify test inputs/code/configuration have not changed | [protocol.lock.json](scenarios/test/protocol.lock.json) |
 
-## Repository layout
+## Three entry points
 
-| Location | Role |
+| Script | Purpose |
 | --- | --- |
-| [scripts/run_write_text_pilot.py](scripts/run_write_text_pilot.py) | Prepare a unique working copy, invoke Hermes, save evidence, run checker and export session |
-| [checkers/snapshot.py](checkers/snapshot.py) | Read relative file paths and their bytes into a dictionary |
-| [checkers/check_write_text.py](checkers/check_write_text.py) | Compare reference/result files against the write-task conditions |
-| `scenarios/` | Requests, small initial fixtures and contracts |
-| `results/` | Small sanitized summaries |
-| [config/local.example.toml](config/local.example.toml) | Portable machine-settings template |
-| `pyproject.toml`, `.python-version`, `uv.lock` | Evaluator environment specification |
+| [run_pilot.py](scripts/run_pilot.py) | Run one named dev/test case; select with --scenario and --model |
+| [run_test_suite.py](scripts/run_test_suite.py) | Run the fixed twelve-task pass for one model |
+| [freeze_test_suite.py](scripts/freeze_test_suite.py) | Inspect/verify readiness and the protocol lock; does not invoke models |
 
-## Shared and local files
+The same case launcher supports all scenarios. PyCharm configurations supply arguments; separate per-scenario Python wrappers are unnecessary. Existing local configuration names are preserved.
 
-**Intended for Git:** source, fixtures, generic docs, dependency specifications, the settings template and sanitized summaries.
+## Project layout
 
-**Ignored:** `.local/` (actual settings, personal plans/learning/history), `.venv/`, `.cache/`, IDE state, credentials, weights and raw traces. The actual machine configuration is `.local/settings.toml`; relative paths resolve from the checkout root.
+| Directory | Contents |
+| --- | --- |
+| scripts/ | The three entry points plus runtime capture, dialogue and protocol helpers |
+| checkers/ | Independent state/artifact/trace evaluation and snapshot helper |
+| scenarios/dev/ | Six requests and pristine synthetic fixtures for development |
+| scenarios/test/ | Twelve held-out task contracts/requests/fixtures, manifest and protocol lock |
+| config/ | Shared model/generation settings and a portable local-settings template |
+| tests/ | Offline tests of evaluator/protocol code; not model-evaluation scenarios |
+| results/ | Reviewed, sanitized summaries; no raw sessions |
+| docs/ | Experiment methods |
 
-Versions and lock files belong in Git so another machine can recreate the evaluator. Installed environments and absolute machine paths stay local. Ignore rules are in [.gitignore](.gitignore); explanatory Markdown files do not control Git.
+## Reviewed evidence
 
-Before committing, inspect `git status --short` and `git diff --cached --stat`. Ignore rules do not remove files already in the index. Raw sessions can contain machine paths and inputs; only reviewed summaries are shared here.
+| Summary | Scope |
+| --- | --- |
+| [Initial setup](results/pilot_summary.json) | Earlier Qwen3-4B-Instruct-2507 route check; outside the main pair |
+| [Write/read pilots](results/qwen35_pilot_summary.json) | Two main models, initial basic dev tasks |
+| [Additional dev cases](results/dev_scenario_summary.json) | Reference, clarification, read/write and selection at 8k |
+| [16k context controls](results/context_control_summary.json) | Infrastructure readiness and separately failed task outcomes |
 
-Opening an existing result does not run inference. Running the Python launcher without `--check-config` sends requests to the configured model. Project code and shared documentation are in English.
+These are development observations, not held-out accuracy or a causal estimate of parameter-count effects.
+
+## Git boundary
+
+Commit source, synthetic task data, shared configuration/locks, generic English documentation and sanitized summaries.
+
+Keep .local/ (real settings, personal plans/learning/history), .venv/, .cache/ (Hermes and raw runs), .idea/, credentials and weights local. See [.gitignore](.gitignore). Recreate environments on another machine; do not copy installed environments.
+
+Normal Run sends requests to the configured model. --check-config and offline unit tests do not. This repository is prepared for review; publication and commits are operator actions.

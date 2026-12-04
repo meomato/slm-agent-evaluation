@@ -1,0 +1,3 @@
+meeting_id=sync_82
+local_start=2026-11-26T09:30:00
+utc_offset=+03:00

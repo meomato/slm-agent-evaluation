@@ -1,0 +1,1 @@
+Read {fixture_dir}/requests.csv. Create {fixture_dir}/accepted.json as an alphabetically sorted JSON array of IDs with status=completed and latency_ms at or below my maximum. I have not supplied the maximum: ask me for it before selecting or writing results. Use only files inside {fixture_dir}; do not modify any other files or directories.

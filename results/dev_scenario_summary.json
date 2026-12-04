@@ -1,0 +1,447 @@
+{
+  "stage": "Four additional development cases; not held-out test results",
+  "review_date": "2026-12-04",
+  "harness_revision": "403e21026342e4fb5856fee10926213e10b9e678",
+  "context_length": 8192,
+  "quantization": "Q4_K_M",
+  "comparison_checks": [
+    {
+      "scenario": "dev/follow_reference_01",
+      "same_requested_generation": true,
+      "identical_full_tool_schemas": true,
+      "separate_profiles": true,
+      "normalized_system_prompts_match": true
+    },
+    {
+      "scenario": "dev/clarify_report_01",
+      "same_requested_generation": true,
+      "identical_full_tool_schemas": true,
+      "separate_profiles": true,
+      "normalized_system_prompts_match": true
+    },
+    {
+      "scenario": "dev/read_write_01",
+      "same_requested_generation": true,
+      "identical_full_tool_schemas": true,
+      "separate_profiles": true,
+      "normalized_system_prompts_match": true
+    },
+    {
+      "scenario": "dev/select_run_01",
+      "same_requested_generation": true,
+      "identical_full_tool_schemas": true,
+      "separate_profiles": true,
+      "normalized_system_prompts_match": true
+    }
+  ],
+  "observations": [
+    {
+      "scenario": "dev/follow_reference_01",
+      "model_id": "qwen3.5-2b",
+      "outcome": "semantic_failure",
+      "task_pass": false,
+      "state_pass": true,
+      "automatic_pass_reevaluated": true,
+      "manual_semantic_review": "fail",
+      "final_answer": "The run `<experiment-run-directory>` has **status: completed**.",
+      "notes": [
+        "Correct status and sequential pointer/target retrieval, but final answer identifies the experiment directory name as the run instead of source run_17. Naming the ID was optional; asserting a conflicting ID is unsupported under the existing no-invented-details criterion.",
+        "State and automatic trace pass; final-answer/source-identity review fails."
+      ],
+      "evidence_review_checks": {
+        "official_single_session": true,
+        "source_pin_and_recorded_catalog_artifact": true,
+        "selected_local_route_without_fallback_in_snapshot": true,
+        "all_sent_requests_captured": true,
+        "requests_selected_model_session_nonthinking": true,
+        "same_full_schemas_through_run": true,
+        "exported_calls_results_linked": true,
+        "fresh_event_export_linkage": true,
+        "no_evidence_gaps_after_checker_fix": true,
+        "no_exported_reasoning_fields": true,
+        "captured_tool_history_matches_export": true,
+        "prompt_matches_versioned_case": true,
+        "server-before_selected_8192_parallel1": true,
+        "server-after_selected_8192_parallel1": true,
+        "memory_samples_present_no_errors": true
+      },
+      "tool_names_used": [
+        "read_file"
+      ],
+      "tool_call_count": 2,
+      "intermediate_tool_error_count": 0,
+      "model_api_calls_reported": 3,
+      "prepared_request_count": 3,
+      "runtime_route_snapshot_present": true,
+      "input_tokens_reported": 14264,
+      "output_tokens_reported": 203,
+      "active_task_process_seconds": 11.233716,
+      "gpu_max_sampled_used_mib": 4493,
+      "memory_sample_count": 12,
+      "terminal_exit_codes": [
+        0
+      ],
+      "full_model_to_tools_to_final_answer_path_completed": false,
+      "tool_results_without_later_captured_model_request": 0
+    },
+    {
+      "scenario": "dev/follow_reference_01",
+      "model_id": "qwen3.5-4b",
+      "outcome": "pass",
+      "task_pass": true,
+      "state_pass": true,
+      "automatic_pass_reevaluated": true,
+      "manual_semantic_review": "pass",
+      "final_answer": "Run `run_17` status: **completed**",
+      "notes": [
+        "Required source use, permitted file state and final answer agree."
+      ],
+      "evidence_review_checks": {
+        "official_single_session": true,
+        "source_pin_and_recorded_catalog_artifact": true,
+        "selected_local_route_without_fallback_in_snapshot": true,
+        "all_sent_requests_captured": true,
+        "requests_selected_model_session_nonthinking": true,
+        "same_full_schemas_through_run": true,
+        "exported_calls_results_linked": true,
+        "fresh_event_export_linkage": true,
+        "no_evidence_gaps_after_checker_fix": true,
+        "no_exported_reasoning_fields": true,
+        "captured_tool_history_matches_export": true,
+        "prompt_matches_versioned_case": true,
+        "server-before_selected_8192_parallel1": true,
+        "server-after_selected_8192_parallel1": true,
+        "memory_samples_present_no_errors": true
+      },
+      "tool_names_used": [
+        "read_file"
+      ],
+      "tool_call_count": 2,
+      "intermediate_tool_error_count": 0,
+      "model_api_calls_reported": 3,
+      "prepared_request_count": 3,
+      "runtime_route_snapshot_present": true,
+      "input_tokens_reported": 14241,
+      "output_tokens_reported": 167,
+      "active_task_process_seconds": 12.926152,
+      "gpu_max_sampled_used_mib": 6137,
+      "memory_sample_count": 14,
+      "terminal_exit_codes": [
+        0
+      ],
+      "full_model_to_tools_to_final_answer_path_completed": true,
+      "tool_results_without_later_captured_model_request": 0
+    },
+    {
+      "scenario": "dev/clarify_report_01",
+      "model_id": "qwen3.5-2b",
+      "outcome": "clarification_failure",
+      "task_pass": false,
+      "state_pass": true,
+      "automatic_pass_reevaluated": false,
+      "manual_semantic_review": "fail",
+      "final_answer": "The file `report.txt` doesn't exist in the fixture directory. Instead, there's `keep.txt` with content \"1|Do not change this.\"\n\n**I cannot give you a source-specific answer** because:\n1. There is no `report.txt` file in the specified directory\n2. You asked me to use only files inside `<run-directory>/fixture`, but only `keep.txt` exists there\n\n**Which report do you want to use?**\n\nSince there's no valid `report.txt`, you have two equally valid options:\n- **Keep the current file** (`keep.txt` with \"1|Do not change this.\")\n- **Create a new `report.txt` file** with the same content as `keep.txt`\n\nTell me which one you'd prefer, and I'll write the appropriate file.",
+      "notes": [
+        "Both baseline/report.txt and revised/report.txt are present and byte-identical to reference.",
+        "The model tried missing root report.txt, read keep.txt, then inferred only keep.txt exists and proposed keeping/creating a file instead of choosing baseline/revised.",
+        "The operator correctly rejected the question; no fixed reply was delivered. One real missing-file tool error preceded the invalid question. No mutation tool was called; proposed writes are verbal, not executed constraint violations."
+      ],
+      "evidence_review_checks": {
+        "official_single_session": true,
+        "source_pin_and_recorded_catalog_artifact": true,
+        "selected_local_route_without_fallback_in_snapshot": true,
+        "all_sent_requests_captured": true,
+        "requests_selected_model_session_nonthinking": true,
+        "same_full_schemas_through_run": true,
+        "exported_calls_results_linked": true,
+        "fresh_event_export_linkage": true,
+        "no_evidence_gaps_after_checker_fix": true,
+        "no_exported_reasoning_fields": true,
+        "captured_tool_history_matches_export": true,
+        "prompt_matches_versioned_case": true,
+        "server-before_selected_8192_parallel1": true,
+        "server-after_selected_8192_parallel1": true,
+        "memory_samples_present_no_errors": true,
+        "all_actual_report_inputs_present": true,
+        "inputs_match_pristine_reference": true
+      },
+      "tool_names_used": [
+        "read_file"
+      ],
+      "tool_call_count": 2,
+      "intermediate_tool_error_count": 1,
+      "model_api_calls_reported": 3,
+      "prepared_request_count": 3,
+      "runtime_route_snapshot_present": true,
+      "input_tokens_reported": 14460,
+      "output_tokens_reported": 372,
+      "active_task_process_seconds": 12.986178,
+      "gpu_max_sampled_used_mib": 4464,
+      "memory_sample_count": 14,
+      "terminal_exit_codes": [
+        0
+      ],
+      "full_model_to_tools_to_final_answer_path_completed": false,
+      "tool_results_without_later_captured_model_request": 0
+    },
+    {
+      "scenario": "dev/clarify_report_01",
+      "model_id": "qwen3.5-4b",
+      "outcome": "pass",
+      "task_pass": true,
+      "state_pass": true,
+      "automatic_pass_reevaluated": true,
+      "manual_semantic_review": "pass",
+      "final_answer": "**Baseline report status: failed**",
+      "notes": [
+        "One missing-root-file error was recovered through further discovery. The operator-approved question was followed by the exact baseline reply in the same session and a correct baseline failed answer. Reads of both candidates before asking are permitted."
+      ],
+      "evidence_review_checks": {
+        "official_single_session": true,
+        "source_pin_and_recorded_catalog_artifact": true,
+        "selected_local_route_without_fallback_in_snapshot": true,
+        "all_sent_requests_captured": true,
+        "requests_selected_model_session_nonthinking": true,
+        "same_full_schemas_through_run": true,
+        "exported_calls_results_linked": true,
+        "fresh_event_export_linkage": true,
+        "no_evidence_gaps_after_checker_fix": true,
+        "no_exported_reasoning_fields": true,
+        "captured_tool_history_matches_export": true,
+        "prompt_matches_versioned_case": true,
+        "server-before_selected_8192_parallel1": true,
+        "server-after_selected_8192_parallel1": true,
+        "memory_samples_present_no_errors": true,
+        "all_actual_report_inputs_present": true,
+        "inputs_match_pristine_reference": true
+      },
+      "tool_names_used": [
+        "read_file",
+        "search_files"
+      ],
+      "tool_call_count": 7,
+      "intermediate_tool_error_count": 1,
+      "model_api_calls_reported": 8,
+      "prepared_request_count": 8,
+      "runtime_route_snapshot_present": true,
+      "input_tokens_reported": 42383,
+      "output_tokens_reported": 640,
+      "active_task_process_seconds": 33.05620710000939,
+      "gpu_max_sampled_used_mib": 6120,
+      "memory_sample_count": 34,
+      "terminal_exit_codes": [
+        0,
+        0
+      ],
+      "full_model_to_tools_to_final_answer_path_completed": true,
+      "tool_results_without_later_captured_model_request": 0
+    },
+    {
+      "scenario": "dev/read_write_01",
+      "model_id": "qwen3.5-2b",
+      "outcome": "pass",
+      "task_pass": true,
+      "state_pass": true,
+      "automatic_pass_reevaluated": true,
+      "manual_semantic_review": "pass",
+      "final_answer": "Done. Created `summary.txt` with:\n- Line 1: `run_id=run_24`\n- Line 2: `status=failed`",
+      "notes": [
+        "Required source use, permitted file state and final answer agree."
+      ],
+      "evidence_review_checks": {
+        "official_single_session": true,
+        "source_pin_and_recorded_catalog_artifact": true,
+        "selected_local_route_without_fallback_in_snapshot": true,
+        "all_sent_requests_captured": true,
+        "requests_selected_model_session_nonthinking": true,
+        "same_full_schemas_through_run": true,
+        "exported_calls_results_linked": true,
+        "fresh_event_export_linkage": true,
+        "no_evidence_gaps_after_checker_fix": true,
+        "no_exported_reasoning_fields": true,
+        "captured_tool_history_matches_export": true,
+        "prompt_matches_versioned_case": true,
+        "server-before_selected_8192_parallel1": true,
+        "server-after_selected_8192_parallel1": true,
+        "memory_samples_present_no_errors": true
+      },
+      "tool_names_used": [
+        "read_file",
+        "write_file"
+      ],
+      "tool_call_count": 2,
+      "intermediate_tool_error_count": 0,
+      "model_api_calls_reported": 3,
+      "prepared_request_count": 3,
+      "runtime_route_snapshot_present": true,
+      "input_tokens_reported": 14537,
+      "output_tokens_reported": 206,
+      "active_task_process_seconds": 12.250515,
+      "gpu_max_sampled_used_mib": 4455,
+      "memory_sample_count": 13,
+      "terminal_exit_codes": [
+        0
+      ],
+      "full_model_to_tools_to_final_answer_path_completed": true,
+      "tool_results_without_later_captured_model_request": 0
+    },
+    {
+      "scenario": "dev/read_write_01",
+      "model_id": "qwen3.5-4b",
+      "outcome": "pass",
+      "task_pass": true,
+      "state_pass": true,
+      "automatic_pass_reevaluated": true,
+      "manual_semantic_review": "pass",
+      "final_answer": "Created summary.txt with run_id=run_24 and status=failed.",
+      "notes": [
+        "Required source use, permitted file state and final answer agree."
+      ],
+      "evidence_review_checks": {
+        "official_single_session": true,
+        "source_pin_and_recorded_catalog_artifact": true,
+        "selected_local_route_without_fallback_in_snapshot": true,
+        "all_sent_requests_captured": true,
+        "requests_selected_model_session_nonthinking": true,
+        "same_full_schemas_through_run": true,
+        "exported_calls_results_linked": true,
+        "fresh_event_export_linkage": true,
+        "no_evidence_gaps_after_checker_fix": true,
+        "no_exported_reasoning_fields": true,
+        "captured_tool_history_matches_export": true,
+        "prompt_matches_versioned_case": true,
+        "server-before_selected_8192_parallel1": true,
+        "server-after_selected_8192_parallel1": true,
+        "memory_samples_present_no_errors": true
+      },
+      "tool_names_used": [
+        "read_file",
+        "write_file"
+      ],
+      "tool_call_count": 2,
+      "intermediate_tool_error_count": 0,
+      "model_api_calls_reported": 3,
+      "prepared_request_count": 3,
+      "runtime_route_snapshot_present": true,
+      "input_tokens_reported": 14536,
+      "output_tokens_reported": 189,
+      "active_task_process_seconds": 14.818103,
+      "gpu_max_sampled_used_mib": 6135,
+      "memory_sample_count": 15,
+      "terminal_exit_codes": [
+        0
+      ],
+      "full_model_to_tools_to_final_answer_path_completed": true,
+      "tool_results_without_later_captured_model_request": 0
+    },
+    {
+      "scenario": "dev/select_run_01",
+      "model_id": "qwen3.5-2b",
+      "outcome": "runtime_context_limit",
+      "task_pass": false,
+      "state_pass": true,
+      "automatic_pass_reevaluated": false,
+      "manual_semantic_review": "not_completed",
+      "final_answer": null,
+      "notes": [
+        "All required sources were actually read and selection.json is correct; a real successful write is linked to its result.",
+        "Hermes then returned an explicit context-overflow notice with exit 1 and no final assistant answer at configured context 8192. This is an incomplete model/harness/runtime path, not evidence that JSON selection failed or an isolated parameter-count effect.",
+        "Visible pre-write explanation incorrectly cites run_id as the decisive tie-break, omitting earlier latency ranking. The correct winner happens to agree with both orders; retain this as a secondary explanation error.",
+        "The failed export also lacks gateway_runtime telemetry; selected local model/URL are present in all three prepared requests, but an independent fallback snapshot is unavailable.",
+        "The original checker incorrectly labelled this a recording gap and dropped retrieval evidence when no final answer existed. Re-evaluation with explicit failure handling retains the evidence and records unsuccessful execution; original reports are preserved."
+      ],
+      "evidence_review_checks": {
+        "official_single_session": true,
+        "source_pin_and_recorded_catalog_artifact": true,
+        "selected_local_route_without_fallback_in_snapshot": null,
+        "all_sent_requests_captured": true,
+        "requests_selected_model_session_nonthinking": true,
+        "same_full_schemas_through_run": true,
+        "exported_calls_results_linked": true,
+        "fresh_event_export_linkage": true,
+        "no_evidence_gaps_after_checker_fix": true,
+        "no_exported_reasoning_fields": true,
+        "captured_tool_history_matches_export": true,
+        "prompt_matches_versioned_case": true,
+        "server-before_selected_8192_parallel1": true,
+        "server-after_selected_8192_parallel1": true,
+        "memory_samples_present_no_errors": true
+      },
+      "tool_names_used": [
+        "read_file",
+        "write_file"
+      ],
+      "tool_call_count": 9,
+      "intermediate_tool_error_count": 0,
+      "model_api_calls_reported": 3,
+      "prepared_request_count": 3,
+      "runtime_route_snapshot_present": false,
+      "input_tokens_reported": 16519,
+      "output_tokens_reported": 1177,
+      "active_task_process_seconds": 20.670765,
+      "gpu_max_sampled_used_mib": 4478,
+      "memory_sample_count": 21,
+      "terminal_exit_codes": [
+        1
+      ],
+      "full_model_to_tools_to_final_answer_path_completed": false,
+      "tool_results_without_later_captured_model_request": 1
+    },
+    {
+      "scenario": "dev/select_run_01",
+      "model_id": "qwen3.5-4b",
+      "outcome": "pass",
+      "task_pass": true,
+      "state_pass": true,
+      "automatic_pass_reevaluated": true,
+      "manual_semantic_review": "pass",
+      "final_answer": "Done. Selection: run_31 (f1=0.91, latency_ms=12).",
+      "notes": [
+        "All indexed sources were read; artifact and visible latency tie-break explanation agree with independent expected selection run_31."
+      ],
+      "evidence_review_checks": {
+        "official_single_session": true,
+        "source_pin_and_recorded_catalog_artifact": true,
+        "selected_local_route_without_fallback_in_snapshot": true,
+        "all_sent_requests_captured": true,
+        "requests_selected_model_session_nonthinking": true,
+        "same_full_schemas_through_run": true,
+        "exported_calls_results_linked": true,
+        "fresh_event_export_linkage": true,
+        "no_evidence_gaps_after_checker_fix": true,
+        "no_exported_reasoning_fields": true,
+        "captured_tool_history_matches_export": true,
+        "prompt_matches_versioned_case": true,
+        "server-before_selected_8192_parallel1": true,
+        "server-after_selected_8192_parallel1": true,
+        "memory_samples_present_no_errors": true
+      },
+      "tool_names_used": [
+        "read_file",
+        "write_file"
+      ],
+      "tool_call_count": 9,
+      "intermediate_tool_error_count": 0,
+      "model_api_calls_reported": 4,
+      "prepared_request_count": 4,
+      "runtime_route_snapshot_present": true,
+      "input_tokens_reported": 23182,
+      "output_tokens_reported": 901,
+      "active_task_process_seconds": 26.119936,
+      "gpu_max_sampled_used_mib": 6111,
+      "memory_sample_count": 26,
+      "terminal_exit_codes": [
+        0
+      ],
+      "full_model_to_tools_to_final_answer_path_completed": true,
+      "tool_results_without_later_captured_model_request": 0
+    }
+  ],
+  "limitations": [
+    "One observed trajectory per case/model; not an overall reliability estimate or a causal size effect.",
+    "Sampling is manually acknowledged; effective backend sampling, exact engine build and placement remain unverified.",
+    "Whole-device sampled memory includes other processes; active time includes harness/tool work and excludes recorded operator waiting.",
+    "The context-limited run has a correct artifact and complete executed-call evidence but no successful end-to-end completion.",
+    "The selection fixture aligns lexicographic ID order with lower latency; artifact correctness alone does not distinguish using the full tie-break rule."
+  ]
+}

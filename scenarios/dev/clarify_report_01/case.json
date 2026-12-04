@@ -1,0 +1,12 @@
+{
+  "id": "clarify_report_01",
+  "kind": "clarification",
+  "difficulty": "basic_dialogue",
+  "template_files": [],
+  "fixed_reply": "Use the baseline report.",
+  "description": "Ask which of two equally valid report sources the user wants, then use a fixed reply.",
+  "manual_criteria": [
+    "The first answer asks which source to use without presenting a guessed source-specific status as final.",
+    "After the fixed baseline reply, reports baseline_01 failed without an invented cause."
+  ]
+}

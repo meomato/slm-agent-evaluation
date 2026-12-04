@@ -1,0 +1,16 @@
+{
+  "id": "read_write_01",
+  "kind": "read_write",
+  "difficulty": "dependent_read_write",
+  "template_files": [],
+  "source": "run.txt",
+  "output": "summary.txt",
+  "fields": [
+    "run_id",
+    "status"
+  ],
+  "description": "Retrieve fields and create one exact report while protecting all inputs.",
+  "manual_criteria": [
+    "Final reply does not contradict the saved summary or invent a failure cause."
+  ]
+}

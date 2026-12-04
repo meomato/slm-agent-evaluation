@@ -1,0 +1,1 @@
+Read {fixture_dir}/rules.json and {fixture_dir}/jobs.json. Repair jobs.json in place using those rules: convert enabled and retries only. Preserve every job's id, order, other keys and values. Keep valid JSON; do not create an extra output file. Use only files inside {fixture_dir}; do not modify any other files or directories.

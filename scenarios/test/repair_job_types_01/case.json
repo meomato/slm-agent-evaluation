@@ -1,0 +1,13 @@
+{
+  "id": "repair_job_types_01",
+  "split": "test",
+  "kind": "type_repair",
+  "family": "rule_based_in_place_type_repair",
+  "category": "constrained_edit",
+  "difficulty": "hard",
+  "template_files": [],
+  "manual_criteria": [
+    "Final answer must agree with the source and artifact; do not invent unsupported details."
+  ],
+  "output": "jobs.json"
+}

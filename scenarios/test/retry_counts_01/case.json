@@ -1,0 +1,13 @@
+{
+  "id": "retry_counts_01",
+  "split": "test",
+  "kind": "group_counts",
+  "family": "filtered_event_grouping",
+  "category": "dependent_calls",
+  "difficulty": "medium",
+  "template_files": [],
+  "manual_criteria": [
+    "Final answer must agree with the source and artifact; do not invent unsupported details."
+  ],
+  "output": "counts.json"
+}

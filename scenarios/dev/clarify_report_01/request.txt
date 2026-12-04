@@ -1,0 +1,1 @@
+Read report.txt under {fixture_dir} and report its run status. There are two equally valid reports and no default source. Ask me which report to use before giving a source-specific answer. Do not change any files. Use only files inside {fixture_dir}.

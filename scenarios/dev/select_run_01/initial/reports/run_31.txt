@@ -1,0 +1,7 @@
+run_id=run_31
+split=dev
+fold=2
+status=completed
+review=approved
+f1=0.91
+latency_ms=12

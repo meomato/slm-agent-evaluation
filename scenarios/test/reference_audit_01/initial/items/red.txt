@@ -1,0 +1,2 @@
+color=red
+count=7
