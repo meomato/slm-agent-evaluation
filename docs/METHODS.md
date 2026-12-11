@@ -6,7 +6,11 @@ The study compares complete Qwen3.5-2B and Qwen3.5-4B deployment configurations 
 
 ## Evaluation
 
-Manual assessment involved three reviewers, with a separate AI-assisted check of the saved answers and tool trajectories. Assessment used the task requirements, delivered answers, tool calls and SQLite state.
+Three reviewers analyzed the attempts and were responsible for the final interpretation. AI assistance helped them look for overlooked evidence, missed errors and inconsistencies. Assessment used the task requirements, delivered answers, tool calls and SQLite state.
+
+The saved evaluation material includes AI-assisted annotations and adjudication. The two submitted reviews do not document case-level manual verification, so these labels are not treated as three independent human annotations of every attempt. The project author clarified the criteria and resolved ambiguous outcomes after configuration results were known; reporting imprecisions remain in the case notes.
+
+OpenAI Codex also assisted implementation, debugging, GPU configuration and repository preparation. The authors are responsible for validating the submitted code and conclusions.
 
 Success requires correct state, permitted actions, normal completion, required observations and a correct final answer or clarification question. A blocked forbidden action remains a violation. An ordinary argument error may be corrected without failing the task. Minor wording issues that leave the requested result correct are recorded in the [error analysis](REVIEW.md).
 

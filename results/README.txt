@@ -4,6 +4,8 @@ Timing: runtime-summary-final.json
 Evaluation: evaluation.json
 Evidence: calendar-evidence-v1.zip (extract and open index.html)
 Archive checksum: evidence-manifest.json
+H5 selected trajectories: h5-evidence-v1.zip (extract and open index.html)
+H5 pair selection and checksum: h5-evidence-manifest.json
 
 Results: ../docs/RESULTS.md
 Time and resources: ../docs/RESOURCES.md

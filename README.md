@@ -47,7 +47,9 @@ The experiments compare the baseline, four tool-interface/context hypotheses (H1
 
 ### Before and after LoRA
 
-![Task success before and after LoRA](results/lora-h5-v1/quality.png)
+![Recorded token use and turn time before and after LoRA](results/lora-h5-v1/resources.png)
+
+LoRA reduced recorded token use by **26.6% for 2B**; the paired interval for tokens after minus before is -7,592 to -2,707 per task. The 4B reduction was 6.7%, with an interval spanning zero. Both models gained 2 successes out of 40; their success-change intervals span zero. Mean turn time increased slightly for both models.
 
 [Paired results and errors](docs/RESULTS.md#h5-before-and-after-lora) | [Underlying data](results/lora-h5-v1/tables-final.json)
 
@@ -59,6 +61,7 @@ The experiments compare the baseline, four tool-interface/context hypotheses (H1
 | LoRA case-level results | [160 reviewed attempts](results/lora-h5-v1/attempts-final.json) |
 | Measured durations and resources | [Timing data](results/runtime-summary-final.json) |
 | Sanitized main-study evidence | [Archive and checksum](results/evidence-manifest.json) |
+| H5 changed-pair evidence | [Archive and case selection](results/h5-evidence-manifest.json) |
 | Training data and pinned recipe | [H5 materials](reproduction/h5/) |
 | Condition sources and schedules | [Execution manifest](reproduction/execution-manifest-v1.json) |
 

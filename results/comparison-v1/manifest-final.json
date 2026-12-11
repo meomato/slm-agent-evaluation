@@ -3,8 +3,8 @@
   "status": "complete",
   "confirmation_id": "calendar-confirm-four-hypotheses-v2",
   "artifacts_sha256": {
-    "results/comparison-v1/attempts-final.json": "bdcf787d4c74c6bf5cf6a74bad89098e15581921a7a4c5dcccac75d4a8f852f0",
-    "results/comparison-v1/tables-final.json": "79c7949c7810d93510d27724e67bb98259595983470aca0cbbc1098837904937",
+    "results/comparison-v1/attempts-final.json": "c86217ddcc2ec630a29ec3c6addb39020dd7dab8a71aa4c96dbaad403cb49628",
+    "results/comparison-v1/tables-final.json": "6834bc323473c94f1136a55666adef66ca9abde2ce2ca87d3c3a0a52c661cb79",
     "results/comparison-v1/diagnostics-final.json": "47d2e41c8b615cde23dadfa9a969bfee5559d528f2532d8e8888ae7e90ebf5dd",
     "results/comparison-v1/examples-final.json": "2f538d6563f065d7be1e2dbbcebfb0913921f192c85442719fa16a669e0aeb03"
   }

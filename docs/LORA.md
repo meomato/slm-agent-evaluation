@@ -80,3 +80,11 @@ uv run python tools/reproduce_study.py freeze --phase h5 --condition direct --na
 uv run python tools/reproduce_study.py run --phase h5 --condition direct --name h5-replica
 ```
  The two settings are 2B/direct and 4B/closed-direct. Use schedule rows with `--model`/`--task` to alternate before/after. Eight integration attempts are excluded from test scores.
+
+## Evidence
+
+The [H5 evidence archive](../results/h5-evidence-v1.zip) contains all eight before/after pairs with changed task outcomes, including regressions, and the H122 wording-limitation pair: 18 attempts in total. Extract it and open `index.html` to inspect tasks, answers, calls, observations, intermediate states and final assessments. Individual reviewer records are excluded. [Selection and checksum](../results/h5-evidence-manifest.json).
+
+```shell
+uv run python tools/export_h5_evidence.py --verify
+```

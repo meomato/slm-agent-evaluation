@@ -22,4 +22,6 @@ Errors include wrong arguments, incorrect field copying, missed clarification, m
 
 These wording issues remain in the case notes. Expected busy/not-found responses are separate from model mistakes. Recovery means correcting an error or finding a valid alternative; a successful outcome alone does not establish that the specific error was repaired.
 
+The [H5 evidence subset](../results/h5-evidence-manifest.json) includes every changed before/after verdict in both models, including regressions, and the pair containing H122. It supports case-level inspection; it is not a representative sample for estimating error prevalence.
+
 [Results](RESULTS.md) | [Methods](METHODS.md)

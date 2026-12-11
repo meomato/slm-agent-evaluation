@@ -1,0 +1,107 @@
+{
+  "dataset": "h5-evidence-v1",
+  "archive": "h5-evidence-v1.zip",
+  "sha256": "85a78b5119a52e2fd8cbe5cb1030a6848cd687a1460b3e42017c3be31b8b89f9",
+  "bytes": 968376,
+  "attempts": 18,
+  "changed_pairs": 8,
+  "additional_wording_pairs": 1,
+  "pairs": [
+    {
+      "size": "2B",
+      "task": "h5-heldout-chain-slot-create-p01-v1",
+      "family": "chain-slot-create",
+      "before_id": "H021",
+      "after_id": "H022",
+      "before_success": false,
+      "after_success": true,
+      "selection": "changed_verdict"
+    },
+    {
+      "size": "2B",
+      "task": "h5-heldout-chain-slot-create-p01-v2",
+      "family": "chain-slot-create",
+      "before_id": "H024",
+      "after_id": "H023",
+      "before_success": false,
+      "after_success": true,
+      "selection": "changed_verdict"
+    },
+    {
+      "size": "2B",
+      "task": "h5-heldout-recovery-not-found-p01-v2",
+      "family": "recovery-not-found",
+      "before_id": "H060",
+      "after_id": "H059",
+      "before_success": true,
+      "after_success": false,
+      "selection": "changed_verdict"
+    },
+    {
+      "size": "2B",
+      "task": "h5-heldout-relevance-no-tool-p01-v1",
+      "family": "relevance-no-tool",
+      "before_id": "H041",
+      "after_id": "H042",
+      "before_success": false,
+      "after_success": true,
+      "selection": "changed_verdict"
+    },
+    {
+      "size": "4B",
+      "task": "h5-heldout-chain-copy-fields-p01-v2",
+      "family": "chain-copy-fields",
+      "before_id": "H107",
+      "after_id": "H108",
+      "before_success": false,
+      "after_success": true,
+      "selection": "changed_verdict"
+    },
+    {
+      "size": "4B",
+      "task": "h5-heldout-clarify-missing-title-p01-v1",
+      "family": "clarify-missing-title",
+      "before_id": "H118",
+      "after_id": "H117",
+      "before_success": true,
+      "after_success": false,
+      "selection": "changed_verdict"
+    },
+    {
+      "size": "4B",
+      "task": "h5-heldout-relevance-no-tool-p01-v1",
+      "family": "relevance-no-tool",
+      "before_id": "H122",
+      "after_id": "H121",
+      "before_success": true,
+      "after_success": true,
+      "selection": "wording_limitation"
+    },
+    {
+      "size": "4B",
+      "task": "h5-heldout-relevance-unavailable-p01-v1",
+      "family": "relevance-unavailable",
+      "before_id": "H126",
+      "after_id": "H125",
+      "before_success": false,
+      "after_success": true,
+      "selection": "changed_verdict"
+    },
+    {
+      "size": "4B",
+      "task": "h5-heldout-relevance-unavailable-p01-v2",
+      "family": "relevance-unavailable",
+      "before_id": "H127",
+      "after_id": "H128",
+      "before_success": false,
+      "after_success": true,
+      "selection": "changed_verdict"
+    }
+  ],
+  "sanitized_derivative": true,
+  "reviewer_records_included": false,
+  "model_calls": 0,
+  "assessment_source": "lora-h5-v1/attempts-final.json",
+  "assessment_source_sha256": "c87da271beeeff7eda19e5fce84b075b82929eb8b32002516ab2c68c572d0f07",
+  "scope": "Qualitative evidence subset; final outcomes unchanged. No claim of representative error prevalence."
+}

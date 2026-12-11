@@ -38,6 +38,13 @@ Both arms use fresh matched cases and matched GGUF exports. These are separate f
 
 Both models gain 2/40 successes (+5 percentage points). Their family sensitivity intervals are -5 to +17.5 percentage points and include zero. Recorded token use falls by 26.6% for 2B and 6.7% for 4B, without a decrease in turn time.
 
+| Setting | Token change/task, after minus before | 95% family-sensitivity interval |
+| --- | ---: | ---: |
+| 2B/direct | -4,953 | -7,592 to -2,707 |
+| 4B/closed-direct | -1,035 | -2,931 to +965 |
+
+The 2B token reduction is consistent across the family resamples. The 4B interval includes zero. These intervals describe sensitivity to the authored family mix; they do not establish repeated-run reliability.
+
 ## Errors and constraints
 
 H5 case counts, before -> after; columns can overlap.
@@ -58,6 +65,7 @@ Fewer errors do not imply better recovery in every setting. Both models retain o
 | Main rows and tables | [Attempts](../results/comparison-v1/attempts-final.json), [tables](../results/comparison-v1/tables-final.json) |
 | H5 rows and tables | [Attempts](../results/lora-h5-v1/attempts-final.json), [tables](../results/lora-h5-v1/tables-final.json) |
 | Main evidence | [Archive manifest](../results/evidence-manifest.json) |
+| H5 evidence | [Changed pairs and H122](../results/h5-evidence-manifest.json) |
 | Figure output | `results/comparison-v1/`, `results/lora-h5-v1/` |
 
 [Redraw figures](../SETUP.md#figures).

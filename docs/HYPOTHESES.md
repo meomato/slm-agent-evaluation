@@ -35,6 +35,8 @@ H1/H2 form a 2 x 2 comparison. H3 and H4 are separate comparisons with control; 
 
 Cases contain two variants from each of 20 task families. Baseline dev has 12 probes per model; intervention dev has 48 attempts. H5 has 400 training and 40 development examples, with eight additional integration attempts. New H5 instances belong to the same families; unseen-family generalization is not tested.
 
+H5 asks whether LoRA improves execution of the same kinds of calendar commands on new instances, using the same tools and agent settings. Holding task families fixed serves that comparison. Transfer to new task families is a separate research question.
+
 Comparisons use the same cases across settings. Baseline repeats are separate attempts; internal tool retries are not repeats. Confirmation/H5 have one attempt per case and arm.
 
 [Tasks](TASKS.md) | [Scoring](METHODS.md) | [Results](RESULTS.md)

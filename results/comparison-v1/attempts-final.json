@@ -1,11 +1,21 @@
 {
   "version": "final",
   "evaluation": {
-    "manual_reviewers": 3,
-    "ai_assisted_check": "Separate analysis of saved answers and tool trajectories.",
-    "criteria": "Task requirements, delivered answers, tool calls and SQLite state."
+    "reviewers": 3,
+    "analysis_responsibility": "The reviewers were responsible for analysis, interpretation and final judgments.",
+    "reviewer_ai_assistance": "AI helped check for overlooked evidence, missed errors and inconsistencies. Saved evaluation material includes AI-assisted annotations and adjudication.",
+    "criteria": "Task requirements, delivered answers, tool calls and SQLite state.",
+    "documented_human_input": "The project author clarified criteria and decided the remaining ambiguous outcomes.",
+    "manual_verification_coverage": "The two submitted review files do not document case-level manual verification; complete independent human triple annotation is not claimed.",
+    "adjudication": "Disagreements were examined against task contracts and saved trajectories with AI assistance; author adjudication followed disclosure of configuration results.",
+    "technical_ai_assistance": [
+      "implementation",
+      "debugging",
+      "GPU configuration",
+      "repository preparation"
+    ]
   },
-  "label_provenance": "Consolidated final judgments from manual review and separate AI-assisted analysis.",
+  "label_provenance": "Reviewer analysis with AI-assisted annotation and consistency checks; final author adjudication.",
   "attempts": [
     {
       "public_id": "E0386",

@@ -31,10 +31,13 @@ cp config/local.toml.example .local/settings.toml
 uv run python tools/recompute_comparison.py --output .local/main.json
 uv run python tools/analyze_lora_h5.py --output .local/h5.json
 uv run python tools/summarize_runtime.py --output .local/runtime.json
+uv run python tools/verify_results.py
 uv run python -m unittest discover -s tests -q
 ```
 
 The commands read the supplied final attempt tables. Use a new output filename to repeat a calculation. The evidence ZIP opens through its extracted `index.html`.
+
+The [CI workflow](.github/workflows/offline-checks.yml) runs offline tests, result recomputation and archive checks on Linux, Windows and macOS for pushes and pull requests.
 
 ## Figures
 
