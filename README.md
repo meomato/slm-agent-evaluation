@@ -60,8 +60,8 @@ LoRA reduced recorded token use by **26.6% for 2B**; the paired interval for tok
 | Main case-level results | [720 reviewed attempts](results/comparison-v1/attempts-final.json) |
 | LoRA case-level results | [160 reviewed attempts](results/lora-h5-v1/attempts-final.json) |
 | Measured durations and resources | [Timing data](results/runtime-summary-final.json) |
-| Sanitized main-study evidence | [Archive and checksum](results/evidence-manifest.json) |
-| H5 changed-pair evidence | [Archive and case selection](results/h5-evidence-manifest.json) |
+| Sanitized main-study evidence | [Download ZIP](https://github.com/meomato/slm-agent-evaluation/releases/download/calendar-evidence-v1/calendar-evidence-v1.zip) · [SHA-256 and manifest](results/evidence-manifest.json) |
+| H5 changed-pair evidence | [Download ZIP](https://raw.githubusercontent.com/meomato/slm-agent-evaluation/master/results/h5-evidence-v1.zip) · [Case selection and SHA-256](results/h5-evidence-manifest.json) |
 | Training data and pinned recipe | [H5 materials](reproduction/h5/) |
 | Condition sources and schedules | [Execution manifest](reproduction/execution-manifest-v1.json) |
 
