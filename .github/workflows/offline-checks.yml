@@ -40,9 +40,12 @@ jobs:
         run: uv sync --locked
       - name: Run offline tests
         run: uv run python -m unittest discover -s tests -q
+      - name: Download calendar evidence
+        shell: bash
+        run: curl --fail --location --retry 3 --output results/calendar-evidence-v1.zip https://github.com/meomato/slm-agent-evaluation/releases/download/calendar-evidence-v1/calendar-evidence-v1.zip
       - name: Recompute and verify public results
         run: uv run python tools/verify_results.py
       - name: Check public files and archives
-        run: uv run python tools/check_public_release.py --staged --output .local/release-check.json
+        run: uv run python tools/check_public_release.py --output .local/release-check.json
       - name: Check that published inputs are unchanged
         run: git diff --exit-code
