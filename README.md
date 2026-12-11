@@ -1,8 +1,8 @@
-# Tool use by small language models
+# Small Language Models as Tool-Calling Agents
+
+[![Offline checks](https://github.com/meomato/slm-agent-evaluation/actions/workflows/offline-checks.yml/badge.svg)](https://github.com/meomato/slm-agent-evaluation/actions/workflows/offline-checks.yml)
 
 A study of Qwen3.5-2B and Qwen3.5-4B using tools in a fixed Hermes agent. The environment is a synthetic SQLite calendar with six MCP tools. Tasks cover single actions, dependent tool chains, clarification, revision, recovery and access boundaries.
-
-The experiments compare the baseline, four tool-interface/context hypotheses (H1-H4), and a matched LoRA before/after study (H5). The release contains source code, task definitions, reviewed results, reproducible statistics and figures.
 
 ## Repository
 
