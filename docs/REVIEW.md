@@ -2,6 +2,34 @@
 
 Errors include wrong arguments, incorrect field copying, missed clarification, missing observations and forbidden actions. A correct final result can follow an argument error; a blocked forbidden action still violates the task constraints.
 
+## Baseline error types
+
+| Error type | Qwen3.5-2B | Qwen3.5-4B |
+| --- | ---: | ---: |
+| Argument errors | 49 | 14 |
+| Tool-selection errors | 16 | 4 |
+| Unsupported claims | 12 | 5 |
+| Missing clarification | 7 | 6 |
+| Observation-use errors | 4 | 0 |
+| Constraint violations | 2 | 5 |
+| Unnecessary clarification | 2 | 1 |
+| Dependency errors | 0 | 4 |
+| Looping | 1 | 0 |
+
+Counts are attempts with each saved error label, out of 120 baseline attempts per model (40 cases with three repeats). Categories are non-exclusive and may overlap within an attempt. Repaired errors remain counted even when the final outcome is successful.
+
+Argument errors were the most frequent label for both models (49/120 for 2B and 14/120 for 4B). Tool-selection errors were also less frequent with 4B (4 versus 16), while missing clarification remained similar (6 versus 7). The larger model had more constraint and dependency error labels (5 versus 2 and 4 versus 0). Higher overall success therefore did not imply fewer errors in every category.
+
+Source: [`error_labels_candidates` in the final attempts](../results/comparison-v1/attempts-final.json), filtered to `stage == "baseline"`. The same counts appear in `error_candidates_nonexclusive` in the [final summary](../results/comparison-v1/tables-final.json). These are saved reviewer labels with AI-assisted checking; they are not new annotations.
+
+Reproduce the table without model inference:
+
+```shell
+uv run python tools/render_error_table.py --output .local/baseline-errors.md
+```
+
+Omit `--output` to print the table. An existing output file is not overwritten.
+
 ## Examples
 
 | Case | What happened | Outcome |

@@ -66,6 +66,8 @@ runs/
 outputs/
 artifacts/
 results/raw/
+# Downloaded release asset; CI retrieves it from GitHub Releases.
+/results/calendar-evidence-v1.zip
 *.log
 *.tmp
 

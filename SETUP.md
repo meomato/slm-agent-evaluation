@@ -33,6 +33,7 @@ Before running `tools/verify_results.py`, download [calendar-evidence-v1.zip](ht
 uv run python tools/recompute_comparison.py --output .local/main.json
 uv run python tools/analyze_lora_h5.py --output .local/h5.json
 uv run python tools/summarize_runtime.py --output .local/runtime.json
+uv run python tools/render_error_table.py --output .local/baseline-errors.md
 uv run python tools/verify_results.py
 uv run python -m unittest discover -s tests -q
 ```

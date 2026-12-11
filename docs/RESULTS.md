@@ -7,6 +7,8 @@
 | 2B | 48 | 40.0% |
 | 4B | 95 | 79.2% |
 
+The [baseline error-type table and analysis](REVIEW.md#baseline-error-types) compare argument, tool-selection, clarification and other error labels across the same attempts.
+
 ## H1-H4
 
 Each setting has 40 cases per model. Success includes the task result, action constraints and required observations.
