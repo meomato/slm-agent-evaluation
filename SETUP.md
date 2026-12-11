@@ -27,6 +27,8 @@ cp config/local.toml.example .local/settings.toml
 
 ## Analyze saved results
 
+Before running `tools/verify_results.py`, download [calendar-evidence-v1.zip](https://github.com/meomato/slm-agent-evaluation/releases/download/calendar-evidence-v1/calendar-evidence-v1.zip) and save it as `results/calendar-evidence-v1.zip`.
+
 ```shell
 uv run python tools/recompute_comparison.py --output .local/main.json
 uv run python tools/analyze_lora_h5.py --output .local/h5.json
