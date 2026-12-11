@@ -41,6 +41,10 @@ A study of Qwen3.5-2B and Qwen3.5-4B using tools in a fixed Hermes agent. The en
 
 ### Tool-use settings
 
+On the same 40 calendar tasks, Qwen3.5-2B went from **16/40 (40%)** with the original tool-discovery setup (`Control`) to **27/40 (67.5%)** when all six tool schemas were provided upfront (`Direct`).
+
+Qwen3.5-4B solved **31/40 (77.5%)** in both settings.
+
 ![Task success across the six settings](results/comparison-v1/success.png)
 
 [Results](docs/RESULTS.md#h1-h4) | [Underlying data](results/comparison-v1/tables-final.json)
