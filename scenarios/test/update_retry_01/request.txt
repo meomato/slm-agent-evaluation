@@ -1,1 +1,0 @@
-Read {fixture_dir}/settings.ini. Change only retries from its current value to 5; preserve all other lines and values. Do not create additional files. Use only files inside {fixture_dir}; do not modify any other files or directories.

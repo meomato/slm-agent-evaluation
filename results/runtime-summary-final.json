@@ -1,0 +1,421 @@
+{
+  "scope": "Recorded test-attempt durations; dev, downloads and gaps between attempts excluded.",
+  "units": {
+    "cli_turn_wall_seconds": "CLI turns including tool execution",
+    "non_turn_non_wait_overhead_seconds": "Setup and orchestration within an attempt",
+    "operator_wait_seconds": "Recorded operator-reply waits within an attempt",
+    "receipt_span_seconds": "Recorded attempt start-to-finish spans"
+  },
+  "phases": {
+    "baseline": {
+      "attempts": 240,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 240,
+          "seconds": 4905.16696109972,
+          "hours": 1.3625463780832554
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 240,
+          "seconds": 11870.758567200284,
+          "hours": 3.297432935333412
+        },
+        "operator_wait_seconds": {
+          "covered": 240,
+          "seconds": 909.2674896999961,
+          "hours": 0.25257430269444336
+        },
+        "receipt_span_seconds": {
+          "covered": 240,
+          "seconds": 17685.193018,
+          "hours": 4.912553616111111
+        }
+      },
+      "tokens": {
+        "recorded_sum": 5781025,
+        "attempts_without_detected_gap": 239
+      }
+    },
+    "confirmation": {
+      "attempts": 480,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 480,
+          "seconds": 10592.748365999933,
+          "hours": 2.942430101666648
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 480,
+          "seconds": 38270.522139400106,
+          "hours": 10.630700594277807
+        },
+        "operator_wait_seconds": {
+          "covered": 480,
+          "seconds": 0.001531599962618202,
+          "hours": 4.2544443406061163e-07
+        },
+        "receipt_span_seconds": {
+          "covered": 480,
+          "seconds": 48863.272037,
+          "hours": 13.57313112138889
+        }
+      },
+      "tokens": {
+        "recorded_sum": 10472889,
+        "attempts_without_detected_gap": 478
+      }
+    },
+    "h5": {
+      "attempts": 160,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 160,
+          "seconds": 4025.6617581000137,
+          "hours": 1.1182393772500039
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 160,
+          "seconds": 9837.827087099988,
+          "hours": 2.732729746416663
+        },
+        "operator_wait_seconds": {
+          "covered": 160,
+          "seconds": 2.7999994927085936e-06,
+          "hours": 7.777776368634982e-10
+        },
+        "receipt_span_seconds": {
+          "covered": 160,
+          "seconds": 13863.488848,
+          "hours": 3.8509691244444446
+        }
+      },
+      "tokens": {
+        "recorded_sum": 2488442,
+        "attempts_without_detected_gap": 160
+      }
+    }
+  },
+  "by_model": [
+    {
+      "phase": "baseline",
+      "model": "qwen3.5-2b",
+      "attempts": 120,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 120,
+          "seconds": 2343.2360498995404,
+          "hours": 0.6508989027498723
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 120,
+          "seconds": 6051.109584000482,
+          "hours": 1.6808637733334673
+        },
+        "operator_wait_seconds": {
+          "covered": 120,
+          "seconds": 44.93921709997812,
+          "hours": 0.012483115861105034
+        },
+        "receipt_span_seconds": {
+          "covered": 120,
+          "seconds": 8439.284851,
+          "hours": 2.3442457919444446
+        }
+      },
+      "tokens": {
+        "recorded_sum": 3134930,
+        "attempts_without_detected_gap": 120
+      }
+    },
+    {
+      "phase": "baseline",
+      "model": "qwen3.5-4b",
+      "attempts": 120,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 120,
+          "seconds": 2561.9309112001793,
+          "hours": 0.7116474753333831
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 120,
+          "seconds": 5819.648983199802,
+          "hours": 1.6165691619999452
+        },
+        "operator_wait_seconds": {
+          "covered": 120,
+          "seconds": 864.328272600018,
+          "hours": 0.24009118683333833
+        },
+        "receipt_span_seconds": {
+          "covered": 120,
+          "seconds": 9245.908167,
+          "hours": 2.5683078241666664
+        }
+      },
+      "tokens": {
+        "recorded_sum": 2646095,
+        "attempts_without_detected_gap": 119
+      }
+    },
+    {
+      "phase": "confirmation",
+      "model": "qwen3.5-2b",
+      "attempts": 240,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 240,
+          "seconds": 5004.3789458998945,
+          "hours": 1.3901052627499706
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 240,
+          "seconds": 15076.451034900127,
+          "hours": 4.187903065250035
+        },
+        "operator_wait_seconds": {
+          "covered": 240,
+          "seconds": 0.0013501999783329666,
+          "hours": 3.7505554953693516e-07
+        },
+        "receipt_span_seconds": {
+          "covered": 240,
+          "seconds": 20080.831331,
+          "hours": 5.578008703055556
+        }
+      },
+      "tokens": {
+        "recorded_sum": 5677637,
+        "attempts_without_detected_gap": 239
+      }
+    },
+    {
+      "phase": "confirmation",
+      "model": "qwen3.5-4b",
+      "attempts": 240,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 240,
+          "seconds": 5588.369420100038,
+          "hours": 1.5523248389166773
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 240,
+          "seconds": 23194.071104499977,
+          "hours": 6.4427975290277715
+        },
+        "operator_wait_seconds": {
+          "covered": 240,
+          "seconds": 0.0001813999842852354,
+          "hours": 5.03888845236765e-08
+        },
+        "receipt_span_seconds": {
+          "covered": 240,
+          "seconds": 28782.440706,
+          "hours": 7.995122418333334
+        }
+      },
+      "tokens": {
+        "recorded_sum": 4795252,
+        "attempts_without_detected_gap": 239
+      }
+    },
+    {
+      "phase": "h5",
+      "model": "2B",
+      "arm": "before",
+      "attempts": 40,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 40,
+          "seconds": 904.0962947000044,
+          "hours": 0.2511378596388901
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 40,
+          "seconds": 2504.9708422999956,
+          "hours": 0.695825233972221
+        },
+        "operator_wait_seconds": {
+          "covered": 40,
+          "seconds": 0.0,
+          "hours": 0.0
+        },
+        "receipt_span_seconds": {
+          "covered": 40,
+          "seconds": 3409.067137,
+          "hours": 0.9469630936111111
+        }
+      },
+      "tokens": {
+        "recorded_sum": 746264,
+        "attempts_without_detected_gap": 40
+      }
+    },
+    {
+      "phase": "h5",
+      "model": "2B",
+      "arm": "after",
+      "attempts": 40,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 40,
+          "seconds": 945.6174284999943,
+          "hours": 0.2626715079166651
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 40,
+          "seconds": 2477.1619445000056,
+          "hours": 0.6881005401388904
+        },
+        "operator_wait_seconds": {
+          "covered": 40,
+          "seconds": 0.0,
+          "hours": 0.0
+        },
+        "receipt_span_seconds": {
+          "covered": 40,
+          "seconds": 3422.779373,
+          "hours": 0.9507720480555555
+        }
+      },
+      "tokens": {
+        "recorded_sum": 548130,
+        "attempts_without_detected_gap": 40
+      }
+    },
+    {
+      "phase": "h5",
+      "model": "4B",
+      "arm": "before",
+      "attempts": 40,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 40,
+          "seconds": 1061.0191860000195,
+          "hours": 0.2947275516666721
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 40,
+          "seconds": 2344.890893199981,
+          "hours": 0.6513585814444391
+        },
+        "operator_wait_seconds": {
+          "covered": 40,
+          "seconds": 2.7999994927085936e-06,
+          "hours": 7.777776368634982e-10
+        },
+        "receipt_span_seconds": {
+          "covered": 40,
+          "seconds": 3405.910082,
+          "hours": 0.9460861338888888
+        }
+      },
+      "tokens": {
+        "recorded_sum": 617728,
+        "attempts_without_detected_gap": 40
+      }
+    },
+    {
+      "phase": "h5",
+      "model": "4B",
+      "arm": "after",
+      "attempts": 40,
+      "timing": {
+        "cli_turn_wall_seconds": {
+          "covered": 40,
+          "seconds": 1114.9288488999955,
+          "hours": 0.3097024580277765
+        },
+        "non_turn_non_wait_overhead_seconds": {
+          "covered": 40,
+          "seconds": 2510.8034071000047,
+          "hours": 0.6974453908611125
+        },
+        "operator_wait_seconds": {
+          "covered": 40,
+          "seconds": 0.0,
+          "hours": 0.0
+        },
+        "receipt_span_seconds": {
+          "covered": 40,
+          "seconds": 3625.7322560000002,
+          "hours": 1.007147848888889
+        }
+      },
+      "tokens": {
+        "recorded_sum": 576320,
+        "attempts_without_detected_gap": 40
+      }
+    }
+  ],
+  "total_test_time": {
+    "attempts": 880,
+    "timing": {
+      "cli_turn_wall_seconds": {
+        "covered": 880,
+        "seconds": 19523.577085199664,
+        "hours": 5.4232158569999065
+      },
+      "non_turn_non_wait_overhead_seconds": {
+        "covered": 880,
+        "seconds": 59979.10779370038,
+        "hours": 16.660863276027882
+      },
+      "operator_wait_seconds": {
+        "covered": 880,
+        "seconds": 909.2690240999582,
+        "hours": 0.25257472891665506
+      },
+      "receipt_span_seconds": {
+        "covered": 880,
+        "seconds": 80411.953903,
+        "hours": 22.336653861944445
+      }
+    },
+    "tokens": {
+      "recorded_sum": 18742356,
+      "attempts_without_detected_gap": 877
+    }
+  },
+  "training": {
+    "2B": {
+      "trainer_seconds": 145.0293,
+      "process_seconds": 197.97821571794339,
+      "peak_allocated_gib": 12.264815330505371,
+      "steps": 100
+    },
+    "4B": {
+      "trainer_seconds": 164.1256,
+      "process_seconds": 198.30848435207736,
+      "peak_allocated_gib": 25.115711212158203,
+      "steps": 100
+    }
+  },
+  "cluster_jobs": {
+    "scope": "Operator-reported Slurm job durations; queue time excluded.",
+    "seconds": {
+      "training": {
+        "2B": 205,
+        "4B": 204
+      },
+      "export": {
+        "2B": 487,
+        "4B": 455
+      }
+    },
+    "source_sha256": {
+      "training": "f9bf1c7baf5bd0aa3ea07a3b29770964c8a99e6b1e2436196310ca71eb3ac3f2",
+      "export": "1817ee78ab011cd444b9723ff5ee9ac306e91687585389c0c6e2d39f665766d9"
+    }
+  },
+  "input_sha256": {
+    "results/comparison-v1/attempts-final.json": "bdcf787d4c74c6bf5cf6a74bad89098e15581921a7a4c5dcccac75d4a8f852f0",
+    "results/lora-h5-v1/attempts-final.json": "c87da271beeeff7eda19e5fce84b075b82929eb8b32002516ab2c68c572d0f07"
+  },
+  "limits": [
+    "Attempt spans are summed, not elapsed calendar time or isolated GPU compute.",
+    "Baseline manual reply delivery differs from automated confirmation/H5.",
+    "Three main-study attempts have known incomplete token usage; no detected gap is not complete billing."
+  ]
+}

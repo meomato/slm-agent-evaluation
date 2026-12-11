@@ -1,0 +1,28 @@
+study_id = "calendar-v2.1"
+status = "context16k_no_auto_compaction"
+hermes_revision = "403e21026342e4fb5856fee10926213e10b9e678"
+models = ["qwen3.5-2b", "qwen3.5-4b"]
+repeats = 3
+context_length = 16384
+compression_enabled = false
+max_turns = 8
+seconds_per_user_turn = 240
+max_user_turns = 2
+concurrency = 1
+reasoning_effort = "none"
+tool_exposure = "deferred"
+server_generation_profile = "slm-qwen35-context16k-v2"
+
+[sampling]
+# Manually configured in Bionic. These are not claimed to be injected into requests.
+temperature = 0.7
+top_p = 0.8
+top_k = 20
+min_p = 0.0
+repeat_penalty = 1.0
+seed = 42
+max_tokens = 1024
+
+[interpretation]
+independent_sampling_verified = false
+comparison = "Two complete deployment configurations in fixed Hermes; not a causal parameter-count study."

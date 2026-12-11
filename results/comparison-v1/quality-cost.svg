@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1000" height="560" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 560" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1000" height="560"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-560)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1000" height="560" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="530" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1060) scale(1,-1)">Success and token use</text>
+			<path d="M 231.666667,100 L 231.666667,450 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="223.60666666666665" y="81" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,162) scale(1,-1)">15k</text>
+			<path d="M 451.111111,100 L 451.111111,450 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="443.0511111111111" y="81" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,162) scale(1,-1)">20k</text>
+			<path d="M 670.555556,100 L 670.555556,450 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="662.4955555555556" y="81" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,162) scale(1,-1)">25k</text>
+			<path d="M 890,100 L 890,450 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="881.94" y="81" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,162) scale(1,-1)">30k</text>
+			<path d="M 100,100 L 890,100 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="74.88" y="97.0" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,194) scale(1,-1)">30</text>
+			<path d="M 100,158.333333 L 890,158.333333 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="74.88" y="155.33333333333337" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,310) scale(1,-1)">40</text>
+			<path d="M 100,216.666667 L 890,216.666667 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="74.88" y="213.66666666666669" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,427) scale(1,-1)">50</text>
+			<path d="M 100,275 L 890,275 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="74.88" y="272.0" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,544) scale(1,-1)">60</text>
+			<path d="M 100,333.333333 L 890,333.333333 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="74.88" y="330.3333333333333" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,660) scale(1,-1)">70</text>
+			<path d="M 100,391.666667 L 890,391.666667 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="74.88" y="388.6666666666667" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,777) scale(1,-1)">80</text>
+			<path d="M 100,450 L 890,450 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="74.88" y="447.00000000000006" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,894) scale(1,-1)">90</text>
+			<circle cx="647.4030694444444" cy="158.33333333333337" r="5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="654.4030694444444" y="163.33333333333337" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,326) scale(1,-1)">Control</text>
+			<circle cx="393.02526388888896" cy="318.75" r="5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="381.02526388888896" y="327.75" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,655) scale(1,-1)">Direct</text>
+			<circle cx="807.5130277777778" cy="187.5" r="5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="814.5130277777778" y="192.5" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,385) scale(1,-1)">Closed</text>
+			<circle cx="445.47468055555555" cy="318.75" r="5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="452.47468055555555" y="304.75" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,609) scale(1,-1)">Direct + closed</text>
+			<circle cx="702.2202916666665" cy="202.08333333333334" r="5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="709.2202916666665" y="207.08333333333334" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,414) scale(1,-1)">State</text>
+			<circle cx="673.9931527777778" cy="245.83333333333337" r="5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="680.9931527777778" y="250.83333333333337" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,501) scale(1,-1)">Report</text>
+			<circle cx="463.6699166666667" cy="377.08333333333337" r="5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="470.6699166666667" y="382.08333333333337" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,764) scale(1,-1)">Control</text>
+			<circle cx="290.85412500000007" cy="377.08333333333337" r="5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="297.85412500000007" y="382.08333333333337" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,764) scale(1,-1)">Direct</text>
+			<circle cx="548.1121388888889" cy="391.6666666666667" r="5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="555.1121388888889" y="396.6666666666667" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,793) scale(1,-1)">Closed</text>
+			<circle cx="226.70173611111113" cy="406.24999999999994" r="5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="233.70173611111113" y="411.24999999999994" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,822) scale(1,-1)">Direct + closed</text>
+			<circle cx="562.7918749999999" cy="362.5" r="5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="569.7918749999999" y="369.5" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,739) scale(1,-1)">State</text>
+			<circle cx="609.3272638888889" cy="362.5" r="5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="616.3272638888889" y="350.5" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,701) scale(1,-1)">Report</text>
+			<text x="100" y="476" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,952) scale(1,-1)">Success (%)</text>
+			<text x="330" y="53" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,106) scale(1,-1)">Recorded tokens per task (input + output)</text>
+			<text x="24" y="29" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,58) scale(1,-1)">2B</text>
+			<text x="70" y="29" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,58) scale(1,-1)">4B</text>
+			<circle cx="180" cy="33" r="4" style="stroke: rgb(32%,37%,45%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="193" y="29" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,58) scale(1,-1)">Incomplete token count</text>
+		</g>
+	</g>
+</svg>

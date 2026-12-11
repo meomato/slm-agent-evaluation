@@ -1,3 +1,0 @@
-code=TULIP-74
-owner=Ravi
-phase=queued

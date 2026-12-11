@@ -1,0 +1,5 @@
+{
+  "manual_reviewers": 3,
+  "ai_assisted_check": "Separate analysis of saved answers and tool trajectories.",
+  "criteria": "Task requirements, delivered answers, tool calls and SQLite state."
+}

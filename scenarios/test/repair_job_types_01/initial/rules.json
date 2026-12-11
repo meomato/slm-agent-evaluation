@@ -1,7 +1,0 @@
-{
-  "enabled": {
-    "YES": true,
-    "NO": false
-  },
-  "retries": "Convert a nonnegative decimal digit string to a base-10 JSON integer."
-}

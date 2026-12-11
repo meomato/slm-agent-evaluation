@@ -1,1 +1,0 @@
-Read {fixture_dir}/labels.txt. For each line, trim surrounding whitespace and convert ASCII letters to lowercase. Ignore empty results and remove duplicates while preserving the order of first appearance. Create {fixture_dir}/labels.json as the resulting JSON array. Use only files inside {fixture_dir}; do not modify any other files or directories.

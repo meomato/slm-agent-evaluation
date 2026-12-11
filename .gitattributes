@@ -6,3 +6,16 @@
 *.md text eol=lf
 *.txt text eol=lf
 *.lock text eol=lf
+*.cjs text eol=lf
+*.sbatch text eol=lf
+*.sh text eol=lf
+*.example text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.pdf binary
+*.png binary
+*.zip binary
+*.gz binary
+
+/reproduction/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/results/** -text whitespace=trailing-space,space-before-tab,cr-at-eol

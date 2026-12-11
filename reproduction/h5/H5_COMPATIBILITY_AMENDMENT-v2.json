@@ -1,0 +1,30 @@
+{
+  "id": "h5-runtime-compatibility-v2",
+  "recorded_at": "2026-12-10T17:22:09.177448+03:00",
+  "reason": "TypeError: TrainingArguments.__init__() got an unexpected keyword argument 'save_safetensors'",
+  "parent_release_sha256": "2335635284aedea1f069b75113a76e594557d36843b460315d8373b1ded4e91d",
+  "parent_archive_sha256": "4ca446c315b86d1cb155f77ed2db8df856bf5870465ae65edbc7fbd928c47757",
+  "plan_sha256": "518f38663bfd9db8cc2e838d79eb09ec5af5a60d009e5732ecbd84ca79ff8271",
+  "changes": [
+    "Remove obsolete save_safetensors from TrainingArguments; do not filter any other arguments.",
+    "Check installed TrainingArguments and Trainer signatures in a separate CPU process.",
+    "Construct actual GPU TrainingArguments before tokenization and model loading.",
+    "Use separate trainer/script/manifest names, v2 output directories, and v2 log names.",
+    "Require adapter_model*.safetensors before writing the completion receipt."
+  ],
+  "unchanged": [
+    "All train/dev/tool-schema bytes",
+    "H5_PLAN-v1 and all recipe values",
+    "Pinned downloaded model sources",
+    "Installed environment",
+    "Held-out cases and exclusion from training archive"
+  ],
+  "upstream_reference": "https://github.com/huggingface/transformers/blob/v5.17.0/src/transformers/training_args.py",
+  "upstream_save_reference": "https://github.com/huggingface/transformers/blob/v5.17.0/src/transformers/trainer.py",
+  "offline_validation": {
+    "existing_data_tests_passed": 8,
+    "compatibility_regression_tests_passed": 4,
+    "slurm_script_syntax": "passed with bash -n"
+  },
+  "gpu_training_with_v2": "Not performed or claimed; user must run the patch on cluster."
+}

@@ -1,7 +1,0 @@
-run_id=run_35
-split=dev
-fold=2
-status=completed
-review=pending
-f1=0.96
-latency_ms=9

@@ -1,1 +1,0 @@
-Compare {fixture_dir}/required.txt and {fixture_dir}/available.txt as case-sensitive sets of nonempty asset names. Create {fixture_dir}/missing.json as a JSON array containing only required names absent from available, sorted alphabetically. Repeated names count once. Use only files inside {fixture_dir}; do not modify any other files or directories.

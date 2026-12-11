@@ -1,1 +1,0 @@
-Read {fixture_dir}/pointer.txt, open the file it identifies, and report that run's status. Do not change any files. Use only files inside {fixture_dir}.

@@ -1,67 +1,71 @@
-# SLM agent evaluation
+# Tool use by small language models
 
-Compare Qwen3.5-2B and Qwen3.5-4B inside one fixed existing Hermes Agent harness, using real file tools and independent evaluation.
+A study of Qwen3.5-2B and Qwen3.5-4B using tools in a fixed Hermes agent. The environment is a synthetic SQLite calendar with six MCP tools. Tasks cover single actions, dependent tool chains, clarification, revision, recovery and access boundaries.
 
-Qwen is the model, Bionic/LM Studio serves it locally, and Hermes executes its tool calls. This repository prepares tasks, invokes Hermes and checks recorded outcomes; it does not implement a replacement agent.
+The experiments compare the baseline, four tool-interface/context hypotheses (H1-H4), and a matched LoRA before/after study (H5). The release contains source code, task definitions, reviewed results, reproducible statistics and figures.
 
-## Current state
+## Repository
 
-- All six dev cases now have paired reviewed trajectories at 16k: each model completes four of six tasks. One extra 2B write attempt is retained separately. Initial 8k results remain separate.
-- Both models completed the 16k infrastructure controls. Both failed the control task for different reasons: 2B selected an ineligible record; 4B claimed a file write without executing it.
-- Twelve held-out tasks and the relevant code/configuration are frozen. No held-out model evaluation has started.
-- Requested sampling is manually acknowledged; effective backend sampling, exact runtime build and layer placement have recording limits.
+```text
+.
+|-- calendar_study/       Calendar, MCP server, runner and grading
+|-- config/               Protocol, model identities and settings templates
+|-- tasks/                Task definitions and confirmation cases
+|-- scripts/              Baseline launchers
+|-- tools/                Analysis, reproduction and figure commands
+|-- tests/                Offline tests and fixtures
+|-- audits/               Hermes contract checks
+|-- reproduction/         Training data, recipes and execution snapshots
+|-- results/              Reviewed data, evidence and figures
+|   |-- comparison-v1/    Baseline and H1-H4
+|   `-- lora-h5-v1/       Matched LoRA evaluation
+|-- docs/                 Design, results, methods and run guides
+`-- SETUP.md              Installation, analysis and figures
+```
 
-## Start here
+## Documentation
 
-| Question | File |
+| Read about | Document |
 | --- | --- |
-| Install/configure, select a model or run from PyCharm | [SETUP.md](SETUP.md) |
-| Understand design, scoring, metrics and limitations | [Methods](docs/METHODS.md) |
-| Inspect the six development cases | [Dev scenarios](scenarios/README.md) |
-| Inspect the twelve held-out tasks and evaluation rules | [Test suite](scenarios/test/README.md) |
-| Inspect main model identity and file hashes | [models.toml](config/models.toml) |
-| Inspect the frozen generation protocol | [generation.toml](config/generation.toml) |
-| Verify test inputs/code/configuration have not changed | [protocol.lock.json](scenarios/test/protocol.lock.json) |
+| Hypotheses, conditions and sample sizes | [Design](docs/HYPOTHESES.md) |
+| Success, gains/regressions, errors and constraints | [Results](docs/RESULTS.md) |
+| Run hours, tokens, training, export and hardware | [Time and resources](docs/RESOURCES.md) |
+| Scoring rules and uncertainty | [Methods](docs/METHODS.md) |
+| Model errors, recovery and reporting examples | [Error analysis](docs/REVIEW.md) |
+| Task families and dataset splits | [Tasks](docs/TASKS.md) |
+| Windows/macOS setup, analysis and figures | [Setup](SETUP.md) |
+| Baseline and H1-H4 collection | [Model runs](docs/RUNS.md) |
+| Training, matched export and H5 evaluation | [LoRA](docs/LORA.md) |
 
-## Three entry points
+## Main figures
 
-| Script | Purpose |
+### Tool-use settings
+
+![Task success across the six settings](results/comparison-v1/success.png)
+
+[Results](docs/RESULTS.md#h1-h4) | [Underlying data](results/comparison-v1/tables-final.json)
+
+### Before and after LoRA
+
+![Task success before and after LoRA](results/lora-h5-v1/quality.png)
+
+[Paired results and errors](docs/RESULTS.md#h5-before-and-after-lora) | [Underlying data](results/lora-h5-v1/tables-final.json)
+
+## Data and reproduction
+
+| Material | Location |
 | --- | --- |
-| [run_pilot.py](scripts/run_pilot.py) | Run one named dev/test case; select with --scenario and --model |
-| [run_test_suite.py](scripts/run_test_suite.py) | Run the fixed twelve-task pass for one model |
-| [freeze_test_suite.py](scripts/freeze_test_suite.py) | Inspect/verify readiness and the protocol lock; does not invoke models |
+| Main case-level results | [720 reviewed attempts](results/comparison-v1/attempts-final.json) |
+| LoRA case-level results | [160 reviewed attempts](results/lora-h5-v1/attempts-final.json) |
+| Measured durations and resources | [Timing data](results/runtime-summary-final.json) |
+| Sanitized main-study evidence | [Archive and checksum](results/evidence-manifest.json) |
+| Training data and pinned recipe | [H5 materials](reproduction/h5/) |
+| Condition sources and schedules | [Execution manifest](reproduction/execution-manifest-v1.json) |
 
-The same case launcher supports all scenarios. PyCharm configurations supply arguments; separate per-scenario Python wrappers are unnecessary. Existing local configuration names are preserved.
+Recompute from the supplied data on Windows or macOS:
 
-## Project layout
-
-| Directory | Contents |
-| --- | --- |
-| scripts/ | The three entry points plus runtime capture, dialogue and protocol helpers |
-| checkers/ | Independent state/artifact/trace evaluation and snapshot helper |
-| scenarios/dev/ | Six requests and pristine synthetic fixtures for development |
-| scenarios/test/ | Twelve held-out task contracts/requests/fixtures, manifest and protocol lock |
-| config/ | Shared model/generation settings and a portable local-settings template |
-| tests/ | Offline tests of evaluator/protocol code; not model-evaluation scenarios |
-| results/ | Reviewed, sanitized summaries; no raw sessions |
-| docs/ | Experiment methods |
-
-## Reviewed evidence
-
-| Summary | Scope |
-| --- | --- |
-| [Initial setup](results/pilot_summary.json) | Earlier Qwen3-4B-Instruct-2507 route check; outside the main pair |
-| [Write/read pilots](results/qwen35_pilot_summary.json) | Two main models, initial basic dev tasks |
-| [Additional dev cases](results/dev_scenario_summary.json) | Reference, clarification, read/write and selection at 8k |
-| [16k context controls](results/context_control_summary.json) | Infrastructure readiness and separately failed task outcomes |
-| [Complete 16k dev matrix](results/dev_16k_summary.json) | Six cases per model, final-answer review and one explicitly retained extra attempt |
-
-These are development observations, not held-out accuracy or a causal estimate of parameter-count effects.
-
-## Git boundary
-
-Commit source, synthetic task data, shared configuration/locks, generic English documentation and sanitized summaries.
-
-Keep .local/ (real settings, personal plans/learning/history), .venv/, .cache/ (Hermes and raw runs), .idea/, credentials and weights local. See [.gitignore](.gitignore). Recreate environments on another machine; do not copy installed environments.
-
-Normal Run sends requests to the configured model. --check-config and offline unit tests do not. This repository is prepared for review; publication and commits are operator actions.
+```shell
+uv sync --locked
+uv run python tools/recompute_comparison.py --output .local/main.json
+uv run python tools/analyze_lora_h5.py --output .local/h5.json
+```

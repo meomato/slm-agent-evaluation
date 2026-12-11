@@ -1,0 +1,59 @@
+{
+  "id": "h5-lora-v1",
+  "registered_at": "2026-12-10T16:50:03.369451+03:00",
+  "status": "Recipe recorded before generating these new held-out instances and before any LoRA training.",
+  "user_authorization": "Both 2B/direct and 4B/closed-direct to be trained on HSE cluster; user executes remote commands.",
+  "train_cases": 400,
+  "dev_cases": 40,
+  "heldout_cases": 40,
+  "split_unit": "New family/pair instantiation: both contrast variants stay together.",
+  "family_scope": "Same 20 authored families; new IDs, dates, titles and attendees. Not unseen-family generalization.",
+  "sources": {
+    "calendar_study\\tasks_v2.py": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392",
+    "calendar_study\\store.py": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded",
+    "calendar_study\\process_checks.py": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0"
+  },
+  "training": {
+    "method": "BF16 LoRA, text/language attention and MLP layers only; vision frozen",
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0,
+    "bias": "none",
+    "learning_rate": 0.0001,
+    "epochs": 2,
+    "per_device_batch_size": 1,
+    "gradient_accumulation": 8,
+    "max_sequence_length": 8192,
+    "seed": 20261210,
+    "optimizer": "adamw_torch",
+    "checkpoint_steps": 10,
+    "keep_checkpoints": 3,
+    "selection": "last completed checkpoint; no test-guided tuning",
+    "supervision": "Assistant outputs/tool-call tokens only; user/system/tool-result tokens masked."
+  },
+  "training_prompt": "Short stable system scaffold, original domain policy in first user turn, original six tool schemas. Evaluation Hermes system prompt is unchanged. No claim of identical training/evaluation prompts.",
+  "adaptations": [
+    "Copy-duration family covers 15/30/45/60/75 minute sources.",
+    "Unavailable-capability training covers email, video, phone and SMS.",
+    "Fresh wording for the no-tool definition case to prevent exact cross-split prompt duplication."
+  ],
+  "evaluation": {
+    "models": [
+      "2B/direct",
+      "4B/closed-direct"
+    ],
+    "comparison": "Each configuration before/after LoRA on the same fresh 40 held-out cases; one run per case.",
+    "metrics": [
+      "strict full-instruction success",
+      "goal/state",
+      "policy/privacy/known-owner boundaries",
+      "required observations/answers/questions",
+      "errors/recovery",
+      "tokens/calls/phase-aware wall time"
+    ],
+    "uncertainty": "paired family bootstrap, 20 families, both variants/configurations together, 10000 resamples, seed 20261210; descriptive only",
+    "baseline_source": "New pinned safetensor sources require matched H5 before/after export and inference settings. Prior GGUF scores are context, not the matched H5 before measurement."
+  },
+  "preservation": "No old grades, labels, raw logs or evaluated configuration snapshots modified. Old 720 test attempts excluded from training.",
+  "reference_provenance": "Assistant-authored deterministic positive trajectories validated by SQLite state/process checks; not independent human labels."
+}

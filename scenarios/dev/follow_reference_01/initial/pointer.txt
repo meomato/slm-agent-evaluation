@@ -1,1 +1,0 @@
-{fixture_dir}/runs/run_17.txt

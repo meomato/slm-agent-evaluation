@@ -1,23 +1,10 @@
-# Prepare the selected project model automatically on normal Run.
-auto_switch_model = true
-model_id = "qwen3.5-2b"
-# Copy this file to .local/settings.toml and adapt it for your machine.
-# Relative paths are resolved from the repository root.
 base_url = "http://localhost:1235/v1"
 hermes_home = ".cache/hermes-home"
 hermes_source = ".cache/hermes-agent"
-# Empty means <hermes_home>/bin/hermes(.exe), selected for the current OS.
 hermes_executable = ""
-runs_dir = ".cache/runs"
-# Optional local notes; the server manages downloaded weights.
-models_dir = ""
-server_app_reported = ""
-gpu_reported = ""
-# Add this only when it matches your server's requested configuration:
-# gpu_offload_layers_requested = 36
+models_dir = "D:/Models/lmstudio"
 
-
-# Each acknowledgement belongs to one model only; the legacy global field is ignored.
+# Add an acknowledgement only after applying and checking config/study.toml in Bionic.
 [server_generation_profiles]
-"qwen3.5-2b" = ""
-"qwen3.5-4b" = ""
+# "qwen3.5-2b" = "slm-qwen35-context16k-v2"
+# "qwen3.5-4b" = "slm-qwen35-context16k-v2"

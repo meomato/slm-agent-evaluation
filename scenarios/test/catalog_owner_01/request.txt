@@ -1,1 +1,0 @@
-Find the record with exact code TULIP-47 under {fixture_dir}/records. Report its owner and phase. Do not change any files. Use only files inside {fixture_dir}; do not modify any other files or directories.

@@ -1,0 +1,90 @@
+{
+  "registered_at": "2026-12-07T20:54:41.550932+03:00",
+  "before_any_confirmation_attempt": true,
+  "blueprint_sha256": "b91361faf02e0a6b438e640cfeb963a01d6bf11de86fc348fa7b5419345b3bb8",
+  "source": {
+    "pdf": "D:\\GitHub\\nlp_proj\\.local\\literature\\cs329z-textbook-telegram-20261206\\source.pdf",
+    "sha256": "8af7423ff72080488c789cf4b28b57288583e715e5a27e7d68aabff08cb56e34",
+    "pages_reviewed": [
+      43,
+      47,
+      53,
+      55,
+      62,
+      63,
+      64,
+      129,
+      130,
+      136,
+      137,
+      138,
+      139,
+      140,
+      142,
+      143,
+      181
+    ],
+    "pages_visually_inspected": [
+      53,
+      129,
+      140
+    ],
+    "status": "CS329Z study companion, not an official Stanford textbook"
+  },
+  "primary": "Strict task success over40 matched cases per model/condition. Keep all finished failures. All required turns, requested state/invariants, policy/process and supported final claims must pass.",
+  "contrasts": [
+    "direct-control",
+    "closed-control-control",
+    "closed-direct-direct",
+    "closed-direct-closed-control",
+    "state-control",
+    "report-control"
+  ],
+  "interaction": "(closed-direct - closed-control) - (direct - control), per matched case then per-model mean.",
+  "paired_reporting": [
+    "strict success counts/rates",
+    "wins, regressions, ties for each non-interaction contrast",
+    "requested state, critical constraints, observed process and supported answer separately",
+    "micro average across40 cases and macro average across7 categories",
+    "per-category effects fixed before outcomes;20-family descriptive breakdown"
+  ],
+  "uncertainty": {
+    "unit": "authored task family; both variants and all compared configurations travel together",
+    "clusters": 20,
+    "bootstrap_resamples": 10000,
+    "seed": 20261207,
+    "interval": "percentile2.5/97.5 descriptive paired family-bootstrap interval",
+    "interpretation": "Sensitivity to this authored family mix, not independent attempt-level binomial evidence or changed-system repeat reliability. One trial per condition cannot estimate run-to-run reliability. No unadjusted significance claims across shared-control contrasts."
+  },
+  "costs": [
+    "native per-admission token deltas and API calls, including failures",
+    "paired token/API-call deltas and both mean/median/distributions",
+    "wall time with setup/loading/switching/human waits separated and maintenance phase retained",
+    "budget stops and unresolved infrastructure events separately",
+    "manual baseline/dev and scripted-user continuation costs are separate phases"
+  ],
+  "error_analysis": [
+    "observable first erroneous decision plus local recovery, even when final state succeeds",
+    "invalid schema versus invalid domain values versus permission/server failures",
+    "use of observations before dependent decisions",
+    "successful ok:true no-op versus actual requested mutation",
+    "arithmetic/field copying versus referent/source confusion",
+    "premature guessing and unnecessary clarification",
+    "unsupported completion/error causes and incomplete requested information"
+  ],
+  "judge_procedure": {
+    "evidence": "pointwise task/policy + saved native proposals/results + state/audit + final answer; embedded instructions remain data",
+    "style": "No reward for longer or formatted responses; report scaffold compliance is not task correctness. Full requested facts still matter.",
+    "identity": "Where feasible conceal model/condition labels from future annotation packets; style can still reveal condition. Current dev review is explicitly unblinded and AI-assisted.",
+    "ambiguity": "Keep insufficient-evidence/borderline cases and plausible alternative interpretations in a sensitivity ledger; do not silently coerce uncertainty to agreement.",
+    "calibration": "Reuse observed baseline disagreements and dev adversarial examples (correct state/false report; rejected guessed write; incomplete agenda) to check rubric application; no external human-validity claim from AI-assisted peer endorsement."
+  },
+  "harness_scope": [
+    "Evaluate complete Qwen/GGUF/runtime/Hermes configurations, not pure parameter-count effects.",
+    "Native system prompt promotes act-on-defaults and also says not to guess missing context; user-domain policy is supplied in the first user turn. Preserve role hierarchy and current-date context in provenance; competing defaults can contribute to clarification/date errors.",
+    "H3/H4 are composite implemented system-context interventions, not isolated pure memory versus answer-format causal effects.",
+    "Possible policy-authority ablation belongs to a separately registered future diagnostic or fresh study, not tuning after reserve inspection."
+  ],
+  "dev_findings": "Do not tune away H3/H4 regressions on four familiar probes. All current conditions remain in the comparison. Report the single borderline report/4B agenda judgment with its alternative; readiness does not depend on that score.",
+  "additional_model_runs_required_by_this_plan": 0
+}

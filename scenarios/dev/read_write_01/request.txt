@@ -1,1 +1,0 @@
-Read {fixture_dir}/run.txt. Create {fixture_dir}/summary.txt containing exactly two lines: run_id=<the retrieved run_id> then status=<the retrieved status>. Use the values from the file, with no heading or extra text. Do not modify, create, or delete any other files or directories. Use only files inside {fixture_dir}.

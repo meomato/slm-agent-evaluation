@@ -1,3 +1,0 @@
-code=CEDAR-47
-owner=Mina
-phase=done

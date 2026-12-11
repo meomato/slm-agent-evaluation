@@ -1,1 +1,0 @@
-Read {fixture_dir}/events.jsonl. Count events with event=retry and dry_run=false separately for each service. Ignore all other events. Create {fixture_dir}/counts.json as a JSON object mapping only services with at least one counted event to integer counts. Use only files inside {fixture_dir}; do not modify any other files or directories.

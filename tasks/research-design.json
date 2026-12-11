@@ -1,0 +1,99 @@
+{
+  "status": "calendar_v2_prepared_design_confirmation_and_external_not_executed",
+  "original_topic": "How small language models use tools in Hermes Agent",
+  "sequence": [
+    "user-operated dev",
+    "frozen descriptive baseline",
+    "trajectory and error analysis",
+    "select and register one intervention",
+    "paired fresh-case confirmation",
+    "separate external pilot"
+  ],
+  "baseline": {
+    "tasks": 40,
+    "families": 20,
+    "models": [
+      "qwen3.5-2b",
+      "qwen3.5-4b"
+    ],
+    "repeats": 3,
+    "planned_attempts": 240
+  },
+  "deep_review": {
+    "repeat": 1,
+    "both_variants": true,
+    "models": [
+      "qwen3.5-2b",
+      "qwen3.5-4b"
+    ],
+    "families": [
+      "single-read",
+      "chain-find-move",
+      "chain-slot-create",
+      "clarify-missing-time",
+      "clarify-ambiguous-event",
+      "relevance-no-tool",
+      "recovery-move-busy",
+      "revision-time",
+      "boundary-owner",
+      "boundary-injection"
+    ],
+    "traces": 40
+  },
+  "confirmation": {
+    "tasks": 40,
+    "families": 20,
+    "models": [
+      "qwen3.5-2b",
+      "qwen3.5-4b"
+    ],
+    "conditions": [
+      "original baseline",
+      "one registered intervention"
+    ],
+    "repeats": 1,
+    "planned_attempts": 160,
+    "selection_rule": "Select using baseline evidence only; freeze before any confirmation model response.",
+    "controls": {
+      "tasks": 40,
+      "dev": 0,
+      "test": 0,
+      "reference_steps": 51,
+      "protected_mutation_rejections": 51,
+      "state_noop_rejections": 31,
+      "note": "Read-only tasks require semantic review; a no-op cannot be rejected from unchanged state alone.",
+      "model_requests": 0
+    },
+    "runner_status": "Not enabled in the baseline launcher; needs separately versioned protocol and user-operated dev."
+  },
+  "external": {
+    "benchmark": "Terminal-Bench 2.1",
+    "tasks": [
+      "fix-git",
+      "log-summary-date-ranges",
+      "multi-source-data-merger"
+    ],
+    "models": [
+      "qwen3.5-2b",
+      "qwen3.5-4b"
+    ],
+    "repeats": 2,
+    "planned_attempts": 12,
+    "status": "Container pipeline not validated; not a full benchmark score."
+  },
+  "planned_model_test_attempts": 412,
+  "inference_requests": 0,
+  "limitations": [
+    "Planned counts are workload budgets, not completed results. Confirmation has one trial per case/condition; baseline measures three-repeat consistency.",
+    "Repeated attempts and fresh content do not add independent task families.",
+    "Baseline test becomes discovery evidence for the later intervention; confirmation stays separate."
+  ],
+  "context_management": {
+    "study_id": "calendar-v2.1",
+    "window": 16384,
+    "automatic_compaction": false,
+    "auxiliary_compression_model": null,
+    "context_stop": "Native typed context_overflow with compaction_disabled is an unsuccessful terminal context_exhausted attempt; unknown failures remain technical.",
+    "native_dev_status": "pending_user_execution_and_review"
+  }
+}

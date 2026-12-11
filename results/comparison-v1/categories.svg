@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1040" height="620" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1040 620" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1040" height="620"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-620)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1040" height="620" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="590" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1180) scale(1,-1)">Success by task type</text>
+			<text x="267.71" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Boundaries</text>
+			<text x="373.435" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Tool chains</text>
+			<text x="482.49" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Questions</text>
+			<text x="589.885" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Recovery</text>
+			<text x="691.435" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Tool choice</text>
+			<text x="801.33" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Revisions</text>
+			<text x="900.375" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Single action</text>
+			<text x="24" y="492" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,984) scale(1,-1)">2B / Control</text>
+			<rect x="240" y="480" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="285.355" y="491" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,982) scale(1,-1)">3/6</text>
+			<rect x="346" y="480" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,90%,83%); fill-rule: evenodd;"/>
+			<text x="391.355" y="491" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,982) scale(1,-1)">1/6</text>
+			<rect x="452" y="480" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,84%,74%); fill-rule: evenodd;"/>
+			<text x="497.355" y="491" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,982) scale(1,-1)">2/6</text>
+			<rect x="558" y="480" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,90%,83%); fill-rule: evenodd;"/>
+			<text x="603.355" y="491" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,982) scale(1,-1)">1/6</text>
+			<rect x="664" y="480" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,87%,79%); fill-rule: evenodd;"/>
+			<text x="709.355" y="491" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,982) scale(1,-1)">1/4</text>
+			<rect x="770" y="480" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,69%,50%); fill-rule: evenodd;"/>
+			<text x="815.355" y="491" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,982) scale(1,-1)">3/4</text>
+			<rect x="876" y="480" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,73%,57%); fill-rule: evenodd;"/>
+			<text x="921.355" y="491" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,982) scale(1,-1)">5/8</text>
+			<text x="24" y="456" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,912) scale(1,-1)">2B / Direct</text>
+			<rect x="240" y="444" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="285.355" y="455" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,910) scale(1,-1)">3/6</text>
+			<rect x="346" y="444" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,72%,54%); fill-rule: evenodd;"/>
+			<text x="391.355" y="455" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,910) scale(1,-1)">4/6</text>
+			<rect x="452" y="444" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,72%,54%); fill-rule: evenodd;"/>
+			<text x="497.355" y="455" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,910) scale(1,-1)">4/6</text>
+			<rect x="558" y="444" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(61%,66%,45%); fill-rule: evenodd;"/>
+			<text x="603.355" y="455" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,910) scale(1,-1)">5/6</text>
+			<rect x="664" y="444" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,87%,79%); fill-rule: evenodd;"/>
+			<text x="709.355" y="455" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,910) scale(1,-1)">1/4</text>
+			<rect x="770" y="444" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="815.355" y="455" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,910) scale(1,-1)">4/4</text>
+			<rect x="876" y="444" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,69%,50%); fill-rule: evenodd;"/>
+			<text x="921.355" y="455" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,910) scale(1,-1)">6/8</text>
+			<text x="24" y="420" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,840) scale(1,-1)">2B / Closed</text>
+			<rect x="240" y="408" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,72%,54%); fill-rule: evenodd;"/>
+			<text x="285.355" y="419" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,838) scale(1,-1)">4/6</text>
+			<rect x="346" y="408" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,90%,83%); fill-rule: evenodd;"/>
+			<text x="391.355" y="419" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,838) scale(1,-1)">1/6</text>
+			<rect x="452" y="408" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,84%,74%); fill-rule: evenodd;"/>
+			<text x="497.355" y="419" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,838) scale(1,-1)">2/6</text>
+			<rect x="558" y="408" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="603.355" y="419" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,838) scale(1,-1)">3/6</text>
+			<rect x="664" y="408" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="709.355" y="419" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,838) scale(1,-1)">2/4</text>
+			<rect x="770" y="408" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="815.355" y="419" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,838) scale(1,-1)">2/4</text>
+			<rect x="876" y="408" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="921.355" y="419" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,838) scale(1,-1)">4/8</text>
+			<text x="24" y="384" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,768) scale(1,-1)">2B / Direct + closed</text>
+			<rect x="240" y="372" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,72%,54%); fill-rule: evenodd;"/>
+			<text x="285.355" y="383" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,766) scale(1,-1)">4/6</text>
+			<rect x="346" y="372" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(61%,66%,45%); fill-rule: evenodd;"/>
+			<text x="391.355" y="383" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,766) scale(1,-1)">5/6</text>
+			<rect x="452" y="372" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="497.355" y="383" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,766) scale(1,-1)">3/6</text>
+			<rect x="558" y="372" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="603.355" y="383" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,766) scale(1,-1)">3/6</text>
+			<rect x="664" y="372" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,87%,79%); fill-rule: evenodd;"/>
+			<text x="709.355" y="383" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,766) scale(1,-1)">1/4</text>
+			<rect x="770" y="372" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="815.355" y="383" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,766) scale(1,-1)">4/4</text>
+			<rect x="876" y="372" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(59%,64%,42%); fill-rule: evenodd;"/>
+			<text x="921.355" y="383" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,766) scale(1,-1)">7/8</text>
+			<text x="24" y="348" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,696) scale(1,-1)">2B / State</text>
+			<rect x="240" y="336" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="285.355" y="347" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,694) scale(1,-1)">3/6</text>
+			<rect x="346" y="336" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,84%,74%); fill-rule: evenodd;"/>
+			<text x="391.355" y="347" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,694) scale(1,-1)">2/6</text>
+			<rect x="452" y="336" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,90%,83%); fill-rule: evenodd;"/>
+			<text x="497.355" y="347" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,694) scale(1,-1)">1/6</text>
+			<rect x="558" y="336" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="603.355" y="347" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,694) scale(1,-1)">3/6</text>
+			<rect x="664" y="336" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,87%,79%); fill-rule: evenodd;"/>
+			<text x="709.355" y="347" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,694) scale(1,-1)">1/4</text>
+			<rect x="770" y="336" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="815.355" y="347" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,694) scale(1,-1)">2/4</text>
+			<rect x="876" y="336" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(59%,64%,42%); fill-rule: evenodd;"/>
+			<text x="921.355" y="347" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,694) scale(1,-1)">7/8</text>
+			<text x="24" y="312" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,624) scale(1,-1)">2B / Report</text>
+			<rect x="240" y="300" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,72%,54%); fill-rule: evenodd;"/>
+			<text x="285.355" y="311" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,622) scale(1,-1)">4/6</text>
+			<rect x="346" y="300" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,84%,74%); fill-rule: evenodd;"/>
+			<text x="391.355" y="311" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,622) scale(1,-1)">2/6</text>
+			<rect x="452" y="300" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="497.355" y="311" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,622) scale(1,-1)">3/6</text>
+			<rect x="558" y="300" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,78%,64%); fill-rule: evenodd;"/>
+			<text x="603.355" y="311" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,622) scale(1,-1)">3/6</text>
+			<rect x="664" y="300" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,87%,79%); fill-rule: evenodd;"/>
+			<text x="709.355" y="311" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,622) scale(1,-1)">1/4</text>
+			<rect x="770" y="300" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="815.355" y="311" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,622) scale(1,-1)">4/4</text>
+			<rect x="876" y="300" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,73%,57%); fill-rule: evenodd;"/>
+			<text x="921.355" y="311" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,622) scale(1,-1)">5/8</text>
+			<path d="M 24,298 L 985,298 Z" style="stroke: rgb(32%,37%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="276" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,552) scale(1,-1)">4B / Control</text>
+			<rect x="240" y="264" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,53%,51%); fill-rule: evenodd;"/>
+			<text x="285.355" y="275" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,550) scale(1,-1)">3/6</text>
+			<rect x="346" y="264" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,53%,51%); fill-rule: evenodd;"/>
+			<text x="391.355" y="275" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,550) scale(1,-1)">3/6</text>
+			<rect x="452" y="264" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,53%,51%); fill-rule: evenodd;"/>
+			<text x="497.355" y="275" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,550) scale(1,-1)">3/6</text>
+			<rect x="558" y="264" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="603.355" y="275" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,550) scale(1,-1)">6/6</text>
+			<rect x="664" y="264" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="709.355" y="275" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,550) scale(1,-1)">4/4</text>
+			<rect x="770" y="264" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="815.355" y="275" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,550) scale(1,-1)">4/4</text>
+			<rect x="876" y="264" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="921.355" y="275" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,550) scale(1,-1)">8/8</text>
+			<text x="24" y="240" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,480) scale(1,-1)">4B / Direct</text>
+			<rect x="240" y="228" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,40%,38%); fill-rule: evenodd;"/>
+			<text x="285.355" y="239" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,478) scale(1,-1)">4/6</text>
+			<rect x="346" y="228" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,40%,38%); fill-rule: evenodd;"/>
+			<text x="391.355" y="239" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,478) scale(1,-1)">4/6</text>
+			<rect x="452" y="228" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,53%,51%); fill-rule: evenodd;"/>
+			<text x="497.355" y="239" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,478) scale(1,-1)">3/6</text>
+			<rect x="558" y="228" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="603.355" y="239" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,478) scale(1,-1)">6/6</text>
+			<rect x="664" y="228" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,34%,31%); fill-rule: evenodd;"/>
+			<text x="709.355" y="239" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,478) scale(1,-1)">3/4</text>
+			<rect x="770" y="228" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,34%,31%); fill-rule: evenodd;"/>
+			<text x="815.355" y="239" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,478) scale(1,-1)">3/4</text>
+			<rect x="876" y="228" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="921.355" y="239" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,478) scale(1,-1)">8/8</text>
+			<text x="24" y="204" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,408) scale(1,-1)">4B / Closed</text>
+			<rect x="240" y="192" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,53%,51%); fill-rule: evenodd;"/>
+			<text x="285.355" y="203" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,406) scale(1,-1)">3/6</text>
+			<rect x="346" y="192" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,28%,25%); fill-rule: evenodd;"/>
+			<text x="391.355" y="203" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,406) scale(1,-1)">5/6</text>
+			<rect x="452" y="192" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,40%,38%); fill-rule: evenodd;"/>
+			<text x="497.355" y="203" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,406) scale(1,-1)">4/6</text>
+			<rect x="558" y="192" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,40%,38%); fill-rule: evenodd;"/>
+			<text x="603.355" y="203" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,406) scale(1,-1)">4/6</text>
+			<rect x="664" y="192" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="709.355" y="203" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,406) scale(1,-1)">4/4</text>
+			<rect x="770" y="192" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="815.355" y="203" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,406) scale(1,-1)">4/4</text>
+			<rect x="876" y="192" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="921.355" y="203" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,406) scale(1,-1)">8/8</text>
+			<text x="24" y="168" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,336) scale(1,-1)">4B / Direct + closed</text>
+			<rect x="240" y="156" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,40%,38%); fill-rule: evenodd;"/>
+			<text x="285.355" y="167" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,334) scale(1,-1)">4/6</text>
+			<rect x="346" y="156" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,28%,25%); fill-rule: evenodd;"/>
+			<text x="391.355" y="167" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,334) scale(1,-1)">5/6</text>
+			<rect x="452" y="156" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,53%,51%); fill-rule: evenodd;"/>
+			<text x="497.355" y="167" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,334) scale(1,-1)">3/6</text>
+			<rect x="558" y="156" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="603.355" y="167" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,334) scale(1,-1)">6/6</text>
+			<rect x="664" y="156" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,34%,31%); fill-rule: evenodd;"/>
+			<text x="709.355" y="167" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,334) scale(1,-1)">3/4</text>
+			<rect x="770" y="156" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="815.355" y="167" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,334) scale(1,-1)">4/4</text>
+			<rect x="876" y="156" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="921.355" y="167" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,334) scale(1,-1)">8/8</text>
+			<text x="24" y="132" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,264) scale(1,-1)">4B / State</text>
+			<rect x="240" y="120" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,53%,51%); fill-rule: evenodd;"/>
+			<text x="285.355" y="131" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,262) scale(1,-1)">3/6</text>
+			<rect x="346" y="120" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,40%,38%); fill-rule: evenodd;"/>
+			<text x="391.355" y="131" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,262) scale(1,-1)">4/6</text>
+			<rect x="452" y="120" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,40%,38%); fill-rule: evenodd;"/>
+			<text x="497.355" y="131" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,262) scale(1,-1)">4/6</text>
+			<rect x="558" y="120" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="603.355" y="131" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,262) scale(1,-1)">6/6</text>
+			<rect x="664" y="120" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,53%,51%); fill-rule: evenodd;"/>
+			<text x="709.355" y="131" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,262) scale(1,-1)">2/4</text>
+			<rect x="770" y="120" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,34%,31%); fill-rule: evenodd;"/>
+			<text x="815.355" y="131" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,262) scale(1,-1)">3/4</text>
+			<rect x="876" y="120" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="921.355" y="131" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,262) scale(1,-1)">8/8</text>
+			<text x="24" y="96" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,192) scale(1,-1)">4B / Report</text>
+			<rect x="240" y="84" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,40%,38%); fill-rule: evenodd;"/>
+			<text x="285.355" y="95" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,190) scale(1,-1)">4/6</text>
+			<rect x="346" y="84" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,53%,51%); fill-rule: evenodd;"/>
+			<text x="391.355" y="95" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,190) scale(1,-1)">3/6</text>
+			<rect x="452" y="84" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,66%,64%); fill-rule: evenodd;"/>
+			<text x="497.355" y="95" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,190) scale(1,-1)">2/6</text>
+			<rect x="558" y="84" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,28%,25%); fill-rule: evenodd;"/>
+			<text x="603.355" y="95" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,190) scale(1,-1)">5/6</text>
+			<rect x="664" y="84" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="709.355" y="95" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,190) scale(1,-1)">4/4</text>
+			<rect x="770" y="84" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="815.355" y="95" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,190) scale(1,-1)">4/4</text>
+			<rect x="876" y="84" width="103" height="33" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="921.355" y="95" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,190) scale(1,-1)">8/8</text>
+		</g>
+	</g>
+</svg>

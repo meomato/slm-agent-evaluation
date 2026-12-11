@@ -1,0 +1,24 @@
+{
+  "offline_tests": {
+    "run": 212,
+    "passed": 212,
+    "skipped": 0
+  },
+  "statistical_reproduction": {
+    "numeric_fields_checked": 17186,
+    "absolute_tolerance": 1e-10,
+    "differences_above_tolerance": 0
+  },
+  "time_accounting": {
+    "test_attempts": 880,
+    "components_reconcile": true
+  },
+  "new_model_calls": 0,
+  "new_training_runs": 0,
+  "figure_renders": 0,
+  "isolated_public_copy": {
+    "tests_run": 212,
+    "passed": 211,
+    "skipped_optional_native_checkout": 1
+  }
+}

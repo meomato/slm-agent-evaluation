@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1000" height="440" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 440" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1000" height="440"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-440)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1000" height="440" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="25" y="410" style="font-family: Arial, sans-serif; font-size: 19px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,820) scale(1,-1)">Changes after LoRA</text>
+			<rect x="190" y="280" width="54" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<rect x="244" y="280" width="18" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,33%,41%); fill-rule: evenodd;"/>
+			<rect x="262" y="280" width="648" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,88%,90%); fill-rule: evenodd;"/>
+			<rect x="910" y="280" width="0" height="35" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35" y="289" style="font-family: Arial, sans-serif; font-size: 17px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,578) scale(1,-1)">2B</text>
+			<text x="190" y="331" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,662) scale(1,-1)">Better: 3    Worse: 1    Same: 36</text>
+			<rect x="190" y="165" width="54" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<rect x="244" y="165" width="18" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,33%,41%); fill-rule: evenodd;"/>
+			<rect x="262" y="165" width="648" height="35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,88%,90%); fill-rule: evenodd;"/>
+			<rect x="910" y="165" width="0" height="35" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35" y="174" style="font-family: Arial, sans-serif; font-size: 17px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,348) scale(1,-1)">4B</text>
+			<text x="190" y="216" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,432) scale(1,-1)">Better: 3    Worse: 1    Same: 36</text>
+			<rect x="50" y="87" width="17" height="13" style="stroke: rgb(32%,37%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="75" y="88" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,176) scale(1,-1)">Better (model color)</text>
+			<rect x="285" y="87" width="17" height="13" style="stroke: rgb(32%,37%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,33%,41%); fill-rule: evenodd;"/>
+			<text x="310" y="88" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,176) scale(1,-1)">Worse</text>
+			<rect x="520" y="87" width="17" height="13" style="stroke: rgb(32%,37%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,88%,90%); fill-rule: evenodd;"/>
+			<text x="545" y="88" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,176) scale(1,-1)">Same</text>
+			<rect x="755" y="87" width="17" height="13" style="stroke: rgb(32%,37%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="780" y="88" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,176) scale(1,-1)">Uncertain</text>
+		</g>
+	</g>
+</svg>

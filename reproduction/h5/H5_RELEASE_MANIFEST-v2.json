@@ -1,0 +1,32 @@
+{
+  "id": "h5-training-kit-v2-compatibility-patch",
+  "created_at": "2026-12-10T17:22:09.177448+03:00",
+  "parent_release_sha256": "2335635284aedea1f069b75113a76e594557d36843b460315d8373b1ded4e91d",
+  "files_sha256": {
+    "h5_data.py": "ee1ba4f044b624a447ff228548d18470d54fa856f2491f6a4c42e75f310eeb01",
+    "H5_PLAN-v1.json": "518f38663bfd9db8cc2e838d79eb09ec5af5a60d009e5732ecbd84ca79ff8271",
+    "data/train.jsonl": "6fa719421470a93c34d8021feca23c920bef779f9d91d7e679d46a5221302b6b",
+    "data/dev.jsonl": "9da94648bcf9990761a293e9c9515187211a9bb8ee64ec4066c32e732af2b005",
+    "data/tool_schemas.json": "e37d8f1190a80d9754681c76874c4d2b1a5597d1332dad24ccf0a99c7a460bfb",
+    "h5_runtime_v2.py": "db373cbe67b82abc97dad5a1949ce6acb5e34db2dfc35b645753bf292f417f4b",
+    "train_lora_v2.py": "62987dfb855a2cfba2d0fd314b5cb5175d6f471dc355026cad90a05417c33397",
+    "train_array_v2.sbatch": "fbe7cd7a5563d412a90406de2f6c787acac4e62bde0b579a795ac555c4d7a993",
+    "H5_COMPATIBILITY_AMENDMENT-v2.json": "186fd05a06346cc38102b44c446864ebf7d732c2f1000a2440b887e3bf255401"
+  },
+  "requires_existing_v1_files": [
+    "h5_data.py",
+    "H5_PLAN-v1.json",
+    "data/train.jsonl",
+    "data/dev.jsonl",
+    "data/tool_schemas.json"
+  ],
+  "training": "Fresh v2 runs; v1 failed before trainer.train, with zero optimizer steps.",
+  "recipe": "Unchanged H5_PLAN-v1",
+  "data_counts": {
+    "train": 400,
+    "dev": 40,
+    "heldout": 40
+  },
+  "heldout_in_this_archive": false,
+  "old_test_attempts_used_as_training_examples": 0
+}

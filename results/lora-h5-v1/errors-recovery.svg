@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1000" height="520" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1000" height="520"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-520)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1000" height="520" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="25" y="490" style="font-family: Arial, sans-serif; font-size: 19px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,980) scale(1,-1)">Errors and recovery</text>
+			<text x="25" y="390" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,780) scale(1,-1)">Model made an error</text>
+			<rect x="340" y="370" width="100" height="46.5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="383.884" y="423.5" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,847) scale(1,-1)">15</text>
+			<rect x="470" y="370" width="100" height="34.10000000000002" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="513.884" y="411.1" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,822) scale(1,-1)">11</text>
+			<rect x="640" y="370" width="100" height="21.69999999999999" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="686.942" y="398.7" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,797) scale(1,-1)">7</text>
+			<rect x="770" y="370" width="100" height="18.600000000000023" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="816.942" y="395.6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,791) scale(1,-1)">6</text>
+			<text x="25" y="313" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,626) scale(1,-1)">Tool returned an error</text>
+			<rect x="340" y="293" width="100" height="18.600000000000023" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="386.942" y="318.6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,637) scale(1,-1)">6</text>
+			<rect x="470" y="293" width="100" height="15.5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="516.942" y="315.5" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,631) scale(1,-1)">5</text>
+			<rect x="640" y="293" width="100" height="12.399999999999977" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="686.942" y="312.4" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,624) scale(1,-1)">4</text>
+			<rect x="770" y="293" width="100" height="18.600000000000023" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="816.942" y="318.6" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,637) scale(1,-1)">6</text>
+			<text x="25" y="236" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,472) scale(1,-1)">Succeeded after a model error</text>
+			<rect x="340" y="216" width="100" height="6.199999999999989" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="386.942" y="229.2" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,458) scale(1,-1)">2</text>
+			<rect x="470" y="216" width="100" height="0" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="516.942" y="223.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,446) scale(1,-1)">0</text>
+			<rect x="640" y="216" width="100" height="0" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="686.942" y="223.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,446) scale(1,-1)">0</text>
+			<rect x="770" y="216" width="100" height="3.0999999999999943" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="816.942" y="226.1" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,452) scale(1,-1)">1</text>
+			<text x="25" y="159" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,318) scale(1,-1)">Succeeded after a tool error</text>
+			<rect x="340" y="139" width="100" height="9.300000000000011" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="386.942" y="155.3" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,310) scale(1,-1)">3</text>
+			<rect x="470" y="139" width="100" height="0" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="516.942" y="146.0" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,292) scale(1,-1)">0</text>
+			<rect x="640" y="139" width="100" height="6.199999999999989" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="686.942" y="152.2" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,304) scale(1,-1)">2</text>
+			<rect x="770" y="139" width="100" height="12.400000000000006" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="816.942" y="158.4" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,316) scale(1,-1)">4</text>
+			<text x="422.988" y="440" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,880) scale(1,-1)">2B / direct</text>
+			<text x="703.65" y="440" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,880) scale(1,-1)">4B / closed-direct</text>
+			<rect x="70" y="53" width="16" height="12" style="stroke: rgb(32%,37%,45%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="94" y="55" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,110) scale(1,-1)">Before LoRA</text>
+			<rect x="240" y="53" width="16" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,37%,45%); fill-rule: evenodd;"/>
+			<text x="264" y="55" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,110) scale(1,-1)">After LoRA</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "id": "h5-training-kit-v1",
+  "created_at": "2026-12-10T13:57:05.897389+00:00",
+  "files_sha256": {
+    "h5_data.py": "ee1ba4f044b624a447ff228548d18470d54fa856f2491f6a4c42e75f310eeb01",
+    "train_lora.py": "d5c3a4305d6b0ea23984e8b4ddab2d8af3320a6404ffcc676110f2c8504b51ee",
+    "verify_data.py": "a0e4f574bb9732d479cbac859aa958b09d763e1ac30ff77c4f868701cdf89ad0",
+    "train_array.sbatch": "029e0603ae74364a28c8795ced70d2a29febfcb77b31816ee4284c8f8ae0bc63",
+    "H5_PLAN-v1.json": "518f38663bfd9db8cc2e838d79eb09ec5af5a60d009e5732ecbd84ca79ff8271",
+    "data/train.jsonl": "6fa719421470a93c34d8021feca23c920bef779f9d91d7e679d46a5221302b6b",
+    "data/dev.jsonl": "9da94648bcf9990761a293e9c9515187211a9bb8ee64ec4066c32e732af2b005",
+    "data/tool_schemas.json": "e37d8f1190a80d9754681c76874c4d2b1a5597d1332dad24ccf0a99c7a460bfb"
+  },
+  "data_counts": {
+    "train": 400,
+    "dev": 40,
+    "heldout": 40
+  },
+  "reference_cases_checked": 440,
+  "old_test_attempts_used_as_training_examples": 0,
+  "heldout_in_this_archive": false,
+  "heldout_tasks_sha256": "bbb8ef0dc0eb6bc0228ef391ff3a73461234050731cd7e4e1fd559e4708297f4",
+  "offline_unit_tests_passed": 8,
+  "training_status": "not started",
+  "model_sources": "Read the separately downloaded models/sources.json on the cluster. Those revisions were resolved before training.",
+  "masking": "Only assistant response/tool-call tokens supervised; actual tokenizer checks still to be run on cluster."
+}

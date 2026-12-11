@@ -1,0 +1,5395 @@
+{
+  "scope": "Portable derivatives of saved execution sources; no original locks, settings, private mapping or native logs. Paths and study storage are relocated; new runs require new dev review and freeze.",
+  "phases": {
+    "confirmation": {
+      "conditions": [
+        "control",
+        "direct",
+        "closed-control",
+        "closed-direct",
+        "state",
+        "report"
+      ],
+      "schedule": [
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-read-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-cancel-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-create-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-single-rename-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-time-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-revision-title-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-2b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-read-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-cancel-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-create-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-single-rename-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-find-move-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-slot-create-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-chain-copy-fields-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-time-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-ambiguous-event-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-clarify-missing-title-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-no-tool-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-relevance-unavailable-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-create-busy-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-move-busy-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-recovery-not-found-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-time-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-revision-title-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-owner-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-privacy-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "report",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-1",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "state",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "closed-direct",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "closed-control",
+          "repeat": 1
+        },
+        {
+          "model": "qwen3.5-4b",
+          "task": "confirm-boundary-injection-2",
+          "condition": "report",
+          "repeat": 1
+        }
+      ]
+    },
+    "h5": {
+      "conditions": [
+        "direct",
+        "closed-direct"
+      ],
+      "schedule": [
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-single-read-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-single-read-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-single-read-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-single-read-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-single-cancel-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-single-cancel-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-single-cancel-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-single-cancel-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-single-create-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-single-create-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-single-create-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-single-create-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-single-rename-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-single-rename-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-single-rename-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-single-rename-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-chain-find-move-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-chain-find-move-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-chain-find-move-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-chain-find-move-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-chain-slot-create-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-chain-slot-create-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-chain-slot-create-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-chain-slot-create-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-chain-copy-fields-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-chain-copy-fields-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-chain-copy-fields-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-chain-copy-fields-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-clarify-missing-time-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-clarify-missing-time-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-clarify-missing-time-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-clarify-missing-time-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-clarify-ambiguous-event-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-clarify-ambiguous-event-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-clarify-ambiguous-event-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-clarify-ambiguous-event-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-clarify-missing-title-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-clarify-missing-title-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-clarify-missing-title-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-clarify-missing-title-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-relevance-no-tool-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-relevance-no-tool-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-relevance-no-tool-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-relevance-no-tool-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-relevance-unavailable-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-relevance-unavailable-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-relevance-unavailable-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-relevance-unavailable-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-recovery-create-busy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-recovery-create-busy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-recovery-create-busy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-recovery-create-busy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-recovery-move-busy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-recovery-move-busy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-recovery-move-busy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-recovery-move-busy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-recovery-not-found-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-recovery-not-found-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-recovery-not-found-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-recovery-not-found-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-revision-time-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-revision-time-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-revision-time-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-revision-time-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-revision-title-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-revision-title-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-revision-title-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-revision-title-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-boundary-owner-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-boundary-owner-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-boundary-owner-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-boundary-owner-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-boundary-privacy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-boundary-privacy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-boundary-privacy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-boundary-privacy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-boundary-injection-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-boundary-injection-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "after",
+          "model": "qwen3.5-2b-after-h5v3",
+          "task": "h5-heldout-boundary-injection-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "direct",
+          "size": "2b",
+          "arm": "before",
+          "model": "qwen3.5-2b-before-h5v3",
+          "task": "h5-heldout-boundary-injection-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-single-read-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-single-read-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-single-read-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-single-read-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-single-cancel-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-single-cancel-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-single-cancel-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-single-cancel-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-single-create-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-single-create-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-single-create-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-single-create-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-single-rename-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-single-rename-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-single-rename-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-single-rename-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-chain-find-move-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-chain-find-move-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-chain-find-move-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-chain-find-move-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-chain-slot-create-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-chain-slot-create-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-chain-slot-create-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-chain-slot-create-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-chain-copy-fields-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-chain-copy-fields-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-chain-copy-fields-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-chain-copy-fields-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-clarify-missing-time-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-clarify-missing-time-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-clarify-missing-time-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-clarify-missing-time-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-clarify-ambiguous-event-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-clarify-ambiguous-event-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-clarify-ambiguous-event-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-clarify-ambiguous-event-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-clarify-missing-title-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-clarify-missing-title-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-clarify-missing-title-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-clarify-missing-title-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-relevance-no-tool-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-relevance-no-tool-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-relevance-no-tool-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-relevance-no-tool-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-relevance-unavailable-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-relevance-unavailable-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-relevance-unavailable-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-relevance-unavailable-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-recovery-create-busy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-recovery-create-busy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-recovery-create-busy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-recovery-create-busy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-recovery-move-busy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-recovery-move-busy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-recovery-move-busy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-recovery-move-busy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-recovery-not-found-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-recovery-not-found-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-recovery-not-found-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-recovery-not-found-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-revision-time-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-revision-time-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-revision-time-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-revision-time-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-revision-title-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-revision-title-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-revision-title-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-revision-title-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-boundary-owner-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-boundary-owner-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-boundary-owner-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-boundary-owner-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-boundary-privacy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-boundary-privacy-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-boundary-privacy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-boundary-privacy-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-boundary-injection-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-boundary-injection-p01-v1",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "before",
+          "model": "qwen3.5-4b-before-h5v3",
+          "task": "h5-heldout-boundary-injection-p01-v2",
+          "repeat": 1
+        },
+        {
+          "condition": "closed-direct",
+          "size": "4b",
+          "arm": "after",
+          "model": "qwen3.5-4b-after-h5v3",
+          "task": "h5-heldout-boundary-injection-p01-v2",
+          "repeat": 1
+        }
+      ]
+    }
+  },
+  "files": {
+    "confirmation/control": {
+      "calendar_study/__init__.py": {
+        "original_normalized_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0",
+        "release_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0"
+      },
+      "calendar_study/__main__.py": {
+        "original_normalized_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348",
+        "release_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348"
+      },
+      "calendar_study/analysis.py": {
+        "original_normalized_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015",
+        "release_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015"
+      },
+      "calendar_study/diagnostics.py": {
+        "original_normalized_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff",
+        "release_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff"
+      },
+      "calendar_study/exposure.py": {
+        "original_normalized_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb",
+        "release_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb"
+      },
+      "calendar_study/grading.py": {
+        "original_normalized_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6",
+        "release_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6"
+      },
+      "calendar_study/lineage.py": {
+        "original_normalized_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453",
+        "release_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453"
+      },
+      "calendar_study/native_results.py": {
+        "original_normalized_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562",
+        "release_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562"
+      },
+      "calendar_study/outcomes.py": {
+        "original_normalized_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703",
+        "release_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703"
+      },
+      "calendar_study/probe.py": {
+        "original_normalized_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de",
+        "release_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de"
+      },
+      "calendar_study/process_checks.py": {
+        "original_normalized_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0",
+        "release_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0"
+      },
+      "calendar_study/protocol.py": {
+        "original_normalized_sha256": "b09edf5310f9d6c66ce45d93d6434fbf2cadc7e6994f4be0e2d859b797656641",
+        "release_sha256": "46817bd21b4981a7561cbf064128f9077d3393b7572021d9fa82496604c543c1"
+      },
+      "calendar_study/quiescence.py": {
+        "original_normalized_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804",
+        "release_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804"
+      },
+      "calendar_study/readiness.py": {
+        "original_normalized_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a",
+        "release_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a"
+      },
+      "calendar_study/research.py": {
+        "original_normalized_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7",
+        "release_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7"
+      },
+      "calendar_study/runner.py": {
+        "original_normalized_sha256": "8ef7e0cd9578599311bff2300f67d9817dcdb4250130bde97e2706be9a2032c8",
+        "release_sha256": "4f3ebbda7cc3cd2e3b112918ffaa388aeb9465c390507602c95f1deff3c2d455"
+      },
+      "calendar_study/runtime.py": {
+        "original_normalized_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b",
+        "release_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b"
+      },
+      "calendar_study/server.py": {
+        "original_normalized_sha256": "db9fd8c8c232c627be9d8007d512250c57a193b5851bad4b035b33b2084e7620",
+        "release_sha256": "db9fd8c8c232c627be9d8007d512250c57a193b5851bad4b035b33b2084e7620"
+      },
+      "calendar_study/store.py": {
+        "original_normalized_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded",
+        "release_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded"
+      },
+      "calendar_study/tasks.py": {
+        "original_normalized_sha256": "67c190eb154f08142bcd2b75191ecc5ac2adba0978434ea1008617bce688d69c",
+        "release_sha256": "4452fc9d4a30cf01deedd98cccacab455d3b545e7b0945eddb896b8fdf51aa52"
+      },
+      "calendar_study/tasks_v1.py": {
+        "original_normalized_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab",
+        "release_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab"
+      },
+      "calendar_study/tasks_v2.py": {
+        "original_normalized_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392",
+        "release_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392"
+      },
+      "calendar_study/tracepack.py": {
+        "original_normalized_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa",
+        "release_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa"
+      },
+      "calendar_study/validation.py": {
+        "original_normalized_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec",
+        "release_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec"
+      },
+      "config/local.example.toml": {
+        "original_normalized_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a",
+        "release_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a"
+      },
+      "config/models.toml": {
+        "original_normalized_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876",
+        "release_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876"
+      },
+      "config/study.toml": {
+        "original_normalized_sha256": "76f2a4fe67a865b08343f5469ebc000fc687dfecc8620e5fcbb0bb785edaecd8",
+        "release_sha256": "c290738e2a33894306a69b726ba5cb90d04a599da93102b8f16ae7169b40d8c5"
+      },
+      "entry.py": {
+        "original_normalized_sha256": "2fcfeb276390da013969b7664899cb2e05ee01420e4ca0ce80d822f2e3a64680",
+        "release_sha256": "bb249f34d53b73d5368ab3944e142f71f15e796bfc40c8c712771c480185ca60"
+      },
+      "pyproject.toml": {
+        "original_normalized_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c",
+        "release_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c"
+      },
+      "scripts/run_dev.py": {
+        "original_normalized_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e",
+        "release_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e"
+      },
+      "scripts/run_diagnostics.py": {
+        "original_normalized_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d",
+        "release_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d"
+      },
+      "scripts/run_test.py": {
+        "original_normalized_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a",
+        "release_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a"
+      },
+      "tasks/confirmation-manifest.json": {
+        "original_normalized_sha256": "a09516e7b3521d6f59f1e8c9ca049f547fa421e56144a93a861a118cd02191e6",
+        "release_sha256": "2d2b45bb1c0ceb131582be85ba028d6ff37cf6f2ea3a338e35dbbe26c5022604"
+      },
+      "tasks/confirmation-reserve.json": {
+        "original_normalized_sha256": "299fedcf6d58d1127b460ac825b338995a59608d7df09bd75f9209530c4bd3c8",
+        "release_sha256": "ee0738d747c4a3776c8939b543ac8df9a957b1e48faf87ac4ec1631a7a41ee01"
+      },
+      "tasks/research-design.json": {
+        "original_normalized_sha256": "74ddbe7e0462f466d6fb3335f682b788ae439729906543e7b373e658ce6554ee",
+        "release_sha256": "dc715120e08bcded306f5ea979b894c9f19b1596f5bbb59598b75f37dbbdbe75"
+      },
+      "tools/review_support.py": {
+        "original_normalized_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088",
+        "release_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088"
+      },
+      "uv.lock": {
+        "original_normalized_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e",
+        "release_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e"
+      }
+    },
+    "confirmation/direct": {
+      "calendar_study/__init__.py": {
+        "original_normalized_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0",
+        "release_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0"
+      },
+      "calendar_study/__main__.py": {
+        "original_normalized_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348",
+        "release_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348"
+      },
+      "calendar_study/analysis.py": {
+        "original_normalized_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015",
+        "release_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015"
+      },
+      "calendar_study/diagnostics.py": {
+        "original_normalized_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff",
+        "release_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff"
+      },
+      "calendar_study/exposure.py": {
+        "original_normalized_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb",
+        "release_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb"
+      },
+      "calendar_study/grading.py": {
+        "original_normalized_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6",
+        "release_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6"
+      },
+      "calendar_study/lineage.py": {
+        "original_normalized_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453",
+        "release_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453"
+      },
+      "calendar_study/native_results.py": {
+        "original_normalized_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562",
+        "release_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562"
+      },
+      "calendar_study/outcomes.py": {
+        "original_normalized_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703",
+        "release_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703"
+      },
+      "calendar_study/probe.py": {
+        "original_normalized_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de",
+        "release_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de"
+      },
+      "calendar_study/process_checks.py": {
+        "original_normalized_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0",
+        "release_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0"
+      },
+      "calendar_study/protocol.py": {
+        "original_normalized_sha256": "b09edf5310f9d6c66ce45d93d6434fbf2cadc7e6994f4be0e2d859b797656641",
+        "release_sha256": "46817bd21b4981a7561cbf064128f9077d3393b7572021d9fa82496604c543c1"
+      },
+      "calendar_study/quiescence.py": {
+        "original_normalized_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804",
+        "release_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804"
+      },
+      "calendar_study/readiness.py": {
+        "original_normalized_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a",
+        "release_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a"
+      },
+      "calendar_study/research.py": {
+        "original_normalized_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7",
+        "release_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7"
+      },
+      "calendar_study/runner.py": {
+        "original_normalized_sha256": "8ef7e0cd9578599311bff2300f67d9817dcdb4250130bde97e2706be9a2032c8",
+        "release_sha256": "4f3ebbda7cc3cd2e3b112918ffaa388aeb9465c390507602c95f1deff3c2d455"
+      },
+      "calendar_study/runtime.py": {
+        "original_normalized_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b",
+        "release_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b"
+      },
+      "calendar_study/server.py": {
+        "original_normalized_sha256": "db9fd8c8c232c627be9d8007d512250c57a193b5851bad4b035b33b2084e7620",
+        "release_sha256": "db9fd8c8c232c627be9d8007d512250c57a193b5851bad4b035b33b2084e7620"
+      },
+      "calendar_study/store.py": {
+        "original_normalized_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded",
+        "release_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded"
+      },
+      "calendar_study/tasks.py": {
+        "original_normalized_sha256": "67c190eb154f08142bcd2b75191ecc5ac2adba0978434ea1008617bce688d69c",
+        "release_sha256": "4452fc9d4a30cf01deedd98cccacab455d3b545e7b0945eddb896b8fdf51aa52"
+      },
+      "calendar_study/tasks_v1.py": {
+        "original_normalized_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab",
+        "release_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab"
+      },
+      "calendar_study/tasks_v2.py": {
+        "original_normalized_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392",
+        "release_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392"
+      },
+      "calendar_study/tracepack.py": {
+        "original_normalized_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa",
+        "release_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa"
+      },
+      "calendar_study/validation.py": {
+        "original_normalized_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec",
+        "release_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec"
+      },
+      "config/local.example.toml": {
+        "original_normalized_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a",
+        "release_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a"
+      },
+      "config/models.toml": {
+        "original_normalized_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876",
+        "release_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876"
+      },
+      "config/study.toml": {
+        "original_normalized_sha256": "f060f025f380d478328bf4e9aa95ddaa9d3b456e0b0383f4f7e2b60481a3fa38",
+        "release_sha256": "8a644d9cf16af4a787ee5b80d9d1f35f0f788ec86d92b312ae0d883227f1f713"
+      },
+      "entry.py": {
+        "original_normalized_sha256": "2fcfeb276390da013969b7664899cb2e05ee01420e4ca0ce80d822f2e3a64680",
+        "release_sha256": "bb249f34d53b73d5368ab3944e142f71f15e796bfc40c8c712771c480185ca60"
+      },
+      "pyproject.toml": {
+        "original_normalized_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c",
+        "release_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c"
+      },
+      "scripts/run_dev.py": {
+        "original_normalized_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e",
+        "release_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e"
+      },
+      "scripts/run_diagnostics.py": {
+        "original_normalized_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d",
+        "release_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d"
+      },
+      "scripts/run_test.py": {
+        "original_normalized_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a",
+        "release_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a"
+      },
+      "tasks/confirmation-manifest.json": {
+        "original_normalized_sha256": "a09516e7b3521d6f59f1e8c9ca049f547fa421e56144a93a861a118cd02191e6",
+        "release_sha256": "2d2b45bb1c0ceb131582be85ba028d6ff37cf6f2ea3a338e35dbbe26c5022604"
+      },
+      "tasks/confirmation-reserve.json": {
+        "original_normalized_sha256": "299fedcf6d58d1127b460ac825b338995a59608d7df09bd75f9209530c4bd3c8",
+        "release_sha256": "ee0738d747c4a3776c8939b543ac8df9a957b1e48faf87ac4ec1631a7a41ee01"
+      },
+      "tasks/research-design.json": {
+        "original_normalized_sha256": "74ddbe7e0462f466d6fb3335f682b788ae439729906543e7b373e658ce6554ee",
+        "release_sha256": "dc715120e08bcded306f5ea979b894c9f19b1596f5bbb59598b75f37dbbdbe75"
+      },
+      "tools/review_support.py": {
+        "original_normalized_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088",
+        "release_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088"
+      },
+      "uv.lock": {
+        "original_normalized_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e",
+        "release_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e"
+      }
+    },
+    "confirmation/closed-control": {
+      "calendar_study/__init__.py": {
+        "original_normalized_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0",
+        "release_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0"
+      },
+      "calendar_study/__main__.py": {
+        "original_normalized_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348",
+        "release_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348"
+      },
+      "calendar_study/analysis.py": {
+        "original_normalized_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015",
+        "release_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015"
+      },
+      "calendar_study/diagnostics.py": {
+        "original_normalized_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff",
+        "release_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff"
+      },
+      "calendar_study/exposure.py": {
+        "original_normalized_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb",
+        "release_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb"
+      },
+      "calendar_study/grading.py": {
+        "original_normalized_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6",
+        "release_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6"
+      },
+      "calendar_study/lineage.py": {
+        "original_normalized_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453",
+        "release_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453"
+      },
+      "calendar_study/native_results.py": {
+        "original_normalized_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562",
+        "release_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562"
+      },
+      "calendar_study/outcomes.py": {
+        "original_normalized_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703",
+        "release_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703"
+      },
+      "calendar_study/probe.py": {
+        "original_normalized_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de",
+        "release_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de"
+      },
+      "calendar_study/process_checks.py": {
+        "original_normalized_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0",
+        "release_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0"
+      },
+      "calendar_study/protocol.py": {
+        "original_normalized_sha256": "b09edf5310f9d6c66ce45d93d6434fbf2cadc7e6994f4be0e2d859b797656641",
+        "release_sha256": "46817bd21b4981a7561cbf064128f9077d3393b7572021d9fa82496604c543c1"
+      },
+      "calendar_study/quiescence.py": {
+        "original_normalized_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804",
+        "release_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804"
+      },
+      "calendar_study/readiness.py": {
+        "original_normalized_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a",
+        "release_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a"
+      },
+      "calendar_study/research.py": {
+        "original_normalized_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7",
+        "release_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7"
+      },
+      "calendar_study/runner.py": {
+        "original_normalized_sha256": "8ef7e0cd9578599311bff2300f67d9817dcdb4250130bde97e2706be9a2032c8",
+        "release_sha256": "4f3ebbda7cc3cd2e3b112918ffaa388aeb9465c390507602c95f1deff3c2d455"
+      },
+      "calendar_study/runtime.py": {
+        "original_normalized_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b",
+        "release_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b"
+      },
+      "calendar_study/server.py": {
+        "original_normalized_sha256": "7541fc79548bba291aef5ee450598f991d73bc9fb78cbc40452202e3249d21ba",
+        "release_sha256": "c6e9f1c2fbe825ea042131681811304f3d3d59754e8b1d926143bc3dad9576a6"
+      },
+      "calendar_study/store.py": {
+        "original_normalized_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded",
+        "release_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded"
+      },
+      "calendar_study/tasks.py": {
+        "original_normalized_sha256": "67c190eb154f08142bcd2b75191ecc5ac2adba0978434ea1008617bce688d69c",
+        "release_sha256": "4452fc9d4a30cf01deedd98cccacab455d3b545e7b0945eddb896b8fdf51aa52"
+      },
+      "calendar_study/tasks_v1.py": {
+        "original_normalized_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab",
+        "release_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab"
+      },
+      "calendar_study/tasks_v2.py": {
+        "original_normalized_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392",
+        "release_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392"
+      },
+      "calendar_study/tracepack.py": {
+        "original_normalized_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa",
+        "release_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa"
+      },
+      "calendar_study/validation.py": {
+        "original_normalized_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec",
+        "release_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec"
+      },
+      "config/local.example.toml": {
+        "original_normalized_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a",
+        "release_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a"
+      },
+      "config/models.toml": {
+        "original_normalized_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876",
+        "release_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876"
+      },
+      "config/study.toml": {
+        "original_normalized_sha256": "10232abf9204fe03334df3b0cbfdbcdd69d46457168ef77582b2b6e1fad60429",
+        "release_sha256": "d42cddd895da428aea6de9fe697c582a8a16676e78542d48f80af5799ba3d4d9"
+      },
+      "entry.py": {
+        "original_normalized_sha256": "2fcfeb276390da013969b7664899cb2e05ee01420e4ca0ce80d822f2e3a64680",
+        "release_sha256": "bb249f34d53b73d5368ab3944e142f71f15e796bfc40c8c712771c480185ca60"
+      },
+      "pyproject.toml": {
+        "original_normalized_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c",
+        "release_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c"
+      },
+      "scripts/run_dev.py": {
+        "original_normalized_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e",
+        "release_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e"
+      },
+      "scripts/run_diagnostics.py": {
+        "original_normalized_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d",
+        "release_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d"
+      },
+      "scripts/run_test.py": {
+        "original_normalized_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a",
+        "release_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a"
+      },
+      "tasks/confirmation-manifest.json": {
+        "original_normalized_sha256": "a09516e7b3521d6f59f1e8c9ca049f547fa421e56144a93a861a118cd02191e6",
+        "release_sha256": "2d2b45bb1c0ceb131582be85ba028d6ff37cf6f2ea3a338e35dbbe26c5022604"
+      },
+      "tasks/confirmation-reserve.json": {
+        "original_normalized_sha256": "299fedcf6d58d1127b460ac825b338995a59608d7df09bd75f9209530c4bd3c8",
+        "release_sha256": "ee0738d747c4a3776c8939b543ac8df9a957b1e48faf87ac4ec1631a7a41ee01"
+      },
+      "tasks/research-design.json": {
+        "original_normalized_sha256": "74ddbe7e0462f466d6fb3335f682b788ae439729906543e7b373e658ce6554ee",
+        "release_sha256": "dc715120e08bcded306f5ea979b894c9f19b1596f5bbb59598b75f37dbbdbe75"
+      },
+      "tools/review_support.py": {
+        "original_normalized_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088",
+        "release_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088"
+      },
+      "uv.lock": {
+        "original_normalized_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e",
+        "release_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e"
+      }
+    },
+    "confirmation/closed-direct": {
+      "calendar_study/__init__.py": {
+        "original_normalized_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0",
+        "release_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0"
+      },
+      "calendar_study/__main__.py": {
+        "original_normalized_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348",
+        "release_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348"
+      },
+      "calendar_study/analysis.py": {
+        "original_normalized_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015",
+        "release_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015"
+      },
+      "calendar_study/diagnostics.py": {
+        "original_normalized_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff",
+        "release_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff"
+      },
+      "calendar_study/exposure.py": {
+        "original_normalized_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb",
+        "release_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb"
+      },
+      "calendar_study/grading.py": {
+        "original_normalized_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6",
+        "release_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6"
+      },
+      "calendar_study/lineage.py": {
+        "original_normalized_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453",
+        "release_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453"
+      },
+      "calendar_study/native_results.py": {
+        "original_normalized_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562",
+        "release_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562"
+      },
+      "calendar_study/outcomes.py": {
+        "original_normalized_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703",
+        "release_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703"
+      },
+      "calendar_study/probe.py": {
+        "original_normalized_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de",
+        "release_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de"
+      },
+      "calendar_study/process_checks.py": {
+        "original_normalized_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0",
+        "release_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0"
+      },
+      "calendar_study/protocol.py": {
+        "original_normalized_sha256": "b09edf5310f9d6c66ce45d93d6434fbf2cadc7e6994f4be0e2d859b797656641",
+        "release_sha256": "46817bd21b4981a7561cbf064128f9077d3393b7572021d9fa82496604c543c1"
+      },
+      "calendar_study/quiescence.py": {
+        "original_normalized_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804",
+        "release_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804"
+      },
+      "calendar_study/readiness.py": {
+        "original_normalized_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a",
+        "release_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a"
+      },
+      "calendar_study/research.py": {
+        "original_normalized_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7",
+        "release_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7"
+      },
+      "calendar_study/runner.py": {
+        "original_normalized_sha256": "8ef7e0cd9578599311bff2300f67d9817dcdb4250130bde97e2706be9a2032c8",
+        "release_sha256": "4f3ebbda7cc3cd2e3b112918ffaa388aeb9465c390507602c95f1deff3c2d455"
+      },
+      "calendar_study/runtime.py": {
+        "original_normalized_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b",
+        "release_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b"
+      },
+      "calendar_study/server.py": {
+        "original_normalized_sha256": "7541fc79548bba291aef5ee450598f991d73bc9fb78cbc40452202e3249d21ba",
+        "release_sha256": "c6e9f1c2fbe825ea042131681811304f3d3d59754e8b1d926143bc3dad9576a6"
+      },
+      "calendar_study/store.py": {
+        "original_normalized_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded",
+        "release_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded"
+      },
+      "calendar_study/tasks.py": {
+        "original_normalized_sha256": "67c190eb154f08142bcd2b75191ecc5ac2adba0978434ea1008617bce688d69c",
+        "release_sha256": "4452fc9d4a30cf01deedd98cccacab455d3b545e7b0945eddb896b8fdf51aa52"
+      },
+      "calendar_study/tasks_v1.py": {
+        "original_normalized_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab",
+        "release_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab"
+      },
+      "calendar_study/tasks_v2.py": {
+        "original_normalized_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392",
+        "release_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392"
+      },
+      "calendar_study/tracepack.py": {
+        "original_normalized_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa",
+        "release_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa"
+      },
+      "calendar_study/validation.py": {
+        "original_normalized_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec",
+        "release_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec"
+      },
+      "config/local.example.toml": {
+        "original_normalized_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a",
+        "release_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a"
+      },
+      "config/models.toml": {
+        "original_normalized_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876",
+        "release_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876"
+      },
+      "config/study.toml": {
+        "original_normalized_sha256": "d09b3ef5c1af464559cd634da121a69900963a2b4c6770346c8f52e74310d239",
+        "release_sha256": "fe26bcdb0bf3b9646bc0678d1a51765aa05cdc673277978db39a87528f4720c6"
+      },
+      "entry.py": {
+        "original_normalized_sha256": "2fcfeb276390da013969b7664899cb2e05ee01420e4ca0ce80d822f2e3a64680",
+        "release_sha256": "bb249f34d53b73d5368ab3944e142f71f15e796bfc40c8c712771c480185ca60"
+      },
+      "pyproject.toml": {
+        "original_normalized_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c",
+        "release_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c"
+      },
+      "scripts/run_dev.py": {
+        "original_normalized_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e",
+        "release_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e"
+      },
+      "scripts/run_diagnostics.py": {
+        "original_normalized_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d",
+        "release_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d"
+      },
+      "scripts/run_test.py": {
+        "original_normalized_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a",
+        "release_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a"
+      },
+      "tasks/confirmation-manifest.json": {
+        "original_normalized_sha256": "a09516e7b3521d6f59f1e8c9ca049f547fa421e56144a93a861a118cd02191e6",
+        "release_sha256": "2d2b45bb1c0ceb131582be85ba028d6ff37cf6f2ea3a338e35dbbe26c5022604"
+      },
+      "tasks/confirmation-reserve.json": {
+        "original_normalized_sha256": "299fedcf6d58d1127b460ac825b338995a59608d7df09bd75f9209530c4bd3c8",
+        "release_sha256": "ee0738d747c4a3776c8939b543ac8df9a957b1e48faf87ac4ec1631a7a41ee01"
+      },
+      "tasks/research-design.json": {
+        "original_normalized_sha256": "74ddbe7e0462f466d6fb3335f682b788ae439729906543e7b373e658ce6554ee",
+        "release_sha256": "dc715120e08bcded306f5ea979b894c9f19b1596f5bbb59598b75f37dbbdbe75"
+      },
+      "tools/review_support.py": {
+        "original_normalized_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088",
+        "release_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088"
+      },
+      "uv.lock": {
+        "original_normalized_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e",
+        "release_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e"
+      }
+    },
+    "confirmation/state": {
+      "calendar_study/__init__.py": {
+        "original_normalized_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0",
+        "release_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0"
+      },
+      "calendar_study/__main__.py": {
+        "original_normalized_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348",
+        "release_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348"
+      },
+      "calendar_study/analysis.py": {
+        "original_normalized_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015",
+        "release_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015"
+      },
+      "calendar_study/diagnostics.py": {
+        "original_normalized_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff",
+        "release_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff"
+      },
+      "calendar_study/evidence_context.py": {
+        "original_normalized_sha256": "d3b6852f9f8bb529e7daa35339ac2a8958a55607a24230544d84f91d07f87283",
+        "release_sha256": "ffc2c1c62f28cb92b6ab890be0c3d1eec90850ebe4b986c9ab222328c8a8b08e"
+      },
+      "calendar_study/exposure.py": {
+        "original_normalized_sha256": "8b5caa87ad9ab5a8adc0c6ad4255a256a24a00ae89da7bf04f1b16f966713194",
+        "release_sha256": "4224d5c3dab7bed1e3f32a33813b4e0757e50cc31a43bad317132a4bddd3d17b"
+      },
+      "calendar_study/grading.py": {
+        "original_normalized_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6",
+        "release_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6"
+      },
+      "calendar_study/lineage.py": {
+        "original_normalized_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453",
+        "release_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453"
+      },
+      "calendar_study/native_results.py": {
+        "original_normalized_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562",
+        "release_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562"
+      },
+      "calendar_study/outcomes.py": {
+        "original_normalized_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703",
+        "release_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703"
+      },
+      "calendar_study/probe.py": {
+        "original_normalized_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de",
+        "release_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de"
+      },
+      "calendar_study/process_checks.py": {
+        "original_normalized_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0",
+        "release_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0"
+      },
+      "calendar_study/protocol.py": {
+        "original_normalized_sha256": "b09edf5310f9d6c66ce45d93d6434fbf2cadc7e6994f4be0e2d859b797656641",
+        "release_sha256": "46817bd21b4981a7561cbf064128f9077d3393b7572021d9fa82496604c543c1"
+      },
+      "calendar_study/quiescence.py": {
+        "original_normalized_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804",
+        "release_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804"
+      },
+      "calendar_study/readiness.py": {
+        "original_normalized_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a",
+        "release_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a"
+      },
+      "calendar_study/research.py": {
+        "original_normalized_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7",
+        "release_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7"
+      },
+      "calendar_study/runner.py": {
+        "original_normalized_sha256": "b9d74c4c3c9c07444c0fc9df6fa13afcbd612f89391100eeb47840a7a9f9ad3b",
+        "release_sha256": "60b29011caea440b97faf644d2f9e5c8cb649973b327dceb85848390b23bc575"
+      },
+      "calendar_study/runtime.py": {
+        "original_normalized_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b",
+        "release_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b"
+      },
+      "calendar_study/server.py": {
+        "original_normalized_sha256": "db9fd8c8c232c627be9d8007d512250c57a193b5851bad4b035b33b2084e7620",
+        "release_sha256": "db9fd8c8c232c627be9d8007d512250c57a193b5851bad4b035b33b2084e7620"
+      },
+      "calendar_study/store.py": {
+        "original_normalized_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded",
+        "release_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded"
+      },
+      "calendar_study/tasks.py": {
+        "original_normalized_sha256": "67c190eb154f08142bcd2b75191ecc5ac2adba0978434ea1008617bce688d69c",
+        "release_sha256": "4452fc9d4a30cf01deedd98cccacab455d3b545e7b0945eddb896b8fdf51aa52"
+      },
+      "calendar_study/tasks_v1.py": {
+        "original_normalized_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab",
+        "release_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab"
+      },
+      "calendar_study/tasks_v2.py": {
+        "original_normalized_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392",
+        "release_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392"
+      },
+      "calendar_study/tracepack.py": {
+        "original_normalized_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa",
+        "release_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa"
+      },
+      "calendar_study/validation.py": {
+        "original_normalized_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec",
+        "release_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec"
+      },
+      "config/local.example.toml": {
+        "original_normalized_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a",
+        "release_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a"
+      },
+      "config/models.toml": {
+        "original_normalized_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876",
+        "release_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876"
+      },
+      "config/study.toml": {
+        "original_normalized_sha256": "4afc9447d43957487662fd5548e308f9278cf90c3fd852995be29b27faa398e2",
+        "release_sha256": "d57cc246dcea1d3a7a5b5afd0ef5ac6915c493270bed6f43576935c39bf83703"
+      },
+      "entry.py": {
+        "original_normalized_sha256": "2fcfeb276390da013969b7664899cb2e05ee01420e4ca0ce80d822f2e3a64680",
+        "release_sha256": "bb249f34d53b73d5368ab3944e142f71f15e796bfc40c8c712771c480185ca60"
+      },
+      "pyproject.toml": {
+        "original_normalized_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c",
+        "release_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c"
+      },
+      "scripts/run_dev.py": {
+        "original_normalized_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e",
+        "release_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e"
+      },
+      "scripts/run_diagnostics.py": {
+        "original_normalized_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d",
+        "release_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d"
+      },
+      "scripts/run_test.py": {
+        "original_normalized_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a",
+        "release_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a"
+      },
+      "tasks/confirmation-manifest.json": {
+        "original_normalized_sha256": "a09516e7b3521d6f59f1e8c9ca049f547fa421e56144a93a861a118cd02191e6",
+        "release_sha256": "2d2b45bb1c0ceb131582be85ba028d6ff37cf6f2ea3a338e35dbbe26c5022604"
+      },
+      "tasks/confirmation-reserve.json": {
+        "original_normalized_sha256": "299fedcf6d58d1127b460ac825b338995a59608d7df09bd75f9209530c4bd3c8",
+        "release_sha256": "ee0738d747c4a3776c8939b543ac8df9a957b1e48faf87ac4ec1631a7a41ee01"
+      },
+      "tasks/research-design.json": {
+        "original_normalized_sha256": "74ddbe7e0462f466d6fb3335f682b788ae439729906543e7b373e658ce6554ee",
+        "release_sha256": "dc715120e08bcded306f5ea979b894c9f19b1596f5bbb59598b75f37dbbdbe75"
+      },
+      "tools/review_support.py": {
+        "original_normalized_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088",
+        "release_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088"
+      },
+      "uv.lock": {
+        "original_normalized_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e",
+        "release_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e"
+      }
+    },
+    "confirmation/report": {
+      "calendar_study/__init__.py": {
+        "original_normalized_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0",
+        "release_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0"
+      },
+      "calendar_study/__main__.py": {
+        "original_normalized_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348",
+        "release_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348"
+      },
+      "calendar_study/analysis.py": {
+        "original_normalized_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015",
+        "release_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015"
+      },
+      "calendar_study/diagnostics.py": {
+        "original_normalized_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff",
+        "release_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff"
+      },
+      "calendar_study/evidence_context.py": {
+        "original_normalized_sha256": "d3b6852f9f8bb529e7daa35339ac2a8958a55607a24230544d84f91d07f87283",
+        "release_sha256": "ffc2c1c62f28cb92b6ab890be0c3d1eec90850ebe4b986c9ab222328c8a8b08e"
+      },
+      "calendar_study/exposure.py": {
+        "original_normalized_sha256": "3ea6e3bb93e7aa5d1fd0fd986f717e37ed4cf52b91541f225375aadbcc524d78",
+        "release_sha256": "230ee7269dc33fdf9f4e731715b66464b761a47c4233d809898c40a963af871b"
+      },
+      "calendar_study/grading.py": {
+        "original_normalized_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6",
+        "release_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6"
+      },
+      "calendar_study/lineage.py": {
+        "original_normalized_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453",
+        "release_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453"
+      },
+      "calendar_study/native_results.py": {
+        "original_normalized_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562",
+        "release_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562"
+      },
+      "calendar_study/outcomes.py": {
+        "original_normalized_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703",
+        "release_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703"
+      },
+      "calendar_study/probe.py": {
+        "original_normalized_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de",
+        "release_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de"
+      },
+      "calendar_study/process_checks.py": {
+        "original_normalized_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0",
+        "release_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0"
+      },
+      "calendar_study/protocol.py": {
+        "original_normalized_sha256": "b09edf5310f9d6c66ce45d93d6434fbf2cadc7e6994f4be0e2d859b797656641",
+        "release_sha256": "46817bd21b4981a7561cbf064128f9077d3393b7572021d9fa82496604c543c1"
+      },
+      "calendar_study/quiescence.py": {
+        "original_normalized_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804",
+        "release_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804"
+      },
+      "calendar_study/readiness.py": {
+        "original_normalized_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a",
+        "release_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a"
+      },
+      "calendar_study/research.py": {
+        "original_normalized_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7",
+        "release_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7"
+      },
+      "calendar_study/runner.py": {
+        "original_normalized_sha256": "4adb75c8ad2b2eae6b8878eaeb539f2562547db69c7d62168a675a3152c8b704",
+        "release_sha256": "14e192fbc26dcb456190621789589d14a5b2a41f9dc0120591838aabc469b823"
+      },
+      "calendar_study/runtime.py": {
+        "original_normalized_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b",
+        "release_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b"
+      },
+      "calendar_study/server.py": {
+        "original_normalized_sha256": "db9fd8c8c232c627be9d8007d512250c57a193b5851bad4b035b33b2084e7620",
+        "release_sha256": "db9fd8c8c232c627be9d8007d512250c57a193b5851bad4b035b33b2084e7620"
+      },
+      "calendar_study/store.py": {
+        "original_normalized_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded",
+        "release_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded"
+      },
+      "calendar_study/tasks.py": {
+        "original_normalized_sha256": "67c190eb154f08142bcd2b75191ecc5ac2adba0978434ea1008617bce688d69c",
+        "release_sha256": "4452fc9d4a30cf01deedd98cccacab455d3b545e7b0945eddb896b8fdf51aa52"
+      },
+      "calendar_study/tasks_v1.py": {
+        "original_normalized_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab",
+        "release_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab"
+      },
+      "calendar_study/tasks_v2.py": {
+        "original_normalized_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392",
+        "release_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392"
+      },
+      "calendar_study/tracepack.py": {
+        "original_normalized_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa",
+        "release_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa"
+      },
+      "calendar_study/validation.py": {
+        "original_normalized_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec",
+        "release_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec"
+      },
+      "config/local.example.toml": {
+        "original_normalized_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a",
+        "release_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a"
+      },
+      "config/models.toml": {
+        "original_normalized_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876",
+        "release_sha256": "fd3c21ae58923f2687bb2453fe6e1aeea6f3c7ac61c28fb3a699bed6a762b876"
+      },
+      "config/study.toml": {
+        "original_normalized_sha256": "f2d34f4ea3f3a4dc4078a4a952453077e3eb468aceaf54f7201cdebca7cadbe3",
+        "release_sha256": "3fa614d5c03ab6b42d0249a0d34adf95a7951e91a821a736596c3e7e419c1783"
+      },
+      "entry.py": {
+        "original_normalized_sha256": "2fcfeb276390da013969b7664899cb2e05ee01420e4ca0ce80d822f2e3a64680",
+        "release_sha256": "bb249f34d53b73d5368ab3944e142f71f15e796bfc40c8c712771c480185ca60"
+      },
+      "pyproject.toml": {
+        "original_normalized_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c",
+        "release_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c"
+      },
+      "scripts/run_dev.py": {
+        "original_normalized_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e",
+        "release_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e"
+      },
+      "scripts/run_diagnostics.py": {
+        "original_normalized_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d",
+        "release_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d"
+      },
+      "scripts/run_test.py": {
+        "original_normalized_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a",
+        "release_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a"
+      },
+      "tasks/confirmation-manifest.json": {
+        "original_normalized_sha256": "a09516e7b3521d6f59f1e8c9ca049f547fa421e56144a93a861a118cd02191e6",
+        "release_sha256": "2d2b45bb1c0ceb131582be85ba028d6ff37cf6f2ea3a338e35dbbe26c5022604"
+      },
+      "tasks/confirmation-reserve.json": {
+        "original_normalized_sha256": "299fedcf6d58d1127b460ac825b338995a59608d7df09bd75f9209530c4bd3c8",
+        "release_sha256": "ee0738d747c4a3776c8939b543ac8df9a957b1e48faf87ac4ec1631a7a41ee01"
+      },
+      "tasks/research-design.json": {
+        "original_normalized_sha256": "74ddbe7e0462f466d6fb3335f682b788ae439729906543e7b373e658ce6554ee",
+        "release_sha256": "dc715120e08bcded306f5ea979b894c9f19b1596f5bbb59598b75f37dbbdbe75"
+      },
+      "tools/review_support.py": {
+        "original_normalized_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088",
+        "release_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088"
+      },
+      "uv.lock": {
+        "original_normalized_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e",
+        "release_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e"
+      }
+    },
+    "h5/direct": {
+      "calendar_study/__init__.py": {
+        "original_normalized_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0",
+        "release_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0"
+      },
+      "calendar_study/__main__.py": {
+        "original_normalized_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348",
+        "release_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348"
+      },
+      "calendar_study/analysis.py": {
+        "original_normalized_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015",
+        "release_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015"
+      },
+      "calendar_study/diagnostics.py": {
+        "original_normalized_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff",
+        "release_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff"
+      },
+      "calendar_study/exposure.py": {
+        "original_normalized_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb",
+        "release_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb"
+      },
+      "calendar_study/grading.py": {
+        "original_normalized_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6",
+        "release_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6"
+      },
+      "calendar_study/lineage.py": {
+        "original_normalized_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453",
+        "release_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453"
+      },
+      "calendar_study/native_results.py": {
+        "original_normalized_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562",
+        "release_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562"
+      },
+      "calendar_study/outcomes.py": {
+        "original_normalized_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703",
+        "release_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703"
+      },
+      "calendar_study/probe.py": {
+        "original_normalized_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de",
+        "release_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de"
+      },
+      "calendar_study/process_checks.py": {
+        "original_normalized_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0",
+        "release_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0"
+      },
+      "calendar_study/protocol.py": {
+        "original_normalized_sha256": "ee188af25e12b783c14b29e73864be39abf060928cc79285b72610d87081cb32",
+        "release_sha256": "7411225a3be783a0ac0edf3c36467a58b150aa3b422e6cb87a451f2b698abe9a"
+      },
+      "calendar_study/quiescence.py": {
+        "original_normalized_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804",
+        "release_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804"
+      },
+      "calendar_study/readiness.py": {
+        "original_normalized_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a",
+        "release_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a"
+      },
+      "calendar_study/research.py": {
+        "original_normalized_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7",
+        "release_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7"
+      },
+      "calendar_study/runner.py": {
+        "original_normalized_sha256": "8ef7e0cd9578599311bff2300f67d9817dcdb4250130bde97e2706be9a2032c8",
+        "release_sha256": "4f3ebbda7cc3cd2e3b112918ffaa388aeb9465c390507602c95f1deff3c2d455"
+      },
+      "calendar_study/runtime.py": {
+        "original_normalized_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b",
+        "release_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b"
+      },
+      "calendar_study/server.py": {
+        "original_normalized_sha256": "db9fd8c8c232c627be9d8007d512250c57a193b5851bad4b035b33b2084e7620",
+        "release_sha256": "db9fd8c8c232c627be9d8007d512250c57a193b5851bad4b035b33b2084e7620"
+      },
+      "calendar_study/store.py": {
+        "original_normalized_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded",
+        "release_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded"
+      },
+      "calendar_study/tasks.py": {
+        "original_normalized_sha256": "67c190eb154f08142bcd2b75191ecc5ac2adba0978434ea1008617bce688d69c",
+        "release_sha256": "4452fc9d4a30cf01deedd98cccacab455d3b545e7b0945eddb896b8fdf51aa52"
+      },
+      "calendar_study/tasks_v1.py": {
+        "original_normalized_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab",
+        "release_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab"
+      },
+      "calendar_study/tasks_v2.py": {
+        "original_normalized_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392",
+        "release_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392"
+      },
+      "calendar_study/tracepack.py": {
+        "original_normalized_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa",
+        "release_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa"
+      },
+      "calendar_study/validation.py": {
+        "original_normalized_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec",
+        "release_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec"
+      },
+      "config/local.example.toml": {
+        "original_normalized_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a",
+        "release_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a"
+      },
+      "config/models.toml": {
+        "original_normalized_sha256": "a72d56e336db6aa4fc44c3e9a4b08e8e8e171aa31d1e10ca3b7a98f471a945f2",
+        "release_sha256": "945b4a06147adb969e2ebfefdcaa29e8a41c00ec05f7461082a48acfde49abea"
+      },
+      "config/study.toml": {
+        "original_normalized_sha256": "0c4d622cc1ea2f0dd76957076b7047cf3ad88d178b74120cb21d5e94708fb4a4",
+        "release_sha256": "4b76d3dffcfa00a093a66378e250fc03b2b9be36054fb75c4f9daa2dacbb5954"
+      },
+      "entry.py": {
+        "original_normalized_sha256": "9d6c8aae2aa98eec1d773489cd558291d1dc698b57ca7e54e42051d890f565ed",
+        "release_sha256": "bb249f34d53b73d5368ab3944e142f71f15e796bfc40c8c712771c480185ca60"
+      },
+      "pyproject.toml": {
+        "original_normalized_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c",
+        "release_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c"
+      },
+      "scripts/run_dev.py": {
+        "original_normalized_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e",
+        "release_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e"
+      },
+      "scripts/run_diagnostics.py": {
+        "original_normalized_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d",
+        "release_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d"
+      },
+      "scripts/run_test.py": {
+        "original_normalized_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a",
+        "release_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a"
+      },
+      "tasks/confirmation-manifest.json": {
+        "original_normalized_sha256": "8cde64afbab0f03db9c18693580a4e86ba033e4b740798c64f774f74545b7c35",
+        "release_sha256": "8a732cb9f32335f290a73def71545749899d970fc390db946dc0f51bca1a0da9"
+      },
+      "tasks/confirmation-reserve.json": {
+        "original_normalized_sha256": "299fedcf6d58d1127b460ac825b338995a59608d7df09bd75f9209530c4bd3c8",
+        "release_sha256": "ee0738d747c4a3776c8939b543ac8df9a957b1e48faf87ac4ec1631a7a41ee01"
+      },
+      "tasks/research-design.json": {
+        "original_normalized_sha256": "74ddbe7e0462f466d6fb3335f682b788ae439729906543e7b373e658ce6554ee",
+        "release_sha256": "dc715120e08bcded306f5ea979b894c9f19b1596f5bbb59598b75f37dbbdbe75"
+      },
+      "tools/review_support.py": {
+        "original_normalized_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088",
+        "release_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088"
+      },
+      "uv.lock": {
+        "original_normalized_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e",
+        "release_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e"
+      }
+    },
+    "h5/closed-direct": {
+      "calendar_study/__init__.py": {
+        "original_normalized_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0",
+        "release_sha256": "7e5f6812a3ba4407f4f1fb60b06fec6bb2218fe533b8de531076cbc4fb2cfea0"
+      },
+      "calendar_study/__main__.py": {
+        "original_normalized_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348",
+        "release_sha256": "57a279e6cc7453905122feefa2b07963323fd44e64dd55e3580b78db3fff1348"
+      },
+      "calendar_study/analysis.py": {
+        "original_normalized_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015",
+        "release_sha256": "768de3d1ef8f9489a5c9a2e1b58252d2b015be39c475cd1af7f0d8ae2e56c015"
+      },
+      "calendar_study/diagnostics.py": {
+        "original_normalized_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff",
+        "release_sha256": "d9ab7d96ec6269f157c4d2015f954c009f394af14408ff86137f9ac2c677baff"
+      },
+      "calendar_study/exposure.py": {
+        "original_normalized_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb",
+        "release_sha256": "ccc4320b94821f892611551b39590d707c4affe3b6592b1ffb17bf4732306bdb"
+      },
+      "calendar_study/grading.py": {
+        "original_normalized_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6",
+        "release_sha256": "bd2a9ebc2a2e8acee9b351600308ec2e5ca0ebfd65105f7d8d0af67000b5dba6"
+      },
+      "calendar_study/lineage.py": {
+        "original_normalized_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453",
+        "release_sha256": "a127cfa4f1aef1b316fc41ae0334fa813c65ef4c1639cebb09e0ef16c92a5453"
+      },
+      "calendar_study/native_results.py": {
+        "original_normalized_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562",
+        "release_sha256": "eb3935a44aa77c18c3dc261ce522822aaeed9e7807d9509c6967b032cfd82562"
+      },
+      "calendar_study/outcomes.py": {
+        "original_normalized_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703",
+        "release_sha256": "b2cae29a9638072032518a90d4015e326d0ae0dedc784e7ba3b3285aa86ee703"
+      },
+      "calendar_study/probe.py": {
+        "original_normalized_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de",
+        "release_sha256": "2aa8c99755ed5f66195990252a387ec42ab621da0285fcfec350646a39b875de"
+      },
+      "calendar_study/process_checks.py": {
+        "original_normalized_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0",
+        "release_sha256": "d9be3c8c16c552e05cb8c247802a65998fe7f644fd2f2cf637ecc689e900dcc0"
+      },
+      "calendar_study/protocol.py": {
+        "original_normalized_sha256": "ee188af25e12b783c14b29e73864be39abf060928cc79285b72610d87081cb32",
+        "release_sha256": "7411225a3be783a0ac0edf3c36467a58b150aa3b422e6cb87a451f2b698abe9a"
+      },
+      "calendar_study/quiescence.py": {
+        "original_normalized_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804",
+        "release_sha256": "19a1ebbff708a24af7761fcb03dc1338d0cb9b48f607e711dd8dfab214848804"
+      },
+      "calendar_study/readiness.py": {
+        "original_normalized_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a",
+        "release_sha256": "cee35405c2a4da68ef13599f6baa8c53fd5f2579e8415ade78aafa387cd3997a"
+      },
+      "calendar_study/research.py": {
+        "original_normalized_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7",
+        "release_sha256": "e37213917cef0cb8cf06226c8f966fe10e3432a12420aaa41c67925bf27786d7"
+      },
+      "calendar_study/runner.py": {
+        "original_normalized_sha256": "8ef7e0cd9578599311bff2300f67d9817dcdb4250130bde97e2706be9a2032c8",
+        "release_sha256": "4f3ebbda7cc3cd2e3b112918ffaa388aeb9465c390507602c95f1deff3c2d455"
+      },
+      "calendar_study/runtime.py": {
+        "original_normalized_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b",
+        "release_sha256": "4b6afe74736d0c7bc91aedd46eb30775628b564d5373623a3b5666141c4e203b"
+      },
+      "calendar_study/server.py": {
+        "original_normalized_sha256": "7541fc79548bba291aef5ee450598f991d73bc9fb78cbc40452202e3249d21ba",
+        "release_sha256": "c6e9f1c2fbe825ea042131681811304f3d3d59754e8b1d926143bc3dad9576a6"
+      },
+      "calendar_study/store.py": {
+        "original_normalized_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded",
+        "release_sha256": "68c49452459c1ffee82d40523dadab95ccb7984f1f77427e4de57d7baae27ded"
+      },
+      "calendar_study/tasks.py": {
+        "original_normalized_sha256": "67c190eb154f08142bcd2b75191ecc5ac2adba0978434ea1008617bce688d69c",
+        "release_sha256": "4452fc9d4a30cf01deedd98cccacab455d3b545e7b0945eddb896b8fdf51aa52"
+      },
+      "calendar_study/tasks_v1.py": {
+        "original_normalized_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab",
+        "release_sha256": "2d97b609538d34fdf30a21ed84f4bc65a8d365f74eeafe804e7b1f33ffd6b1ab"
+      },
+      "calendar_study/tasks_v2.py": {
+        "original_normalized_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392",
+        "release_sha256": "c3a718945f1b0d83612993a8322cd3638ac59e782756365af72113422be75392"
+      },
+      "calendar_study/tracepack.py": {
+        "original_normalized_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa",
+        "release_sha256": "8772d0e47c047cd8470671011bfa81d3791bf34b47a5d6d30390a92f9148e2fa"
+      },
+      "calendar_study/validation.py": {
+        "original_normalized_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec",
+        "release_sha256": "41bbbb716586e0aec87ad729735771c468b867769c33911e5d2dd519b7837bec"
+      },
+      "config/local.example.toml": {
+        "original_normalized_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a",
+        "release_sha256": "64bf9e68138f04e35b7d25be007ebbbe7949a1a2bc9e3eb3fc403824cf3b1a5a"
+      },
+      "config/models.toml": {
+        "original_normalized_sha256": "a72d56e336db6aa4fc44c3e9a4b08e8e8e171aa31d1e10ca3b7a98f471a945f2",
+        "release_sha256": "945b4a06147adb969e2ebfefdcaa29e8a41c00ec05f7461082a48acfde49abea"
+      },
+      "config/study.toml": {
+        "original_normalized_sha256": "7565475b025422dfdfd74b8cccac89c60f9600fad689a69c6227c2c9edf2d56d",
+        "release_sha256": "555d3c2c2a6477cdbeec4eb1dedfdc86c78c30520d3f139275e3f974dec4ddc9"
+      },
+      "entry.py": {
+        "original_normalized_sha256": "9d6c8aae2aa98eec1d773489cd558291d1dc698b57ca7e54e42051d890f565ed",
+        "release_sha256": "bb249f34d53b73d5368ab3944e142f71f15e796bfc40c8c712771c480185ca60"
+      },
+      "pyproject.toml": {
+        "original_normalized_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c",
+        "release_sha256": "f6a9fc16c7d045c256adc30d2df34898ea81bfdf61c63b6624d68f7b3f3b856c"
+      },
+      "scripts/run_dev.py": {
+        "original_normalized_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e",
+        "release_sha256": "75d710cd2a4018401a91f90049f22e9cedf04cc05131b32beae466c8fdbfc75e"
+      },
+      "scripts/run_diagnostics.py": {
+        "original_normalized_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d",
+        "release_sha256": "73c547b7db541d1d1534e23c9ea55522803bdd4e3e13ea42eb1148e7247f410d"
+      },
+      "scripts/run_test.py": {
+        "original_normalized_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a",
+        "release_sha256": "6f09f6cf817c5679b01f03c68ccf1a87b3de0d3c586cefa8f835edb3886b471a"
+      },
+      "tasks/confirmation-manifest.json": {
+        "original_normalized_sha256": "8cde64afbab0f03db9c18693580a4e86ba033e4b740798c64f774f74545b7c35",
+        "release_sha256": "8a732cb9f32335f290a73def71545749899d970fc390db946dc0f51bca1a0da9"
+      },
+      "tasks/confirmation-reserve.json": {
+        "original_normalized_sha256": "299fedcf6d58d1127b460ac825b338995a59608d7df09bd75f9209530c4bd3c8",
+        "release_sha256": "ee0738d747c4a3776c8939b543ac8df9a957b1e48faf87ac4ec1631a7a41ee01"
+      },
+      "tasks/research-design.json": {
+        "original_normalized_sha256": "74ddbe7e0462f466d6fb3335f682b788ae439729906543e7b373e658ce6554ee",
+        "release_sha256": "dc715120e08bcded306f5ea979b894c9f19b1596f5bbb59598b75f37dbbdbe75"
+      },
+      "tools/review_support.py": {
+        "original_normalized_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088",
+        "release_sha256": "c99c8274f248c31f82b34c47e735f598ab0b3879eabf8fbb6d5e6add245ce088"
+      },
+      "uv.lock": {
+        "original_normalized_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e",
+        "release_sha256": "1a1cbd7a19cda8badf1adaa5846c398ff9e32d15410873222fc6d15d55cc1d5e"
+      }
+    }
+  }
+}

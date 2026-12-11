@@ -1,1 +1,0 @@
-Read {fixture_dir}/quotas.csv. Find the row where project=orchid and tier=pro. Create {fixture_dir}/quota.json with exactly project, tier, and quota; quota must be a JSON integer. Use only files inside {fixture_dir}; do not modify any other files or directories.

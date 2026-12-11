@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1000" height="520" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1000" height="520"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-520)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1000" height="520" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="25" y="490" style="font-family: Arial, sans-serif; font-size: 19px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,980) scale(1,-1)">Token use and time</text>
+			<text x="80" y="422" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,844) scale(1,-1)">Recorded tokens per task</text>
+			<path d="M 80,145 L 450,145 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="65.44" y="141.0" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,282) scale(1,-1)">0</text>
+			<path d="M 80,200.681818 L 450,200.681818 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="45.98" y="196.6818181818182" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,393) scale(1,-1)">5,000</text>
+			<path d="M 80,256.363636 L 450,256.363636 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="40.42" y="252.36363636363637" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,504) scale(1,-1)">10,000</text>
+			<path d="M 80,312.045455 L 450,312.045455 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="40.42" y="308.0454545454545" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,616) scale(1,-1)">15,000</text>
+			<path d="M 80,367.727273 L 450,367.727273 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="40.42" y="363.72727272727275" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,727) scale(1,-1)">20,000</text>
+			<rect x="110" y="145" width="55" height="207.76668181818184" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="120.681" y="362.76668181818184" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,725) scale(1,-1)">18,657</text>
+			<rect x="180" y="145" width="55" height="152.604375" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="190.68099999999998" y="307.604375" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,615) scale(1,-1)">13,703</text>
+			<text x="165.662" y="121" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,242) scale(1,-1)">2B</text>
+			<rect x="295" y="145" width="55" height="171.98109090909088" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="305.681" y="326.9810909090909" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,653) scale(1,-1)">15,443</text>
+			<rect x="365" y="145" width="55" height="160.45272727272726" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="375.681" y="315.45272727272726" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,630) scale(1,-1)">14,408</text>
+			<text x="350.662" y="121" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,242) scale(1,-1)">4B</text>
+			<text x="560" y="422" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,844) scale(1,-1)">Turn time per task (seconds)</text>
+			<path d="M 560,145 L 930,145 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="545.44" y="141.0" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,282) scale(1,-1)">0</text>
+			<path d="M 560,215 L 930,215 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="539.88" y="211.0" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,422) scale(1,-1)">10</text>
+			<path d="M 560,285 L 930,285 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="539.88" y="281.0" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,562) scale(1,-1)">20</text>
+			<path d="M 560,355 L 930,355 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="539.88" y="351.0" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,702) scale(1,-1)">30</text>
+			<rect x="590" y="145" width="55" height="158.2168515725008" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="606.797" y="313.2168515725008" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,626) scale(1,-1)">22.6</text>
+			<rect x="660" y="145" width="55" height="165.483049987499" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="676.797" y="320.483049987499" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,640) scale(1,-1)">23.6</text>
+			<text x="645.662" y="121" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,242) scale(1,-1)">2B</text>
+			<rect x="775" y="145" width="55" height="185.6783575500034" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="791.797" y="340.6783575500034" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,681) scale(1,-1)">26.5</text>
+			<rect x="845" y="145" width="55" height="195.11254855749922" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="861.797" y="350.1125485574992" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,700) scale(1,-1)">27.9</text>
+			<text x="830.662" y="121" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,242) scale(1,-1)">4B</text>
+			<rect x="70" y="78" width="16" height="12" style="stroke: rgb(32%,37%,45%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="94" y="80" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,160) scale(1,-1)">Before LoRA</text>
+			<rect x="240" y="78" width="16" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,37%,45%); fill-rule: evenodd;"/>
+			<text x="264" y="80" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,160) scale(1,-1)">After LoRA</text>
+		</g>
+	</g>
+</svg>

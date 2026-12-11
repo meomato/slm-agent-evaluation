@@ -14,6 +14,13 @@ dist/
 
 # Personal workspace: plans, learning notes, machine settings and detailed history
 .local/
+# Personal study exports and generated audit reports
+/output/
+/audits/**/results.json
+/audits/dev_freeze_*/
+/audits/diagnostic_review_*/
+# Retained privately for the existing frozen snapshot; use the portable template
+/config/local.example.toml
 # Legacy personal-note locations, if an old editor buffer recreates them
 /DAILY_PLAN.md
 /EXPERIMENT_NOTES.md
@@ -60,8 +67,18 @@ outputs/
 artifacts/
 results/raw/
 *.log
+*.tmp
+
+# Personal transfer bundles and operating-system metadata
+/h5_*.zip
+/h5_*.tar.gz
+*.code-workspace
+._*
+.Spotlight-V100/
+.Trashes/
 
 # Local editor and OS files
+/tmp/
 .idea/
 .vscode/
 Thumbs.db

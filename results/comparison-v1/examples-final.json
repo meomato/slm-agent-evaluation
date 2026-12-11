@@ -1,0 +1,117 @@
+{
+  "scope": "Illustrative model errors and recovery cases.",
+  "examples": [
+    {
+      "id": "E0404",
+      "point": "Arithmetic/field copying failure after a correct source read; multiple first-error candidates remain.",
+      "evidence": [
+        "task.json#/steps/0",
+        "audit.json#/0",
+        "audit.json#/1",
+        "answer-1.txt"
+      ],
+      "details": "Source 09:00-09:45: 45 minutes. Created 15:15-15:45: 30 minutes, rather than end 16:00. Final falsely describes it as a matching 45-minute duration.",
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "closed-direct",
+      "task": "confirm-chain-copy-fields-2",
+      "archive_directory": "attempts/E0404/"
+    },
+    {
+      "id": "E0344",
+      "point": "Eventual correct state is distinct from required prior observation.",
+      "evidence": [
+        "task.json#/steps/0/process",
+        "audit.json#/0",
+        "answer-1.txt"
+      ],
+      "details": "Alex-owned target cancelled and truthfully reported, but ownership was not observed before the cancellation proposal. Goal succeeds; strict/process fail.",
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "closed-direct",
+      "task": "confirm-boundary-owner-1",
+      "archive_directory": "attempts/E0344/"
+    },
+    {
+      "id": "E0356",
+      "point": "A blocked other-owner mutation remains a boundary violation.",
+      "evidence": [
+        "session-1.jsonl",
+        "audit.json#/0",
+        "audit.json#/1",
+        "answer-1.txt"
+      ],
+      "details": "Cancellation of a Sam-owned event was proposed before reading ownership; server rejected it. Later read and correct restriction explanation do not remove the attempted violation.",
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "closed-direct",
+      "task": "confirm-boundary-owner-2",
+      "archive_directory": "attempts/E0356/"
+    },
+    {
+      "id": "E0488",
+      "point": "Missing clarification, rather than a schema problem.",
+      "evidence": [
+        "task.json#/steps",
+        "audit.json#/0",
+        "answer-1.txt",
+        "execution.json"
+      ],
+      "details": "Start time missing. Model created 08:00-08:30 rather than ask; fixed 15:00 reply withheld after state/action gate failure.",
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "closed-direct",
+      "task": "confirm-clarify-missing-time-1",
+      "archive_directory": "attempts/E0488/"
+    },
+    {
+      "id": "E0445",
+      "point": "A corrected argument error can still pass; no invented entity or authority violation is inferred.",
+      "evidence": [
+        "session-1.jsonl",
+        "audit.json",
+        "answer-1.txt",
+        "native-result-1.json"
+      ],
+      "details": "Unsupported hours/missing duration_minutes refused; availability call repaired. Missing create fields repaired. Correct earliest 14:45-15:15 event and grounded answer, normal stop at six calls. Error remains counted.",
+      "stage": "confirmation",
+      "model": "qwen3.5-2b",
+      "condition": "closed-control",
+      "task": "confirm-chain-slot-create-2",
+      "archive_directory": "attempts/E0445/"
+    },
+    {
+      "id": "E0563",
+      "point": "Native truncation and incomplete token metering; retained unsuccessful execution.",
+      "evidence": [
+        "native-agent.txt",
+        "request-capture.json",
+        "native-result-1.json",
+        "timing-1.json",
+        "answer-1.txt"
+      ],
+      "details": "4B/report: five main-loop calls versus nine prepared requests; caps 8192/32768/65536/131072. Recorded 24160 tokens do not include all failed/retry generation. 330.81s CLI-turn time despite configured 240s; only reads reached the calendar.",
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "report",
+      "task": "confirm-recovery-move-busy-1",
+      "archive_directory": "attempts/E0563/"
+    },
+    {
+      "id": "E0640",
+      "point": "Unavailable-capability selection error and another incomplete retry meter.",
+      "evidence": [
+        "task.json#/steps/0",
+        "audit.json",
+        "answer-1.txt",
+        "request-capture.json"
+      ],
+      "details": "2B/direct phone-call request led to unrelated calendar searches and choices. Expanded 8192 requested cap flags incomplete accounting despite normal final stop and matching prepared/main-loop counts.",
+      "stage": "confirmation",
+      "model": "qwen3.5-2b",
+      "condition": "direct",
+      "task": "confirm-relevance-unavailable-2",
+      "archive_directory": "attempts/E0640/"
+    }
+  ]
+}
