@@ -1,0 +1,23 @@
+* text=auto
+*.py text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.lock text eol=lf
+*.cjs text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sbatch text eol=lf
+*.sh text eol=lf
+*.example text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.pdf binary
+*.png binary
+*.zip binary
+*.gz binary
+
+/reproduction/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/results/** -text whitespace=trailing-space,space-before-tab,cr-at-eol

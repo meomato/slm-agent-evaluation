@@ -1,0 +1,7 @@
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+unsloth==2026.12.5
+unsloth_zoo==2026.12.4
+transformers==5.17.0
+peft==0.22.0
+datasets==4.8.5

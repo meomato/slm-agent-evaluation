@@ -1,0 +1,11 @@
+{
+  "dataset": "calendar-evidence-v1",
+  "archive": "calendar-evidence-v1.zip",
+  "sha256": "932c7d7cbe8d84a5d317c6778fe925ec0627f259cfe6bf76fdb85a7a783d3501",
+  "size_mib": 55.7,
+  "recorded_attempts": 792,
+  "tests": 720,
+  "dev": 72,
+  "sanitized_derivative": true,
+  "new_correctness_analysis": false
+}

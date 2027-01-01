@@ -1,0 +1,15 @@
+{
+  "reviewers": 3,
+  "analysis_responsibility": "Final judgments combined automated checks, AI-assisted review and human decisions on ambiguous cases.",
+  "reviewer_ai_assistance": "AI helped check for overlooked evidence, missed errors and inconsistencies. Saved evaluation material includes AI-assisted annotations and adjudication.",
+  "criteria": "Task requirements, delivered answers, tool calls and SQLite state.",
+  "documented_human_input": "Human review clarified the scoring criteria and resolved the remaining ambiguous cases.",
+  "manual_verification_coverage": "The two submitted review files do not document manual checks for individual cases. The extent of independent verification is unknown.",
+  "adjudication": "Disagreements were checked against task contracts and saved trajectories with AI assistance. Final human decisions were made after configuration results were known.",
+  "technical_ai_assistance": [
+    "implementation",
+    "debugging",
+    "GPU configuration",
+    "repository preparation"
+  ]
+}

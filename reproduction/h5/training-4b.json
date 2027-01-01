@@ -1,0 +1,41 @@
+{
+  "size": "4B",
+  "condition": "closed-direct",
+  "global_step": 100,
+  "expected_steps": 100,
+  "resume_checkpoint": null,
+  "completed": true,
+  "metrics": {
+    "train_runtime": 164.1256,
+    "train_samples_per_second": 4.874,
+    "train_steps_per_second": 0.609,
+    "total_flos": 3.745812352086835e+16,
+    "train_loss": 0.0197418086999096,
+    "epoch": 2.0
+  },
+  "tokenization": {
+    "train": {
+      "examples": 400,
+      "input_tokens": 792070,
+      "supervised_assistant_tokens": 85732,
+      "max_length": 3706,
+      "user_system_tool_result_loss": "masked out",
+      "truncation": "none"
+    },
+    "dev": {
+      "examples": 40,
+      "input_tokens": 79205,
+      "supervised_assistant_tokens": 8575,
+      "max_length": 3696,
+      "user_system_tool_result_loss": "masked out",
+      "truncation": "none"
+    }
+  },
+  "elapsed_seconds_in_this_process": 198.30848435207736,
+  "torch_max_allocated_gib": 25.115711212158203,
+  "torch_max_reserved_gib": 25.3359375,
+  "memory_scope": "This PyTorch process, not all GPU processes or model-only memory.",
+  "gpu": "NVIDIA H200 NVL",
+  "finished_at": "2026-12-10T14:33:04.328827+00:00",
+  "heldout_evaluation_performed": false
+}

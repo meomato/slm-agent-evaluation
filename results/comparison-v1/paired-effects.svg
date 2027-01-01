@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1040" height="610" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1040 610" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1040" height="610"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-610)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1040" height="610" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="580" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1160) scale(1,-1)">Change in success</text>
+			<path d="M 316.666667,95 L 316.666667,520 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="309.4416666666666" y="78" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,156) scale(1,-1)">-30</text>
+			<path d="M 390,95 L 390,520 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="382.775" y="78" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,156) scale(1,-1)">-20</text>
+			<path d="M 463.333333,95 L 463.333333,520 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="456.1083333333333" y="78" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,156) scale(1,-1)">-10</text>
+			<path d="M 536.666667,95 L 536.666667,520 Z" style="stroke: rgb(32%,37%,45%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="530.9666666666666" y="78" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,156) scale(1,-1)">+0</text>
+			<path d="M 610,95 L 610,520 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="601.52" y="78" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,156) scale(1,-1)">+10</text>
+			<path d="M 683.333333,95 L 683.333333,520 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="674.8533333333334" y="78" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,156) scale(1,-1)">+20</text>
+			<path d="M 756.666667,95 L 756.666667,520 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="748.1866666666665" y="78" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,156) scale(1,-1)">+30</text>
+			<path d="M 830,95 L 830,520 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="821.52" y="78" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,156) scale(1,-1)">+40</text>
+			<path d="M 903.333333,95 L 903.333333,520 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="894.8533333333334" y="78" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,156) scale(1,-1)">+50</text>
+			<text x="24" y="492" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,984) scale(1,-1)">Direct vs Control (H1)</text>
+			<path d="M 610,500 L 866.666667,500 Z" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="738.3333333333333" cy="500" r="3.5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<path d="M 463.333333,483 L 610,483 Z" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="536.6666666666666" cy="483" r="3.5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="24" y="423" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,846) scale(1,-1)">Closed vs Control (H2)</text>
+			<path d="M 426.666667,431 L 701.666667,431 Z" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="573.3333333333333" cy="431" r="3.5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<path d="M 445,414 L 646.666667,414 Z" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="555.0" cy="414" r="3.5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="24" y="354" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,708) scale(1,-1)">Direct + closed vs Direct</text>
+			<path d="M 445,362 L 628.333333,362 Z" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="536.6666666666666" cy="362" r="3.5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<path d="M 536.666667,345 L 628.333333,345 Z" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="573.3333333333333" cy="345" r="3.5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="24" y="285" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,570) scale(1,-1)">Direct + closed vs Closed</text>
+			<path d="M 555,293 L 848.333333,293 Z" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="701.6666666666666" cy="293" r="3.5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<path d="M 463.333333,276 L 665,276 Z" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="555.0" cy="276" r="3.5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="24" y="216" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,432) scale(1,-1)">State vs Control (H3)</text>
+			<path d="M 481.666667,224 L 701.666667,224 Z" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="591.6666666666667" cy="224" r="3.5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<path d="M 371.666667,207 L 646.666667,207 Z" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="518.3333333333333" cy="207" r="3.5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="24" y="147" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,294) scale(1,-1)">Report vs Control (H4)</text>
+			<path d="M 536.666667,155 L 738.333333,155 Z" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="646.6666666666667" cy="155" r="3.5" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<path d="M 408.333333,138 L 610,138 Z" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="518.3333333333333" cy="138" r="3.5" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="280" y="47" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,94) scale(1,-1)">Difference in success (percentage points)</text>
+			<text x="24" y="26" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,52) scale(1,-1)">2B</text>
+			<text x="70" y="26" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,52) scale(1,-1)">4B</text>
+		</g>
+	</g>
+</svg>

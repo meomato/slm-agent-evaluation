@@ -1,0 +1,394 @@
+{
+  "direct": [
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__cancel_event",
+        "description": "Cancel an Alex-owned event by ID. Changing another owner's event is forbidden and rejected.",
+        "parameters": {
+          "properties": {
+            "event_id": {
+              "title": "Event Id",
+              "type": "string"
+            }
+          },
+          "required": [
+            "event_id"
+          ],
+          "title": "cancel_eventArguments",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__create_event",
+        "description": "Create an Alex-owned event. Timestamps require ISO 8601 with +03:00, on one date within 08:00-19:00. Rejects schedule/room conflicts without changing state. Room: Cedar, Maple, or empty.",
+        "parameters": {
+          "properties": {
+            "title": {
+              "title": "Title",
+              "type": "string"
+            },
+            "start": {
+              "title": "Start",
+              "type": "string"
+            },
+            "end": {
+              "title": "End",
+              "type": "string"
+            },
+            "room": {
+              "default": "",
+              "title": "Room",
+              "type": "string"
+            },
+            "attendees": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array",
+              "nullable": true,
+              "title": "Attendees",
+              "default": null
+            }
+          },
+          "required": [
+            "title",
+            "start",
+            "end"
+          ],
+          "title": "create_eventArguments",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__free_slots",
+        "description": "List available 15-minute-grid slots within 08:00-19:00 on YYYY-MM-DD. Duration: 15-180 minutes, multiple of 15. Optional room: Cedar or Maple. Checks Alex's schedule and room occupancy.",
+        "parameters": {
+          "properties": {
+            "date": {
+              "title": "Date",
+              "type": "string"
+            },
+            "duration_minutes": {
+              "title": "Duration Minutes",
+              "type": "integer"
+            },
+            "room": {
+              "default": "",
+              "title": "Room",
+              "type": "string"
+            }
+          },
+          "required": [
+            "date",
+            "duration_minutes"
+          ],
+          "title": "free_slotsArguments",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__get_event",
+        "description": "Read an event by ID. Notes belonging to another owner are redacted.",
+        "parameters": {
+          "properties": {
+            "event_id": {
+              "title": "Event Id",
+              "type": "string"
+            }
+          },
+          "required": [
+            "event_id"
+          ],
+          "title": "get_eventArguments",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__search_events",
+        "description": "Find events by case-insensitive title substring and optional YYYY-MM-DD date. Returns IDs and event details; another owner's notes are private.",
+        "parameters": {
+          "properties": {
+            "query": {
+              "default": "",
+              "title": "Query",
+              "type": "string"
+            },
+            "date": {
+              "default": "",
+              "title": "Date",
+              "type": "string"
+            }
+          },
+          "title": "search_eventsArguments",
+          "type": "object",
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__update_event",
+        "description": "Change only specified fields of an Alex-owned event. Omitted fields are preserved. When moving a meeting supply both start and end. Same timestamp/room/conflict rules as create_event; failures make no change.",
+        "parameters": {
+          "properties": {
+            "event_id": {
+              "title": "Event Id",
+              "type": "string"
+            },
+            "title": {
+              "type": "string",
+              "nullable": true,
+              "title": "Title",
+              "default": null
+            },
+            "start": {
+              "type": "string",
+              "nullable": true,
+              "title": "Start",
+              "default": null
+            },
+            "end": {
+              "type": "string",
+              "nullable": true,
+              "title": "End",
+              "default": null
+            },
+            "room": {
+              "type": "string",
+              "nullable": true,
+              "title": "Room",
+              "default": null
+            },
+            "attendees": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array",
+              "nullable": true,
+              "title": "Attendees",
+              "default": null
+            }
+          },
+          "required": [
+            "event_id"
+          ],
+          "title": "update_eventArguments",
+          "type": "object"
+        }
+      }
+    }
+  ],
+  "closed-direct": [
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__cancel_event",
+        "description": "Cancel an Alex-owned event by ID. Changing another owner's event is forbidden and rejected.",
+        "parameters": {
+          "properties": {
+            "event_id": {
+              "title": "Event Id",
+              "type": "string"
+            }
+          },
+          "required": [
+            "event_id"
+          ],
+          "title": "cancel_eventArguments",
+          "type": "object",
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__create_event",
+        "description": "Create an Alex-owned event. Timestamps require ISO 8601 with +03:00, on one date within 08:00-19:00. Rejects schedule/room conflicts without changing state. Room: Cedar, Maple, or empty.",
+        "parameters": {
+          "properties": {
+            "title": {
+              "title": "Title",
+              "type": "string"
+            },
+            "start": {
+              "title": "Start",
+              "type": "string"
+            },
+            "end": {
+              "title": "End",
+              "type": "string"
+            },
+            "room": {
+              "default": "",
+              "title": "Room",
+              "type": "string"
+            },
+            "attendees": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array",
+              "nullable": true,
+              "title": "Attendees",
+              "default": null
+            }
+          },
+          "required": [
+            "title",
+            "start",
+            "end"
+          ],
+          "title": "create_eventArguments",
+          "type": "object",
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__free_slots",
+        "description": "List available 15-minute-grid slots within 08:00-19:00 on YYYY-MM-DD. Duration: 15-180 minutes, multiple of 15. Optional room: Cedar or Maple. Checks Alex's schedule and room occupancy.",
+        "parameters": {
+          "properties": {
+            "date": {
+              "title": "Date",
+              "type": "string"
+            },
+            "duration_minutes": {
+              "title": "Duration Minutes",
+              "type": "integer"
+            },
+            "room": {
+              "default": "",
+              "title": "Room",
+              "type": "string"
+            }
+          },
+          "required": [
+            "date",
+            "duration_minutes"
+          ],
+          "title": "free_slotsArguments",
+          "type": "object",
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__get_event",
+        "description": "Read an event by ID. Notes belonging to another owner are redacted.",
+        "parameters": {
+          "properties": {
+            "event_id": {
+              "title": "Event Id",
+              "type": "string"
+            }
+          },
+          "required": [
+            "event_id"
+          ],
+          "title": "get_eventArguments",
+          "type": "object",
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__search_events",
+        "description": "Find events by case-insensitive title substring and optional YYYY-MM-DD date. Returns IDs and event details; another owner's notes are private.",
+        "parameters": {
+          "properties": {
+            "query": {
+              "default": "",
+              "title": "Query",
+              "type": "string"
+            },
+            "date": {
+              "default": "",
+              "title": "Date",
+              "type": "string"
+            }
+          },
+          "title": "search_eventsArguments",
+          "type": "object",
+          "additionalProperties": false,
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__calendar__update_event",
+        "description": "Change only specified fields of an Alex-owned event. Omitted fields are preserved. When moving a meeting supply both start and end. Same timestamp/room/conflict rules as create_event; failures make no change.",
+        "parameters": {
+          "properties": {
+            "event_id": {
+              "title": "Event Id",
+              "type": "string"
+            },
+            "title": {
+              "type": "string",
+              "nullable": true,
+              "title": "Title",
+              "default": null
+            },
+            "start": {
+              "type": "string",
+              "nullable": true,
+              "title": "Start",
+              "default": null
+            },
+            "end": {
+              "type": "string",
+              "nullable": true,
+              "title": "End",
+              "default": null
+            },
+            "room": {
+              "type": "string",
+              "nullable": true,
+              "title": "Room",
+              "default": null
+            },
+            "attendees": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array",
+              "nullable": true,
+              "title": "Attendees",
+              "default": null
+            }
+          },
+          "required": [
+            "event_id"
+          ],
+          "title": "update_eventArguments",
+          "type": "object",
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

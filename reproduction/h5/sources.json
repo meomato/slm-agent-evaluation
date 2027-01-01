@@ -1,0 +1,33 @@
+{
+  "2B": {
+    "repo_id": "unsloth/Qwen3.5-2B",
+    "revision": "fffbc0d8711cf87df6d1f97938c5e50ef94aadc7",
+    "resolved_at": "2026-12-10T13:30:10.437678+00:00",
+    "format": "Transformers safetensors",
+    "note": "New H5 training source, not a byte-identity claim with prior pinned GGUFs.",
+    "download_complete": true,
+    "weight_files": {
+      "model.safetensors-00001-of-00001.safetensors": {
+        "bytes": 4548221488
+      }
+    },
+    "config_sha256": "579cf9046b2c5598fcb1c33af126e2bf3ee6dce2727e01283c78d66bf4ae0fbe"
+  },
+  "4B": {
+    "repo_id": "unsloth/Qwen3.5-4B",
+    "revision": "3764fa359b9082ea5a1e4a5e3ac3aaf6e9671636",
+    "resolved_at": "2026-12-10T13:32:52.534939+00:00",
+    "format": "Transformers safetensors",
+    "note": "New H5 training source, not a byte-identity claim with prior pinned GGUFs.",
+    "download_complete": true,
+    "weight_files": {
+      "model.safetensors-00001-of-00002.safetensors": {
+        "bytes": 5329398688
+      },
+      "model.safetensors-00002-of-00002.safetensors": {
+        "bytes": 3990429408
+      }
+    },
+    "config_sha256": "14687c353af8012cc1b563b3aeeefaa0b78d8780d8ea5270c73fe9fcdb7387f2"
+  }
+}

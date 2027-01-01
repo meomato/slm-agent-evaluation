@@ -1,0 +1,10 @@
+base_url = "http://localhost:1235/v1"
+hermes_home = ".cache/hermes-home"
+hermes_source = ".cache/hermes-agent"
+hermes_executable = ""
+models_dir = "models/lmstudio"
+
+# Add an acknowledgement only after applying and checking config/study.toml in Bionic.
+[server_generation_profiles]
+# "qwen3.5-2b" = "slm-qwen35-context16k-v2"
+# "qwen3.5-4b" = "slm-qwen35-context16k-v2"

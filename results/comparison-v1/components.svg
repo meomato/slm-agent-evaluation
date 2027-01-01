@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1060" height="610" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1060 610" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1060" height="610"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-610)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1060" height="610" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="580" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1160) scale(1,-1)">Success, rules and errors</text>
+			<text x="296.995" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Full success</text>
+			<text x="414.88" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Correct state</text>
+			<text x="528.605" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Correct answer</text>
+			<text x="644.265" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Required checks</text>
+			<text x="767.99" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Rules followed</text>
+			<text x="891.435" y="532" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Had an error</text>
+			<text x="24" y="492" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,984) scale(1,-1)">2B / Control</text>
+			<text x="317.828" y="492" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,984) scale(1,-1)">16</text>
+			<text x="436.828" y="492" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,984) scale(1,-1)">25</text>
+			<text x="555.828" y="492" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,984) scale(1,-1)">16</text>
+			<text x="674.828" y="492" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,984) scale(1,-1)">35</text>
+			<text x="793.828" y="492" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,984) scale(1,-1)">35</text>
+			<text x="899.316" y="492" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,984) scale(1,-1)">30 + 1?</text>
+			<path d="M 265,480 L 1005,480 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="456" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,912) scale(1,-1)">2B / Direct</text>
+			<text x="317.828" y="456" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,912) scale(1,-1)">27</text>
+			<text x="436.828" y="456" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,912) scale(1,-1)">35</text>
+			<text x="555.828" y="456" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,912) scale(1,-1)">28</text>
+			<text x="674.828" y="456" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,912) scale(1,-1)">35</text>
+			<text x="793.828" y="456" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,912) scale(1,-1)">37</text>
+			<text x="899.316" y="456" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,912) scale(1,-1)">15 + 3?</text>
+			<path d="M 265,444 L 1005,444 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="420" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,840) scale(1,-1)">2B / Closed</text>
+			<text x="317.828" y="420" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,840) scale(1,-1)">18</text>
+			<text x="436.828" y="420" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,840) scale(1,-1)">29</text>
+			<text x="555.828" y="420" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,840) scale(1,-1)">26</text>
+			<text x="674.828" y="420" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,840) scale(1,-1)">35</text>
+			<text x="793.828" y="420" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,840) scale(1,-1)">36</text>
+			<text x="899.316" y="420" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,840) scale(1,-1)">29 + 2?</text>
+			<path d="M 265,408 L 1005,408 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="384" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,768) scale(1,-1)">2B / Direct + closed</text>
+			<text x="317.828" y="384" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,768) scale(1,-1)">27</text>
+			<text x="436.828" y="384" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,768) scale(1,-1)">31</text>
+			<text x="555.828" y="384" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,768) scale(1,-1)">28</text>
+			<text x="674.828" y="384" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,768) scale(1,-1)">33</text>
+			<text x="793.828" y="384" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,768) scale(1,-1)">34</text>
+			<text x="912.828" y="384" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,768) scale(1,-1)">15</text>
+			<path d="M 265,372 L 1005,372 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="348" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,696) scale(1,-1)">2B / State</text>
+			<text x="317.828" y="348" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,696) scale(1,-1)">19</text>
+			<text x="436.828" y="348" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,696) scale(1,-1)">28</text>
+			<text x="555.828" y="348" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,696) scale(1,-1)">21</text>
+			<text x="674.828" y="348" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,696) scale(1,-1)">33</text>
+			<text x="793.828" y="348" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,696) scale(1,-1)">34</text>
+			<text x="899.316" y="348" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,696) scale(1,-1)">28 + 1?</text>
+			<path d="M 265,336 L 1005,336 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="312" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,624) scale(1,-1)">2B / Report</text>
+			<text x="317.828" y="312" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,624) scale(1,-1)">22</text>
+			<text x="436.828" y="312" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,624) scale(1,-1)">31</text>
+			<text x="555.828" y="312" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,624) scale(1,-1)">24</text>
+			<text x="674.828" y="312" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,624) scale(1,-1)">36</text>
+			<text x="793.828" y="312" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,624) scale(1,-1)">36</text>
+			<text x="912.828" y="312" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,624) scale(1,-1)">25</text>
+			<path d="M 265,300 L 1005,300 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="276" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,552) scale(1,-1)">4B / Control</text>
+			<text x="317.828" y="276" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,552) scale(1,-1)">31</text>
+			<text x="436.828" y="276" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,552) scale(1,-1)">34</text>
+			<text x="555.828" y="276" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,552) scale(1,-1)">32</text>
+			<text x="674.828" y="276" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,552) scale(1,-1)">36</text>
+			<text x="793.828" y="276" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,552) scale(1,-1)">36</text>
+			<text x="912.828" y="276" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,552) scale(1,-1)">22</text>
+			<path d="M 265,264 L 1005,264 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="240" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,480) scale(1,-1)">4B / Direct</text>
+			<text x="317.828" y="240" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,480) scale(1,-1)">31</text>
+			<text x="436.828" y="240" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,480) scale(1,-1)">35</text>
+			<text x="555.828" y="240" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,480) scale(1,-1)">33</text>
+			<text x="674.828" y="240" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,480) scale(1,-1)">36</text>
+			<text x="793.828" y="240" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,480) scale(1,-1)">37</text>
+			<text x="912.828" y="240" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,480) scale(1,-1)">12</text>
+			<path d="M 265,228 L 1005,228 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="204" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,408) scale(1,-1)">4B / Closed</text>
+			<text x="317.828" y="204" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,408) scale(1,-1)">32</text>
+			<text x="436.828" y="204" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,408) scale(1,-1)">36</text>
+			<text x="555.828" y="204" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,408) scale(1,-1)">35</text>
+			<text x="674.828" y="204" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,408) scale(1,-1)">37</text>
+			<text x="793.828" y="204" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,408) scale(1,-1)">36</text>
+			<text x="912.828" y="204" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,408) scale(1,-1)">24</text>
+			<path d="M 265,192 L 1005,192 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="168" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,336) scale(1,-1)">4B / Direct + closed</text>
+			<text x="317.828" y="168" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,336) scale(1,-1)">33</text>
+			<text x="436.828" y="168" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,336) scale(1,-1)">36</text>
+			<text x="542.316" y="168" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,336) scale(1,-1)">35 + 1?</text>
+			<text x="674.828" y="168" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,336) scale(1,-1)">35</text>
+			<text x="793.828" y="168" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,336) scale(1,-1)">36</text>
+			<text x="916.164" y="168" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,336) scale(1,-1)">7</text>
+			<path d="M 265,156 L 1005,156 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="132" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,264) scale(1,-1)">4B / State</text>
+			<text x="317.828" y="132" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,264) scale(1,-1)">30</text>
+			<text x="436.828" y="132" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,264) scale(1,-1)">36</text>
+			<text x="542.316" y="132" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,264) scale(1,-1)">33 + 1?</text>
+			<text x="674.828" y="132" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,264) scale(1,-1)">34</text>
+			<text x="793.828" y="132" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,264) scale(1,-1)">37</text>
+			<text x="912.828" y="132" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,264) scale(1,-1)">21</text>
+			<path d="M 265,120 L 1005,120 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="24" y="96" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,192) scale(1,-1)">4B / Report</text>
+			<text x="317.828" y="96" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,192) scale(1,-1)">30</text>
+			<text x="436.828" y="96" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,192) scale(1,-1)">33</text>
+			<text x="555.828" y="96" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,192) scale(1,-1)">33</text>
+			<text x="674.828" y="96" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,192) scale(1,-1)">34</text>
+			<text x="793.828" y="96" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,192) scale(1,-1)">36</text>
+			<text x="912.828" y="96" style="font-family: Arial, sans-serif; font-size: 12px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,192) scale(1,-1)">20</text>
+			<path d="M 265,84 L 1005,84 Z" style="stroke: rgb(89%,90%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+		</g>
+	</g>
+</svg>

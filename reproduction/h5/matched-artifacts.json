@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "converter_revision": "7de1119facdc7d8184594929e9182774beaf16c4",
+  "provenance": "Historical matched H5 files; machine-local paths omitted. These are identities, not bundled model downloads.",
+  "source_record_sha256": "c32489564da543f111b15c0642ac52112b6d57ae3edd5a3a09b5485cf2d4fdb3",
+  "models": {
+    "2b": {
+      "files": {
+        "before-Q4_K_M.gguf": {
+          "sha256": "ab70e6cd4581ff06ea61816a2229866d20824322d93350caf4bbf8823e958872",
+          "bytes": 1285207936,
+          "source_sha256": "f47781a184bf9d914177cd26cfedd61b28aecf6f9721fa38c25b4d58933d8c96",
+          "tensor_payload_sha256": "9413cb81cbf097f959fba59404b414f18ffeacad2ca9a710fa1a4793fd21dcd4",
+          "tensor_payload_copied_byte_for_byte": true
+        },
+        "after-Q4_K_M.gguf": {
+          "sha256": "156d95977bb85b757d7bbc5a6f7ff10431d5234425c560c60fce286ba33c448e",
+          "bytes": 1285207936,
+          "source_sha256": "23c86347081eb43d132e96a666715b2b442e73e18ba194939197e7587ff067e6",
+          "tensor_payload_sha256": "1d5c673c3c9948a01683b71f1f9b4f94643d443b1571169bcddce5a177b8fb42",
+          "tensor_payload_copied_byte_for_byte": true
+        }
+      }
+    },
+    "4b": {
+      "files": {
+        "before-Q4_K_M.gguf": {
+          "sha256": "f2740adf04f0dafc9b40a39de31d0ce90b41b564377f0b14d16b9bbd2fe2eb18",
+          "bytes": 2741241952,
+          "source_sha256": "771920e611f03a3eece5e10ff180b2af6cc602609d09b691865d9324c83683d8",
+          "tensor_payload_sha256": "3bb3f9136404ef6fb2358432eee2ecc87073554048e1f03bd04bf476079cff01",
+          "tensor_payload_copied_byte_for_byte": true
+        },
+        "after-Q4_K_M.gguf": {
+          "sha256": "e081a0ded5b277e73d5d406c5d253e7ac63833ecca554e1ba9954c9a795a1a37",
+          "bytes": 2741241952,
+          "source_sha256": "7e8974b7a72a4326697ec9716db4e0a71959db4f527d7240d35e4fc4a2dda209",
+          "tensor_payload_sha256": "a422a2ec691a27d029fb50dbb7fdb079089b5a1fc9e31fad98eb3adcad0e72e9",
+          "tensor_payload_copied_byte_for_byte": true
+        }
+      }
+    }
+  }
+}

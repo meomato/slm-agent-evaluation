@@ -1,0 +1,41 @@
+{
+  "offline_tests": {
+    "run": 218,
+    "passed": 218,
+    "skipped": 0
+  },
+  "statistical_reproduction": {
+    "numeric_fields_checked": 17378,
+    "absolute_tolerance": 1e-10,
+    "differences_above_tolerance": 0
+  },
+  "time_accounting": {
+    "test_attempts": 880,
+    "components_reconcile": true
+  },
+  "new_model_calls": 0,
+  "new_training_runs": 0,
+  "figure_renders": 0,
+  "h5_evidence": {
+    "attempts": 18,
+    "pairs": 9,
+    "files_checked": 497,
+    "source_files_verified": 441,
+    "original_sources_unchanged": true
+  },
+  "ci": {
+    "workflow": ".github/workflows/offline-checks.yml",
+    "platforms": [
+      "ubuntu-latest",
+      "windows-latest",
+      "macos-latest"
+    ],
+    "github_execution": "Remote workflow results are available under GitHub Actions after publication."
+  },
+  "isolated_public_copy": {
+    "tests_run": 218,
+    "passed": 217,
+    "skipped_optional_native_checkout": 1,
+    "result_recomputation_passed": true
+  }
+}

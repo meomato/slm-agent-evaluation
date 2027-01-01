@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1000" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1000" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1000" height="500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="25" y="470" style="font-family: Arial, sans-serif; font-size: 19px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,940) scale(1,-1)">Task success before and after LoRA</text>
+			<path d="M 80,115 L 950,115 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="50.55" y="111.0" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,222) scale(1,-1)">0%</text>
+			<path d="M 80,186.25 L 950,186.25 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="44.99" y="182.25" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,364) scale(1,-1)">25%</text>
+			<path d="M 80,257.5 L 950,257.5 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="44.99" y="253.5" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,507) scale(1,-1)">50%</text>
+			<path d="M 80,328.75 L 950,328.75 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="44.99" y="324.75" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,649) scale(1,-1)">75%</text>
+			<path d="M 80,400 L 950,400 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="39.43" y="396.0" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(32%,37%,45%); stroke:none;" transform="translate(0,792) scale(1,-1)">100%</text>
+			<rect x="145" y="115" width="110" height="192.375" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="183.737" y="319.375" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,638) scale(1,-1)">27/40</text>
+			<text x="183.797" y="94" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,188) scale(1,-1)">Before</text>
+			<rect x="290" y="115" width="110" height="206.625" style="stroke: rgb(54%,60%,35%); stroke-linecap: butt; stroke-width: 2; fill: rgb(54%,60%,35%); fill-rule: evenodd;"/>
+			<text x="328.737" y="333.625" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,667) scale(1,-1)">29/40</text>
+			<text x="333.384" y="94" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,188) scale(1,-1)">After</text>
+			<text x="245.737" y="57" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(54%,60%,35%); stroke:none;" transform="translate(0,114) scale(1,-1)">2B / direct</text>
+			<rect x="585" y="115" width="110" height="235.125" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="623.737" y="362.125" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,724) scale(1,-1)">33/40</text>
+			<text x="623.797" y="94" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,188) scale(1,-1)">Before</text>
+			<rect x="730" y="115" width="110" height="249.375" style="stroke: rgb(10%,15%,11%); stroke-linecap: butt; stroke-width: 2; fill: rgb(10%,15%,11%); fill-rule: evenodd;"/>
+			<text x="768.737" y="376.375" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,752) scale(1,-1)">35/40</text>
+			<text x="773.384" y="94" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,188) scale(1,-1)">After</text>
+			<text x="664.7875" y="57" style="font-family: Arial, sans-serif; font-size: 13px;fill: rgb(10%,15%,11%); stroke:none;" transform="translate(0,114) scale(1,-1)">4B / closed-direct</text>
+		</g>
+	</g>
+</svg>

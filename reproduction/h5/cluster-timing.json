@@ -1,0 +1,17 @@
+{
+  "scope": "Operator-reported Slurm job durations; queue time excluded.",
+  "seconds": {
+    "training": {
+      "2B": 205,
+      "4B": 204
+    },
+    "export": {
+      "2B": 487,
+      "4B": 455
+    }
+  },
+  "source_sha256": {
+    "training": "f9bf1c7baf5bd0aa3ea07a3b29770964c8a99e6b1e2436196310ca71eb3ac3f2",
+    "export": "1817ee78ab011cd444b9723ff5ee9ac306e91687585389c0c6e2d39f665766d9"
+  }
+}

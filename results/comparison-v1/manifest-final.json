@@ -1,0 +1,11 @@
+{
+  "version": "final",
+  "status": "complete",
+  "confirmation_id": "calendar-confirm-four-hypotheses-v2",
+  "artifacts_sha256": {
+    "results/comparison-v1/attempts-final.json": "0e0892eb8a8ae4b408f4fc4a3297b60ed674198c541d6101f4e8718b269f7546",
+    "results/comparison-v1/tables-final.json": "b9b0e8d23b2db9cf95a66492b99f9f01550005791b289e588db0894011069e2b",
+    "results/comparison-v1/diagnostics-final.json": "47d2e41c8b615cde23dadfa9a969bfee5559d528f2532d8e8888ae7e90ebf5dd",
+    "results/comparison-v1/examples-final.json": "2f538d6563f065d7be1e2dbbcebfb0913921f192c85442719fa16a669e0aeb03"
+  }
+}

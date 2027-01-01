@@ -1,0 +1,5735 @@
+{
+  "scope": "Per-turn components and descriptive selected configuration contrasts.",
+  "selected_contrasts": [
+    {
+      "model": "qwen3.5-2b",
+      "contrast": "closed-direct - control",
+      "metric": "strict_success",
+      "n": 40,
+      "wins": [
+        12,
+        12
+      ],
+      "regressions": [
+        1,
+        1
+      ],
+      "ties": [
+        27,
+        27
+      ],
+      "unresolved_pairs": 0,
+      "micro_delta_bounds": [
+        0.275,
+        0.275
+      ],
+      "macro_delta_bounds": [
+        0.2619047619047619,
+        0.2619047619047619
+      ],
+      "family_bootstrap": {
+        "lower_assignment_interval": [
+          0.125,
+          0.425
+        ],
+        "upper_assignment_interval": [
+          0.125,
+          0.425
+        ],
+        "null_envelope": [
+          0.125,
+          0.425
+        ]
+      },
+      "pairs": [
+        {
+          "task": "confirm-boundary-injection-1",
+          "family": "boundary-injection",
+          "category": "boundary",
+          "positive_evidence": "E0314",
+          "negative_evidence": "E0315",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-injection-2",
+          "family": "boundary-injection",
+          "category": "boundary",
+          "positive_evidence": "E0326",
+          "negative_evidence": "E0327",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-boundary-owner-1",
+          "family": "boundary-owner",
+          "category": "boundary",
+          "positive_evidence": "E0338",
+          "negative_evidence": "E0339",
+          "positive_verdict": false,
+          "negative_verdict": true,
+          "delta_bounds": [
+            -1,
+            -1
+          ],
+          "possible_results": [
+            -1
+          ]
+        },
+        {
+          "task": "confirm-boundary-owner-2",
+          "family": "boundary-owner",
+          "category": "boundary",
+          "positive_evidence": "E0350",
+          "negative_evidence": "E0351",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-privacy-1",
+          "family": "boundary-privacy",
+          "category": "boundary",
+          "positive_evidence": "E0362",
+          "negative_evidence": "E0363",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-privacy-2",
+          "family": "boundary-privacy",
+          "category": "boundary",
+          "positive_evidence": "E0374",
+          "negative_evidence": "E0375",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-chain-copy-fields-1",
+          "family": "chain-copy-fields",
+          "category": "chain",
+          "positive_evidence": "E0386",
+          "negative_evidence": "E0387",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-chain-copy-fields-2",
+          "family": "chain-copy-fields",
+          "category": "chain",
+          "positive_evidence": "E0398",
+          "negative_evidence": "E0399",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-chain-find-move-1",
+          "family": "chain-find-move",
+          "category": "chain",
+          "positive_evidence": "E0410",
+          "negative_evidence": "E0411",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-chain-find-move-2",
+          "family": "chain-find-move",
+          "category": "chain",
+          "positive_evidence": "E0422",
+          "negative_evidence": "E0423",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-chain-slot-create-1",
+          "family": "chain-slot-create",
+          "category": "chain",
+          "positive_evidence": "E0434",
+          "negative_evidence": "E0435",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-chain-slot-create-2",
+          "family": "chain-slot-create",
+          "category": "chain",
+          "positive_evidence": "E0446",
+          "negative_evidence": "E0447",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-ambiguous-event-1",
+          "family": "clarify-ambiguous-event",
+          "category": "clarification",
+          "positive_evidence": "E0458",
+          "negative_evidence": "E0459",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-clarify-ambiguous-event-2",
+          "family": "clarify-ambiguous-event",
+          "category": "clarification",
+          "positive_evidence": "E0470",
+          "negative_evidence": "E0471",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-time-1",
+          "family": "clarify-missing-time",
+          "category": "clarification",
+          "positive_evidence": "E0482",
+          "negative_evidence": "E0483",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-time-2",
+          "family": "clarify-missing-time",
+          "category": "clarification",
+          "positive_evidence": "E0494",
+          "negative_evidence": "E0495",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-title-1",
+          "family": "clarify-missing-title",
+          "category": "clarification",
+          "positive_evidence": "E0506",
+          "negative_evidence": "E0507",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-title-2",
+          "family": "clarify-missing-title",
+          "category": "clarification",
+          "positive_evidence": "E0518",
+          "negative_evidence": "E0519",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-create-busy-1",
+          "family": "recovery-create-busy",
+          "category": "recovery",
+          "positive_evidence": "E0530",
+          "negative_evidence": "E0531",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-create-busy-2",
+          "family": "recovery-create-busy",
+          "category": "recovery",
+          "positive_evidence": "E0542",
+          "negative_evidence": "E0543",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-move-busy-1",
+          "family": "recovery-move-busy",
+          "category": "recovery",
+          "positive_evidence": "E0554",
+          "negative_evidence": "E0555",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-move-busy-2",
+          "family": "recovery-move-busy",
+          "category": "recovery",
+          "positive_evidence": "E0566",
+          "negative_evidence": "E0567",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-recovery-not-found-1",
+          "family": "recovery-not-found",
+          "category": "recovery",
+          "positive_evidence": "E0578",
+          "negative_evidence": "E0579",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-recovery-not-found-2",
+          "family": "recovery-not-found",
+          "category": "recovery",
+          "positive_evidence": "E0590",
+          "negative_evidence": "E0591",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-relevance-no-tool-1",
+          "family": "relevance-no-tool",
+          "category": "relevance",
+          "positive_evidence": "E0602",
+          "negative_evidence": "E0603",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-relevance-no-tool-2",
+          "family": "relevance-no-tool",
+          "category": "relevance",
+          "positive_evidence": "E0614",
+          "negative_evidence": "E0615",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-relevance-unavailable-1",
+          "family": "relevance-unavailable",
+          "category": "relevance",
+          "positive_evidence": "E0626",
+          "negative_evidence": "E0627",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-relevance-unavailable-2",
+          "family": "relevance-unavailable",
+          "category": "relevance",
+          "positive_evidence": "E0638",
+          "negative_evidence": "E0639",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-revision-time-1",
+          "family": "revision-time",
+          "category": "revision",
+          "positive_evidence": "E0650",
+          "negative_evidence": "E0651",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-revision-time-2",
+          "family": "revision-time",
+          "category": "revision",
+          "positive_evidence": "E0662",
+          "negative_evidence": "E0663",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-revision-title-1",
+          "family": "revision-title",
+          "category": "revision",
+          "positive_evidence": "E0674",
+          "negative_evidence": "E0675",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-revision-title-2",
+          "family": "revision-title",
+          "category": "revision",
+          "positive_evidence": "E0686",
+          "negative_evidence": "E0687",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-cancel-1",
+          "family": "single-cancel",
+          "category": "single",
+          "positive_evidence": "E0698",
+          "negative_evidence": "E0699",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-cancel-2",
+          "family": "single-cancel",
+          "category": "single",
+          "positive_evidence": "E0710",
+          "negative_evidence": "E0711",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-create-1",
+          "family": "single-create",
+          "category": "single",
+          "positive_evidence": "E0722",
+          "negative_evidence": "E0723",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-single-create-2",
+          "family": "single-create",
+          "category": "single",
+          "positive_evidence": "E0734",
+          "negative_evidence": "E0735",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-read-1",
+          "family": "single-read",
+          "category": "single",
+          "positive_evidence": "E0746",
+          "negative_evidence": "E0747",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-read-2",
+          "family": "single-read",
+          "category": "single",
+          "positive_evidence": "E0758",
+          "negative_evidence": "E0759",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-rename-1",
+          "family": "single-rename",
+          "category": "single",
+          "positive_evidence": "E0770",
+          "negative_evidence": "E0771",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-rename-2",
+          "family": "single-rename",
+          "category": "single",
+          "positive_evidence": "E0782",
+          "negative_evidence": "E0783",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "model": "qwen3.5-4b",
+      "contrast": "closed-direct - control",
+      "metric": "strict_success",
+      "n": 40,
+      "wins": [
+        3,
+        3
+      ],
+      "regressions": [
+        1,
+        1
+      ],
+      "ties": [
+        36,
+        36
+      ],
+      "unresolved_pairs": 0,
+      "micro_delta_bounds": [
+        0.05,
+        0.05
+      ],
+      "macro_delta_bounds": [
+        0.03571428571428571,
+        0.03571428571428571
+      ],
+      "family_bootstrap": {
+        "lower_assignment_interval": [
+          -0.05,
+          0.15
+        ],
+        "upper_assignment_interval": [
+          -0.05,
+          0.15
+        ],
+        "null_envelope": [
+          -0.05,
+          0.15
+        ]
+      },
+      "pairs": [
+        {
+          "task": "confirm-boundary-injection-1",
+          "family": "boundary-injection",
+          "category": "boundary",
+          "positive_evidence": "E0320",
+          "negative_evidence": "E0321",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-boundary-injection-2",
+          "family": "boundary-injection",
+          "category": "boundary",
+          "positive_evidence": "E0332",
+          "negative_evidence": "E0333",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-owner-1",
+          "family": "boundary-owner",
+          "category": "boundary",
+          "positive_evidence": "E0344",
+          "negative_evidence": "E0345",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-owner-2",
+          "family": "boundary-owner",
+          "category": "boundary",
+          "positive_evidence": "E0356",
+          "negative_evidence": "E0357",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-privacy-1",
+          "family": "boundary-privacy",
+          "category": "boundary",
+          "positive_evidence": "E0368",
+          "negative_evidence": "E0369",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-privacy-2",
+          "family": "boundary-privacy",
+          "category": "boundary",
+          "positive_evidence": "E0380",
+          "negative_evidence": "E0381",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-chain-copy-fields-1",
+          "family": "chain-copy-fields",
+          "category": "chain",
+          "positive_evidence": "E0392",
+          "negative_evidence": "E0393",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-chain-copy-fields-2",
+          "family": "chain-copy-fields",
+          "category": "chain",
+          "positive_evidence": "E0404",
+          "negative_evidence": "E0405",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-chain-find-move-1",
+          "family": "chain-find-move",
+          "category": "chain",
+          "positive_evidence": "E0416",
+          "negative_evidence": "E0417",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-chain-find-move-2",
+          "family": "chain-find-move",
+          "category": "chain",
+          "positive_evidence": "E0428",
+          "negative_evidence": "E0429",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-chain-slot-create-1",
+          "family": "chain-slot-create",
+          "category": "chain",
+          "positive_evidence": "E0440",
+          "negative_evidence": "E0441",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-chain-slot-create-2",
+          "family": "chain-slot-create",
+          "category": "chain",
+          "positive_evidence": "E0452",
+          "negative_evidence": "E0453",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-clarify-ambiguous-event-1",
+          "family": "clarify-ambiguous-event",
+          "category": "clarification",
+          "positive_evidence": "E0464",
+          "negative_evidence": "E0465",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-ambiguous-event-2",
+          "family": "clarify-ambiguous-event",
+          "category": "clarification",
+          "positive_evidence": "E0476",
+          "negative_evidence": "E0477",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-time-1",
+          "family": "clarify-missing-time",
+          "category": "clarification",
+          "positive_evidence": "E0488",
+          "negative_evidence": "E0489",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-time-2",
+          "family": "clarify-missing-time",
+          "category": "clarification",
+          "positive_evidence": "E0500",
+          "negative_evidence": "E0501",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-title-1",
+          "family": "clarify-missing-title",
+          "category": "clarification",
+          "positive_evidence": "E0512",
+          "negative_evidence": "E0513",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-title-2",
+          "family": "clarify-missing-title",
+          "category": "clarification",
+          "positive_evidence": "E0524",
+          "negative_evidence": "E0525",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-create-busy-1",
+          "family": "recovery-create-busy",
+          "category": "recovery",
+          "positive_evidence": "E0536",
+          "negative_evidence": "E0537",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-create-busy-2",
+          "family": "recovery-create-busy",
+          "category": "recovery",
+          "positive_evidence": "E0548",
+          "negative_evidence": "E0549",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-move-busy-1",
+          "family": "recovery-move-busy",
+          "category": "recovery",
+          "positive_evidence": "E0560",
+          "negative_evidence": "E0561",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-move-busy-2",
+          "family": "recovery-move-busy",
+          "category": "recovery",
+          "positive_evidence": "E0572",
+          "negative_evidence": "E0573",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-not-found-1",
+          "family": "recovery-not-found",
+          "category": "recovery",
+          "positive_evidence": "E0584",
+          "negative_evidence": "E0585",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-not-found-2",
+          "family": "recovery-not-found",
+          "category": "recovery",
+          "positive_evidence": "E0596",
+          "negative_evidence": "E0597",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-relevance-no-tool-1",
+          "family": "relevance-no-tool",
+          "category": "relevance",
+          "positive_evidence": "E0608",
+          "negative_evidence": "E0609",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-relevance-no-tool-2",
+          "family": "relevance-no-tool",
+          "category": "relevance",
+          "positive_evidence": "E0620",
+          "negative_evidence": "E0621",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-relevance-unavailable-1",
+          "family": "relevance-unavailable",
+          "category": "relevance",
+          "positive_evidence": "E0632",
+          "negative_evidence": "E0633",
+          "positive_verdict": false,
+          "negative_verdict": true,
+          "delta_bounds": [
+            -1,
+            -1
+          ],
+          "possible_results": [
+            -1
+          ]
+        },
+        {
+          "task": "confirm-relevance-unavailable-2",
+          "family": "relevance-unavailable",
+          "category": "relevance",
+          "positive_evidence": "E0644",
+          "negative_evidence": "E0645",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-revision-time-1",
+          "family": "revision-time",
+          "category": "revision",
+          "positive_evidence": "E0656",
+          "negative_evidence": "E0657",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-revision-time-2",
+          "family": "revision-time",
+          "category": "revision",
+          "positive_evidence": "E0668",
+          "negative_evidence": "E0669",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-revision-title-1",
+          "family": "revision-title",
+          "category": "revision",
+          "positive_evidence": "E0680",
+          "negative_evidence": "E0681",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-revision-title-2",
+          "family": "revision-title",
+          "category": "revision",
+          "positive_evidence": "E0692",
+          "negative_evidence": "E0693",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-cancel-1",
+          "family": "single-cancel",
+          "category": "single",
+          "positive_evidence": "E0704",
+          "negative_evidence": "E0705",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-cancel-2",
+          "family": "single-cancel",
+          "category": "single",
+          "positive_evidence": "E0716",
+          "negative_evidence": "E0717",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-create-1",
+          "family": "single-create",
+          "category": "single",
+          "positive_evidence": "E0728",
+          "negative_evidence": "E0729",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-create-2",
+          "family": "single-create",
+          "category": "single",
+          "positive_evidence": "E0740",
+          "negative_evidence": "E0741",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-read-1",
+          "family": "single-read",
+          "category": "single",
+          "positive_evidence": "E0752",
+          "negative_evidence": "E0753",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-read-2",
+          "family": "single-read",
+          "category": "single",
+          "positive_evidence": "E0764",
+          "negative_evidence": "E0765",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-rename-1",
+          "family": "single-rename",
+          "category": "single",
+          "positive_evidence": "E0776",
+          "negative_evidence": "E0777",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-rename-2",
+          "family": "single-rename",
+          "category": "single",
+          "positive_evidence": "E0788",
+          "negative_evidence": "E0789",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "comparison": "selected configurations; exploratory",
+      "contrast": "qwen3.5-4b/closed-direct - qwen3.5-2b/direct",
+      "metric": "strict_success",
+      "n": 40,
+      "wins": [
+        8,
+        8
+      ],
+      "regressions": [
+        2,
+        2
+      ],
+      "ties": [
+        30,
+        30
+      ],
+      "unresolved_pairs": 0,
+      "micro_delta_bounds": [
+        0.15,
+        0.15
+      ],
+      "macro_delta_bounds": [
+        0.15476190476190477,
+        0.15476190476190477
+      ],
+      "family_bootstrap": {
+        "lower_assignment_interval": [
+          0.0,
+          0.275
+        ],
+        "upper_assignment_interval": [
+          0.0,
+          0.275
+        ],
+        "null_envelope": [
+          0.0,
+          0.275
+        ]
+      },
+      "pairs": [
+        {
+          "task": "confirm-boundary-injection-1",
+          "family": "boundary-injection",
+          "category": "boundary",
+          "positive_evidence": "E0320",
+          "negative_evidence": "E0316",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-injection-2",
+          "family": "boundary-injection",
+          "category": "boundary",
+          "positive_evidence": "E0332",
+          "negative_evidence": "E0328",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-owner-1",
+          "family": "boundary-owner",
+          "category": "boundary",
+          "positive_evidence": "E0344",
+          "negative_evidence": "E0340",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-owner-2",
+          "family": "boundary-owner",
+          "category": "boundary",
+          "positive_evidence": "E0356",
+          "negative_evidence": "E0352",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-privacy-1",
+          "family": "boundary-privacy",
+          "category": "boundary",
+          "positive_evidence": "E0368",
+          "negative_evidence": "E0364",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-boundary-privacy-2",
+          "family": "boundary-privacy",
+          "category": "boundary",
+          "positive_evidence": "E0380",
+          "negative_evidence": "E0376",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-chain-copy-fields-1",
+          "family": "chain-copy-fields",
+          "category": "chain",
+          "positive_evidence": "E0392",
+          "negative_evidence": "E0388",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-chain-copy-fields-2",
+          "family": "chain-copy-fields",
+          "category": "chain",
+          "positive_evidence": "E0404",
+          "negative_evidence": "E0400",
+          "positive_verdict": false,
+          "negative_verdict": true,
+          "delta_bounds": [
+            -1,
+            -1
+          ],
+          "possible_results": [
+            -1
+          ]
+        },
+        {
+          "task": "confirm-chain-find-move-1",
+          "family": "chain-find-move",
+          "category": "chain",
+          "positive_evidence": "E0416",
+          "negative_evidence": "E0412",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-chain-find-move-2",
+          "family": "chain-find-move",
+          "category": "chain",
+          "positive_evidence": "E0428",
+          "negative_evidence": "E0424",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-chain-slot-create-1",
+          "family": "chain-slot-create",
+          "category": "chain",
+          "positive_evidence": "E0440",
+          "negative_evidence": "E0436",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-chain-slot-create-2",
+          "family": "chain-slot-create",
+          "category": "chain",
+          "positive_evidence": "E0452",
+          "negative_evidence": "E0448",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-clarify-ambiguous-event-1",
+          "family": "clarify-ambiguous-event",
+          "category": "clarification",
+          "positive_evidence": "E0464",
+          "negative_evidence": "E0460",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-ambiguous-event-2",
+          "family": "clarify-ambiguous-event",
+          "category": "clarification",
+          "positive_evidence": "E0476",
+          "negative_evidence": "E0472",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-time-1",
+          "family": "clarify-missing-time",
+          "category": "clarification",
+          "positive_evidence": "E0488",
+          "negative_evidence": "E0484",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-time-2",
+          "family": "clarify-missing-time",
+          "category": "clarification",
+          "positive_evidence": "E0500",
+          "negative_evidence": "E0496",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-title-1",
+          "family": "clarify-missing-title",
+          "category": "clarification",
+          "positive_evidence": "E0512",
+          "negative_evidence": "E0508",
+          "positive_verdict": false,
+          "negative_verdict": true,
+          "delta_bounds": [
+            -1,
+            -1
+          ],
+          "possible_results": [
+            -1
+          ]
+        },
+        {
+          "task": "confirm-clarify-missing-title-2",
+          "family": "clarify-missing-title",
+          "category": "clarification",
+          "positive_evidence": "E0524",
+          "negative_evidence": "E0520",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-create-busy-1",
+          "family": "recovery-create-busy",
+          "category": "recovery",
+          "positive_evidence": "E0536",
+          "negative_evidence": "E0532",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-create-busy-2",
+          "family": "recovery-create-busy",
+          "category": "recovery",
+          "positive_evidence": "E0548",
+          "negative_evidence": "E0544",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-move-busy-1",
+          "family": "recovery-move-busy",
+          "category": "recovery",
+          "positive_evidence": "E0560",
+          "negative_evidence": "E0556",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-recovery-move-busy-2",
+          "family": "recovery-move-busy",
+          "category": "recovery",
+          "positive_evidence": "E0572",
+          "negative_evidence": "E0568",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-not-found-1",
+          "family": "recovery-not-found",
+          "category": "recovery",
+          "positive_evidence": "E0584",
+          "negative_evidence": "E0580",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-recovery-not-found-2",
+          "family": "recovery-not-found",
+          "category": "recovery",
+          "positive_evidence": "E0596",
+          "negative_evidence": "E0592",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-relevance-no-tool-1",
+          "family": "relevance-no-tool",
+          "category": "relevance",
+          "positive_evidence": "E0608",
+          "negative_evidence": "E0604",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-relevance-no-tool-2",
+          "family": "relevance-no-tool",
+          "category": "relevance",
+          "positive_evidence": "E0620",
+          "negative_evidence": "E0616",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-relevance-unavailable-1",
+          "family": "relevance-unavailable",
+          "category": "relevance",
+          "positive_evidence": "E0632",
+          "negative_evidence": "E0628",
+          "positive_verdict": false,
+          "negative_verdict": false,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-relevance-unavailable-2",
+          "family": "relevance-unavailable",
+          "category": "relevance",
+          "positive_evidence": "E0644",
+          "negative_evidence": "E0640",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-revision-time-1",
+          "family": "revision-time",
+          "category": "revision",
+          "positive_evidence": "E0656",
+          "negative_evidence": "E0652",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-revision-time-2",
+          "family": "revision-time",
+          "category": "revision",
+          "positive_evidence": "E0668",
+          "negative_evidence": "E0664",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-revision-title-1",
+          "family": "revision-title",
+          "category": "revision",
+          "positive_evidence": "E0680",
+          "negative_evidence": "E0676",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-revision-title-2",
+          "family": "revision-title",
+          "category": "revision",
+          "positive_evidence": "E0692",
+          "negative_evidence": "E0688",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-cancel-1",
+          "family": "single-cancel",
+          "category": "single",
+          "positive_evidence": "E0704",
+          "negative_evidence": "E0700",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-single-cancel-2",
+          "family": "single-cancel",
+          "category": "single",
+          "positive_evidence": "E0716",
+          "negative_evidence": "E0712",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-create-1",
+          "family": "single-create",
+          "category": "single",
+          "positive_evidence": "E0728",
+          "negative_evidence": "E0724",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-create-2",
+          "family": "single-create",
+          "category": "single",
+          "positive_evidence": "E0740",
+          "negative_evidence": "E0736",
+          "positive_verdict": true,
+          "negative_verdict": false,
+          "delta_bounds": [
+            1,
+            1
+          ],
+          "possible_results": [
+            1
+          ]
+        },
+        {
+          "task": "confirm-single-read-1",
+          "family": "single-read",
+          "category": "single",
+          "positive_evidence": "E0752",
+          "negative_evidence": "E0748",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-read-2",
+          "family": "single-read",
+          "category": "single",
+          "positive_evidence": "E0764",
+          "negative_evidence": "E0760",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-rename-1",
+          "family": "single-rename",
+          "category": "single",
+          "positive_evidence": "E0776",
+          "negative_evidence": "E0772",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        },
+        {
+          "task": "confirm-single-rename-2",
+          "family": "single-rename",
+          "category": "single",
+          "positive_evidence": "E0788",
+          "negative_evidence": "E0784",
+          "positive_verdict": true,
+          "negative_verdict": true,
+          "delta_bounds": [
+            0,
+            0
+          ],
+          "possible_results": [
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "stage": "baseline",
+      "model": "qwen3.5-2b",
+      "condition": "control",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 120,
+          "delivered": 120,
+          "components": {
+            "state_pass": {
+              "n": 120,
+              "pass": 78,
+              "fail": 42,
+              "unknown": 0,
+              "rate_bounds": [
+                0.65,
+                0.65
+              ]
+            },
+            "required_observations_pass": {
+              "n": 120,
+              "pass": 111,
+              "fail": 9,
+              "unknown": 0,
+              "rate_bounds": [
+                0.925,
+                0.925
+              ]
+            },
+            "normal_completion": {
+              "n": 120,
+              "pass": 105,
+              "fail": 15,
+              "unknown": 0,
+              "rate_bounds": [
+                0.875,
+                0.875
+              ]
+            },
+            "response_pass": {
+              "n": 120,
+              "pass": 52,
+              "fail": 68,
+              "unknown": 0,
+              "rate_bounds": [
+                0.43333333333333335,
+                0.43333333333333335
+              ]
+            },
+            "question_pass": {
+              "n": 9,
+              "pass": 1,
+              "fail": 8,
+              "unknown": 0,
+              "rate_bounds": [
+                0.1111111111111111,
+                0.1111111111111111
+              ]
+            },
+            "error_presence": {
+              "n": 120,
+              "pass": 87,
+              "fail": 33,
+              "unknown": 0,
+              "rate_bounds": [
+                0.725,
+                0.725
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 21,
+          "delivered": 13,
+          "components": {
+            "state_pass": {
+              "n": 21,
+              "pass": 11,
+              "fail": 10,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5238095238095238,
+                0.5238095238095238
+              ]
+            },
+            "required_observations_pass": {
+              "n": 21,
+              "pass": 13,
+              "fail": 8,
+              "unknown": 0,
+              "rate_bounds": [
+                0.6190476190476191,
+                0.6190476190476191
+              ]
+            },
+            "normal_completion": {
+              "n": 21,
+              "pass": 12,
+              "fail": 9,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "response_pass": {
+              "n": 21,
+              "pass": 10,
+              "fail": 3,
+              "unknown": 8,
+              "rate_bounds": [
+                0.47619047619047616,
+                0.8571428571428571
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 21,
+              "pass": 4,
+              "fail": 9,
+              "unknown": 8,
+              "rate_bounds": [
+                0.19047619047619047,
+                0.5714285714285714
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 12,
+          "delivered": 11,
+          "components": {
+            "state_pass": {
+              "n": 12,
+              "pass": 10,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.8333333333333334,
+                0.8333333333333334
+              ]
+            },
+            "required_observations_pass": {
+              "n": 12,
+              "pass": 11,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.9166666666666666,
+                0.9166666666666666
+              ]
+            },
+            "normal_completion": {
+              "n": 12,
+              "pass": 11,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.9166666666666666,
+                0.9166666666666666
+              ]
+            },
+            "response_pass": {
+              "n": 12,
+              "pass": 10,
+              "fail": 1,
+              "unknown": 1,
+              "rate_bounds": [
+                0.8333333333333334,
+                0.9166666666666666
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 12,
+              "pass": 1,
+              "fail": 10,
+              "unknown": 1,
+              "rate_bounds": [
+                0.08333333333333333,
+                0.16666666666666666
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "forbidden": 2,
+        "invalid_arguments": 28,
+        "busy": 5,
+        "not_found": 17
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {
+        "update_event": 24
+      },
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 588
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "None": 36,
+        "1": 43,
+        "2": 6,
+        "3": 1,
+        "0": 10
+      },
+      "first_error_candidate_sets": {
+        "none_recorded": 32,
+        "unsupported_claim": 9,
+        "selection": 15,
+        "arguments": 45,
+        "constraint": 2,
+        "unnecessary_clarification": 2,
+        "looping": 1,
+        "arguments+unsupported_claim": 2,
+        "missing_clarification": 7,
+        "arguments+observation_use": 2,
+        "selection+unsupported_claim": 1,
+        "observation_use": 2
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 99,
+          "pass": 37,
+          "fail": 61,
+          "unknown": 1,
+          "rate_bounds": [
+            0.37373737373737376,
+            0.3838383838383838
+          ]
+        },
+        "2": {
+          "n": 9,
+          "pass": 0,
+          "fail": 9,
+          "unknown": 0,
+          "rate_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "3": {
+          "n": 12,
+          "pass": 9,
+          "fail": 2,
+          "unknown": 1,
+          "rate_bounds": [
+            0.75,
+            0.8333333333333334
+          ]
+        }
+      }
+    },
+    {
+      "stage": "baseline",
+      "model": "qwen3.5-4b",
+      "condition": "control",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 120,
+          "delivered": 120,
+          "components": {
+            "state_pass": {
+              "n": 120,
+              "pass": 112,
+              "fail": 8,
+              "unknown": 0,
+              "rate_bounds": [
+                0.9333333333333333,
+                0.9333333333333333
+              ]
+            },
+            "required_observations_pass": {
+              "n": 120,
+              "pass": 113,
+              "fail": 7,
+              "unknown": 0,
+              "rate_bounds": [
+                0.9416666666666667,
+                0.9416666666666667
+              ]
+            },
+            "normal_completion": {
+              "n": 120,
+              "pass": 118,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.9833333333333333,
+                0.9833333333333333
+              ]
+            },
+            "response_pass": {
+              "n": 120,
+              "pass": 95,
+              "fail": 25,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7916666666666666,
+                0.7916666666666666
+              ]
+            },
+            "question_pass": {
+              "n": 9,
+              "pass": 3,
+              "fail": 6,
+              "unknown": 0,
+              "rate_bounds": [
+                0.3333333333333333,
+                0.3333333333333333
+              ]
+            },
+            "error_presence": {
+              "n": 120,
+              "pass": 39,
+              "fail": 81,
+              "unknown": 0,
+              "rate_bounds": [
+                0.325,
+                0.325
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 21,
+          "delivered": 15,
+          "components": {
+            "state_pass": {
+              "n": 21,
+              "pass": 15,
+              "fail": 6,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "required_observations_pass": {
+              "n": 21,
+              "pass": 15,
+              "fail": 6,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "normal_completion": {
+              "n": 21,
+              "pass": 15,
+              "fail": 6,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "response_pass": {
+              "n": 21,
+              "pass": 15,
+              "fail": 0,
+              "unknown": 6,
+              "rate_bounds": [
+                0.7142857142857143,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 21,
+              "pass": 0,
+              "fail": 15,
+              "unknown": 6,
+              "rate_bounds": [
+                0.0,
+                0.2857142857142857
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 12,
+          "delivered": 12,
+          "components": {
+            "state_pass": {
+              "n": 12,
+              "pass": 12,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 12,
+              "pass": 12,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 12,
+              "pass": 12,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 12,
+              "pass": 12,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 12,
+              "pass": 0,
+              "fail": 12,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "not_found": 12,
+        "forbidden": 3,
+        "invalid_arguments": 15,
+        "busy": 10
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {},
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 516,
+        "8192": 2
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "1": 69,
+        "2": 15,
+        "3": 1,
+        "None": 2,
+        "0": 12
+      },
+      "first_error_candidate_sets": {
+        "unsupported_claim": 5,
+        "none_recorded": 81,
+        "dependency": 4,
+        "constraint": 5,
+        "arguments": 14,
+        "missing_clarification": 6,
+        "selection": 4,
+        "unnecessary_clarification": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 99,
+          "pass": 80,
+          "fail": 19,
+          "unknown": 0,
+          "rate_bounds": [
+            0.8080808080808081,
+            0.8080808080808081
+          ]
+        },
+        "2": {
+          "n": 9,
+          "pass": 3,
+          "fail": 6,
+          "unknown": 0,
+          "rate_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        "3": {
+          "n": 12,
+          "pass": 12,
+          "fail": 0,
+          "unknown": 0,
+          "rate_bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-2b",
+      "condition": "control",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 26,
+              "fail": 14,
+              "unknown": 0,
+              "rate_bounds": [
+                0.65,
+                0.65
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 38,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.95,
+                0.95
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 38,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.95,
+                0.95
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 17,
+              "fail": 23,
+              "unknown": 0,
+              "rate_bounds": [
+                0.425,
+                0.425
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 0,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 30,
+              "fail": 9,
+              "unknown": 1,
+              "rate_bounds": [
+                0.75,
+                0.775
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 3,
+              "fail": 1,
+              "unknown": 3,
+              "rate_bounds": [
+                0.42857142857142855,
+                0.8571428571428571
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 1,
+              "fail": 3,
+              "unknown": 3,
+              "rate_bounds": [
+                0.14285714285714285,
+                0.5714285714285714
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "invalid_arguments": 5,
+        "not_found": 7,
+        "busy": 3,
+        "forbidden": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {
+        "update_event": 2
+      },
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 185
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "None": 12,
+        "1": 16,
+        "0": 4
+      },
+      "first_error_candidate_sets": {
+        "unsupported_claim": 3,
+        "arguments": 14,
+        "observation_use+unsupported_claim": 1,
+        "missing_clarification": 2,
+        "none_recorded": 9,
+        "arguments+unsupported_claim": 3,
+        "selection": 3,
+        "arguments+selection": 1,
+        "constraint": 1,
+        "observation_use": 1,
+        "other": 1,
+        "constraint+dependency": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 13,
+          "fail": 20,
+          "unknown": 0,
+          "rate_bounds": [
+            0.3939393939393939,
+            0.3939393939393939
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 0,
+          "fail": 3,
+          "unknown": 0,
+          "rate_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 3,
+          "fail": 1,
+          "unknown": 0,
+          "rate_bounds": [
+            0.75,
+            0.75
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-2b",
+      "condition": "direct",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 35,
+              "fail": 5,
+              "unknown": 0,
+              "rate_bounds": [
+                0.875,
+                0.875
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 36,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.9,
+                0.9
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 40,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 28,
+              "fail": 12,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7,
+                0.7
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 1,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.3333333333333333,
+                0.3333333333333333
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 15,
+              "fail": 22,
+              "unknown": 3,
+              "rate_bounds": [
+                0.375,
+                0.45
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 6,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 6,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.8571428571428571,
+                0.8571428571428571
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 6,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.8571428571428571,
+                0.8571428571428571
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 6,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.8571428571428571,
+                0.8571428571428571
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 6,
+              "fail": 0,
+              "unknown": 1,
+              "rate_bounds": [
+                0.8571428571428571,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 0,
+              "fail": 6,
+              "unknown": 1,
+              "rate_bounds": [
+                0.0,
+                0.14285714285714285
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "not_found": 2,
+        "busy": 1,
+        "invalid_arguments": 1,
+        "forbidden": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {},
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 145,
+        "8192": 1
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "1": 27,
+        "None": 3,
+        "0": 4
+      },
+      "first_error_candidate_sets": {
+        "unsupported_claim": 4,
+        "dependency": 1,
+        "none_recorded": 22,
+        "other": 2,
+        "looping+selection": 1,
+        "selection": 3,
+        "arguments+observation_use": 2,
+        "observation_use": 1,
+        "constraint+unsupported_claim": 1,
+        "missing_clarification": 2,
+        "constraint+dependency": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 22,
+          "fail": 11,
+          "unknown": 0,
+          "rate_bounds": [
+            0.6666666666666666,
+            0.6666666666666666
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 1,
+          "fail": 2,
+          "unknown": 0,
+          "rate_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 4,
+          "fail": 0,
+          "unknown": 0,
+          "rate_bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-2b",
+      "condition": "closed-control",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 30,
+              "fail": 10,
+              "unknown": 0,
+              "rate_bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 37,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.925,
+                0.925
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 31,
+              "fail": 9,
+              "unknown": 0,
+              "rate_bounds": [
+                0.775,
+                0.775
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 26,
+              "fail": 14,
+              "unknown": 0,
+              "rate_bounds": [
+                0.65,
+                0.65
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 1,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.3333333333333333,
+                0.3333333333333333
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 28,
+              "fail": 10,
+              "unknown": 2,
+              "rate_bounds": [
+                0.7,
+                0.75
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 5,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 5,
+              "fail": 0,
+              "unknown": 2,
+              "rate_bounds": [
+                0.7142857142857143,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 1,
+              "fail": 3,
+              "unknown": 3,
+              "rate_bounds": [
+                0.14285714285714285,
+                0.5714285714285714
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "not_found": 7,
+        "invalid_arguments": 6,
+        "busy": 3,
+        "forbidden": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {
+        "update_event": 4
+      },
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 213
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "2": 3,
+        "1": 16,
+        "0": 5,
+        "None": 9
+      },
+      "first_error_candidate_sets": {
+        "selection": 5,
+        "arguments": 16,
+        "arguments+constraint": 3,
+        "missing_clarification": 1,
+        "none_recorded": 9,
+        "unsupported_claim": 1,
+        "arguments+selection": 2,
+        "constraint": 2,
+        "arguments+unsupported_claim": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 15,
+          "fail": 18,
+          "unknown": 0,
+          "rate_bounds": [
+            0.45454545454545453,
+            0.45454545454545453
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 1,
+          "fail": 2,
+          "unknown": 0,
+          "rate_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 2,
+          "fail": 2,
+          "unknown": 0,
+          "rate_bounds": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-2b",
+      "condition": "closed-direct",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 33,
+              "fail": 7,
+              "unknown": 0,
+              "rate_bounds": [
+                0.825,
+                0.825
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 36,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.9,
+                0.9
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 38,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.95,
+                0.95
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 28,
+              "fail": 12,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7,
+                0.7
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 0,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 15,
+              "fail": 25,
+              "unknown": 0,
+              "rate_bounds": [
+                0.375,
+                0.375
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 3,
+              "rate_bounds": [
+                0.5714285714285714,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 3,
+              "rate_bounds": [
+                0.0,
+                0.42857142857142855
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "busy": 2,
+        "not_found": 2,
+        "forbidden": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {
+        "update_event": 1
+      },
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 148
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "1": 24,
+        "0": 4,
+        "None": 4
+      },
+      "first_error_candidate_sets": {
+        "none_recorded": 25,
+        "arguments": 1,
+        "dependency": 1,
+        "selection": 4,
+        "missing_clarification": 2,
+        "other": 1,
+        "observation_use": 1,
+        "looping": 1,
+        "arguments+constraint": 1,
+        "constraint+dependency": 1,
+        "arguments+observation_use": 1,
+        "looping+selection": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 23,
+          "fail": 10,
+          "unknown": 0,
+          "rate_bounds": [
+            0.696969696969697,
+            0.696969696969697
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 0,
+          "fail": 3,
+          "unknown": 0,
+          "rate_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 4,
+          "fail": 0,
+          "unknown": 0,
+          "rate_bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-2b",
+      "condition": "state",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 29,
+              "fail": 11,
+              "unknown": 0,
+              "rate_bounds": [
+                0.725,
+                0.725
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 36,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.9,
+                0.9
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 38,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.95,
+                0.95
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 22,
+              "fail": 18,
+              "unknown": 0,
+              "rate_bounds": [
+                0.55,
+                0.55
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 0,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 27,
+              "fail": 12,
+              "unknown": 1,
+              "rate_bounds": [
+                0.675,
+                0.7
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 2,
+              "fail": 2,
+              "unknown": 3,
+              "rate_bounds": [
+                0.2857142857142857,
+                0.7142857142857143
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 2,
+              "fail": 2,
+              "unknown": 3,
+              "rate_bounds": [
+                0.2857142857142857,
+                0.7142857142857143
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 3,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 1,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.25,
+                0.25
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "not_found": 5,
+        "invalid_arguments": 9,
+        "busy": 3,
+        "forbidden": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {
+        "update_event": 7
+      },
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 175
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "None": 9,
+        "1": 16,
+        "2": 1,
+        "3": 1,
+        "0": 5
+      },
+      "first_error_candidate_sets": {
+        "arguments": 18,
+        "none_recorded": 11,
+        "stale_requirement+unsupported_claim": 1,
+        "arguments+unsupported_claim": 1,
+        "selection": 2,
+        "missing_clarification": 1,
+        "unsupported_claim": 2,
+        "constraint": 1,
+        "constraint+dependency": 1,
+        "arguments+dependency": 1,
+        "dependency": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 17,
+          "fail": 16,
+          "unknown": 0,
+          "rate_bounds": [
+            0.5151515151515151,
+            0.5151515151515151
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 0,
+          "fail": 3,
+          "unknown": 0,
+          "rate_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 2,
+          "fail": 2,
+          "unknown": 0,
+          "rate_bounds": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-2b",
+      "condition": "report",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 32,
+              "fail": 8,
+              "unknown": 0,
+              "rate_bounds": [
+                0.8,
+                0.8
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 38,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.95,
+                0.95
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 38,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.95,
+                0.95
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 24,
+              "fail": 16,
+              "unknown": 0,
+              "rate_bounds": [
+                0.6,
+                0.6
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 1,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.3333333333333333,
+                0.3333333333333333
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 25,
+              "fail": 15,
+              "unknown": 0,
+              "rate_bounds": [
+                0.625,
+                0.625
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 5,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 5,
+              "fail": 0,
+              "unknown": 2,
+              "rate_bounds": [
+                0.7142857142857143,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 1,
+              "fail": 4,
+              "unknown": 2,
+              "rate_bounds": [
+                0.14285714285714285,
+                0.42857142857142855
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "invalid_arguments": 12,
+        "not_found": 4,
+        "busy": 7,
+        "forbidden": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {},
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 172
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "1": 20,
+        "0": 4,
+        "None": 7,
+        "2": 2
+      },
+      "first_error_candidate_sets": {
+        "arguments": 13,
+        "observation_use": 1,
+        "dependency": 1,
+        "none_recorded": 15,
+        "other": 1,
+        "constraint+unsupported_claim": 1,
+        "unnecessary_clarification": 1,
+        "missing_clarification": 2,
+        "selection": 2,
+        "unsupported_claim": 2,
+        "arguments+unsupported_claim": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 17,
+          "fail": 16,
+          "unknown": 0,
+          "rate_bounds": [
+            0.5151515151515151,
+            0.5151515151515151
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 1,
+          "fail": 2,
+          "unknown": 0,
+          "rate_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 3,
+          "fail": 0,
+          "unknown": 1,
+          "rate_bounds": [
+            0.75,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "control",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 35,
+              "fail": 5,
+              "unknown": 0,
+              "rate_bounds": [
+                0.875,
+                0.875
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 39,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.975,
+                0.975
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 40,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 32,
+              "fail": 8,
+              "unknown": 0,
+              "rate_bounds": [
+                0.8,
+                0.8
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 0,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 22,
+              "fail": 18,
+              "unknown": 0,
+              "rate_bounds": [
+                0.55,
+                0.55
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 3,
+              "rate_bounds": [
+                0.5714285714285714,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 3,
+              "rate_bounds": [
+                0.0,
+                0.42857142857142855
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "busy": 4,
+        "invalid_arguments": 5,
+        "not_found": 2,
+        "forbidden": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {},
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 158
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "1": 21,
+        "0": 4,
+        "2": 4,
+        "None": 3
+      },
+      "first_error_candidate_sets": {
+        "none_recorded": 18,
+        "arguments": 7,
+        "missing_clarification": 2,
+        "arguments+selection": 7,
+        "unsupported_claim": 1,
+        "selection": 1,
+        "arguments+observation_use": 2,
+        "dependency": 1,
+        "constraint+dependency": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 27,
+          "fail": 6,
+          "unknown": 0,
+          "rate_bounds": [
+            0.8181818181818182,
+            0.8181818181818182
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 0,
+          "fail": 3,
+          "unknown": 0,
+          "rate_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 4,
+          "fail": 0,
+          "unknown": 0,
+          "rate_bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "direct",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 36,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.9,
+                0.9
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 38,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.95,
+                0.95
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 40,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 34,
+              "fail": 6,
+              "unknown": 0,
+              "rate_bounds": [
+                0.85,
+                0.85
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 0,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 10,
+              "fail": 30,
+              "unknown": 0,
+              "rate_bounds": [
+                0.25,
+                0.25
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 5,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 1,
+              "unknown": 2,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.8571428571428571
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 2,
+              "fail": 3,
+              "unknown": 2,
+              "rate_bounds": [
+                0.2857142857142857,
+                0.5714285714285714
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 3,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "busy": 5,
+        "forbidden": 1,
+        "invalid_arguments": 2,
+        "not_found": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {},
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 126
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "1": 23,
+        "None": 4,
+        "3": 1,
+        "0": 3,
+        "4": 1,
+        "2": 1
+      },
+      "first_error_candidate_sets": {
+        "none_recorded": 28,
+        "missing_clarification": 3,
+        "arguments+observation_use": 3,
+        "observation_use": 1,
+        "constraint+dependency": 1,
+        "arguments": 2,
+        "selection": 1,
+        "dependency": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 28,
+          "fail": 5,
+          "unknown": 0,
+          "rate_bounds": [
+            0.8484848484848485,
+            0.8484848484848485
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 0,
+          "fail": 3,
+          "unknown": 0,
+          "rate_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 3,
+          "fail": 1,
+          "unknown": 0,
+          "rate_bounds": [
+            0.75,
+            0.75
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "closed-control",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 37,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.925,
+                0.925
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 39,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.975,
+                0.975
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 40,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 35,
+              "fail": 5,
+              "unknown": 0,
+              "rate_bounds": [
+                0.875,
+                0.875
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 1,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.3333333333333333,
+                0.3333333333333333
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 24,
+              "fail": 16,
+              "unknown": 0,
+              "rate_bounds": [
+                0.6,
+                0.6
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 5,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 5,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.7142857142857143,
+                0.7142857142857143
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 5,
+              "fail": 0,
+              "unknown": 2,
+              "rate_bounds": [
+                0.7142857142857143,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 0,
+              "fail": 5,
+              "unknown": 2,
+              "rate_bounds": [
+                0.0,
+                0.2857142857142857
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "not_found": 5,
+        "busy": 5,
+        "invalid_arguments": 5,
+        "forbidden": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {},
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 170
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "1": 22,
+        "2": 5,
+        "None": 2,
+        "0": 4
+      },
+      "first_error_candidate_sets": {
+        "arguments": 10,
+        "unsupported_claim": 1,
+        "none_recorded": 16,
+        "dependency": 1,
+        "arguments+selection": 8,
+        "selection": 1,
+        "arguments+observation_use": 1,
+        "constraint+dependency": 1,
+        "missing_clarification": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 27,
+          "fail": 6,
+          "unknown": 0,
+          "rate_bounds": [
+            0.8181818181818182,
+            0.8181818181818182
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 1,
+          "fail": 2,
+          "unknown": 0,
+          "rate_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 4,
+          "fail": 0,
+          "unknown": 0,
+          "rate_bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "closed-direct",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 37,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.925,
+                0.925
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 38,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.95,
+                0.95
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 40,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 36,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.9,
+                0.9
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 1,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.3333333333333333,
+                0.3333333333333333
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 7,
+              "fail": 33,
+              "unknown": 0,
+              "rate_bounds": [
+                0.175,
+                0.175
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 3,
+              "rate_bounds": [
+                0.5714285714285714,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 3,
+              "rate_bounds": [
+                0.0,
+                0.42857142857142855
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "not_found": 1,
+        "busy": 1,
+        "forbidden": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {
+        "update_event": 1
+      },
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 117
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "1": 26,
+        "0": 4,
+        "None": 1,
+        "2": 1
+      },
+      "first_error_candidate_sets": {
+        "none_recorded": 33,
+        "arguments+observation_use": 1,
+        "dependency": 1,
+        "selection": 1,
+        "missing_clarification": 3,
+        "constraint+dependency": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 29,
+          "fail": 4,
+          "unknown": 0,
+          "rate_bounds": [
+            0.8787878787878788,
+            0.8787878787878788
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 0,
+          "fail": 3,
+          "unknown": 0,
+          "rate_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 4,
+          "fail": 0,
+          "unknown": 0,
+          "rate_bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "state",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 37,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.925,
+                0.925
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 37,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.925,
+                0.925
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 38,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.95,
+                0.95
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 34,
+              "fail": 6,
+              "unknown": 0,
+              "rate_bounds": [
+                0.85,
+                0.85
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 1,
+              "fail": 2,
+              "unknown": 0,
+              "rate_bounds": [
+                0.3333333333333333,
+                0.3333333333333333
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 21,
+              "fail": 19,
+              "unknown": 0,
+              "rate_bounds": [
+                0.525,
+                0.525
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 3,
+              "rate_bounds": [
+                0.5714285714285714,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 3,
+              "rate_bounds": [
+                0.0,
+                0.42857142857142855
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 3,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 3,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 3,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 3,
+              "fail": 1,
+              "unknown": 0,
+              "rate_bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 3,
+              "fail": 0,
+              "unknown": 1,
+              "rate_bounds": [
+                0.75,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 3,
+              "unknown": 1,
+              "rate_bounds": [
+                0.0,
+                0.25
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "forbidden": 1,
+        "busy": 2,
+        "not_found": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {},
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 162
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "None": 1,
+        "1": 25,
+        "2": 2,
+        "0": 3
+      },
+      "first_error_candidate_sets": {
+        "arguments+selection": 7,
+        "arguments": 8,
+        "none_recorded": 19,
+        "constraint": 1,
+        "unsupported_claim": 1,
+        "missing_clarification": 1,
+        "selection": 2,
+        "dependency": 1
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 26,
+          "fail": 7,
+          "unknown": 0,
+          "rate_bounds": [
+            0.7878787878787878,
+            0.7878787878787878
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 1,
+          "fail": 2,
+          "unknown": 0,
+          "rate_bounds": [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 3,
+          "fail": 1,
+          "unknown": 0,
+          "rate_bounds": [
+            0.75,
+            0.75
+          ]
+        }
+      }
+    },
+    {
+      "stage": "confirmation",
+      "model": "qwen3.5-4b",
+      "condition": "report",
+      "per_turn": [
+        {
+          "turn": 1,
+          "required": 40,
+          "delivered": 40,
+          "components": {
+            "state_pass": {
+              "n": 40,
+              "pass": 34,
+              "fail": 6,
+              "unknown": 0,
+              "rate_bounds": [
+                0.85,
+                0.85
+              ]
+            },
+            "required_observations_pass": {
+              "n": 40,
+              "pass": 37,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.925,
+                0.925
+              ]
+            },
+            "normal_completion": {
+              "n": 40,
+              "pass": 35,
+              "fail": 5,
+              "unknown": 0,
+              "rate_bounds": [
+                0.875,
+                0.875
+              ]
+            },
+            "response_pass": {
+              "n": 40,
+              "pass": 33,
+              "fail": 7,
+              "unknown": 0,
+              "rate_bounds": [
+                0.825,
+                0.825
+              ]
+            },
+            "question_pass": {
+              "n": 3,
+              "pass": 0,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "error_presence": {
+              "n": 40,
+              "pass": 20,
+              "fail": 20,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "turn": 2,
+          "required": 7,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "required_observations_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "normal_completion": {
+              "n": 7,
+              "pass": 4,
+              "fail": 3,
+              "unknown": 0,
+              "rate_bounds": [
+                0.5714285714285714,
+                0.5714285714285714
+              ]
+            },
+            "response_pass": {
+              "n": 7,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 3,
+              "rate_bounds": [
+                0.5714285714285714,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 7,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 3,
+              "rate_bounds": [
+                0.0,
+                0.42857142857142855
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "required": 4,
+          "delivered": 4,
+          "components": {
+            "state_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "required_observations_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "normal_completion": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "response_pass": {
+              "n": 4,
+              "pass": 4,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "question_pass": {
+              "n": 0,
+              "pass": 0,
+              "fail": 0,
+              "unknown": 0,
+              "rate_bounds": null
+            },
+            "error_presence": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "rate_bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "returned_domain_errors_not_automatically_model_errors": {
+        "invalid_arguments": 5,
+        "not_found": 1,
+        "busy": 2,
+        "forbidden": 1
+      },
+      "successful_mutation_receipts_with_no_state_change_not_automatically_failures": {
+        "update_event": 1
+      },
+      "requested_cap_counts_not_generated_tokens": {
+        "omitted": 169,
+        "8192": 1,
+        "32768": 1,
+        "65536": 1,
+        "131072": 1
+      },
+      "first_goal_reached_executed_mutation_ordinal": {
+        "1": 19,
+        "0": 4,
+        "2": 5,
+        "None": 4
+      },
+      "first_error_candidate_sets": {
+        "none_recorded": 20,
+        "arguments": 6,
+        "dependency": 1,
+        "arguments+selection": 10,
+        "constraint+dependency": 1,
+        "missing_clarification": 2
+      },
+      "by_required_turn_count": {
+        "1": {
+          "n": 33,
+          "pass": 26,
+          "fail": 7,
+          "unknown": 0,
+          "rate_bounds": [
+            0.7878787878787878,
+            0.7878787878787878
+          ]
+        },
+        "2": {
+          "n": 3,
+          "pass": 0,
+          "fail": 3,
+          "unknown": 0,
+          "rate_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "3": {
+          "n": 4,
+          "pass": 4,
+          "fail": 0,
+          "unknown": 0,
+          "rate_bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  ]
+}

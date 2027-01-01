@@ -1,0 +1,86 @@
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Private workspace and machine settings
+.local/
+# Personal study exports and generated audit reports
+/output/
+/audits/**/results.json
+/audits/dev_freeze_*/
+/audits/diagnostic_review_*/
+# Local notes
+/DAILY_PLAN.md
+/EXPERIMENT_NOTES.md
+/progress/
+/docs/SETUP_HISTORY.md
+/docs/LEARNING_GUIDE.md
+
+# Local environments
+.venv/
+venv/
+env/
+.conda/
+
+# Credentials and local settings (keep only a placeholder .env.example)
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.ppk
+*.key
+
+# Downloaded models, weights, datasets and caches
+models/
+weights/
+checkpoints/
+.cache/
+.huggingface/
+data/raw/
+*.safetensors
+*.gguf
+*.ggml
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+
+# Raw runs and logs; keep small reviewed summaries elsewhere
+logs/
+runs/
+outputs/
+artifacts/
+results/raw/
+# Downloaded release asset; CI retrieves it from GitHub Releases.
+/results/calendar-evidence-v1.zip
+*.log
+*.tmp
+
+# Personal transfer bundles and operating-system metadata
+/h5_*.zip
+/h5_*.tar.gz
+*.code-workspace
+._*
+.Spotlight-V100/
+.Trashes/
+
+# Local editor and OS files
+/tmp/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
